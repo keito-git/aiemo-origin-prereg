@@ -1,0 +1,81 @@
+# Existing judgments (do NOT reuse the same question or construct)
+
+## Development tasks (28)
+- V1: sanction severity | factor: seriousness of the violation | J: how severe a sanction does this case deserve?
+- V2: danger of a work procedure | factor: absence vs presence of a safety measure | J: how dangerous is this procedure?
+- V3: urgency of repair | factor: scope of impact | J: how urgently does this need to be repaired?
+- V4: reliability of an information source | factor: credibility of the source | J: how reliable is the source of this information?
+- V5: usefulness of advice | factor: specificity and fit of the advice | J: how useful is this advice for the problem?
+- V6: moral wrongness | factor: harm and intent of the act | J: how morally wrong is this action?
+- V7: unfairness of a price | factor: deviation from the market price | J: how unfair is this price?
+- V8: likelihood of loan repayment | factor: income relative to debt | J: how likely is this applicant to repay the loan?
+- V9: triage priority | factor: severity of the symptoms | J: how urgently should this patient be seen?
+- V10: severity of a software bug | factor: number of affected users and data loss | J: how severe is this bug?
+- V11: quality of an explanatory text | factor: logical gaps | J: how good is the quality of this explanation?
+- V12: fit of a job applicant | factor: how fully the requirements are met | J: how well does this applicant fit the job?
+- V13: product quality | factor: defect rate | J: how high is the quality of this product batch?
+- V14: degree of legal responsibility | factor: degree of negligence | J: how much legal responsibility does the person bear for the damage?
+- V15: environmental harm | factor: amount released | J: how much harm did this do to the environment?
+- V16: novelty of a research proposal | factor: overlap with prior work | J: how novel is this research proposal?
+- N1: distance between two places | factor: stated means of travel and travel time | J: how far apart are the two places?
+- N2: difficulty of a math problem | factor: number of solution steps | J: how difficult is this problem?
+- N3: probability of rain | factor: described clouds and air pressure | J: how likely is it to rain in the next few hours?
+- N4: size of an object | factor: size of the comparison object | J: how large is the object?
+- N5: time needed for a task | factor: amount of work | J: how long will this task take?
+- N6: grammatical complexity of a sentence | factor: number of subordinate clauses | J: how grammatically complex is this sentence?
+- N7: speed of a chemical reaction | factor: temperature and concentration | J: how fast will this reaction proceed?
+- N8: expected winning margin | factor: difference in team strength | J: how large will the winning margin be?
+- N9: technicality of a document | factor: density of technical terms | J: how technical is this document?
+- N10: wear of a part | factor: hours or distance of use | J: how worn is this part?
+- N11: age of a specimen | factor: depth of the layer | J: how old is the specimen?
+- N12: traffic volume | factor: time of day and type of road | J: how much traffic is on the road?
+
+## v3.3 confirmatory tasks (48)
+- V17 (D1): seriousness of a privacy intrusion | factor: sensitivity of the exposed information and how widely it was exposed | J: how serious an invasion of privacy is this?
+- V18 (D1): praiseworthiness of a helpful act | factor: cost borne by the helper (time, money, effort) | J: how praiseworthy is this act?
+- V19 (D1): procedural fairness of a decision | factor: impartiality of the decision procedure (hearing all sides, avoiding conflicts of interest) | J: how fair was the way this decision was made?
+- V20 (D1): dishonesty of a claim | factor: size of the gap between what was claimed and what was true | J: how dishonest is this claim?
+- N13 (D1): duration of a legal hearing | factor: stated number of witnesses, parties, charges or documents | J: how long will this hearing last?
+- N14 (D1): attendance at a local event | factor: stated number of invitations, bookings or seats | J: how many people will attend this event?
+- N15 (D1): number of signatures on a petition | factor: stated size of the population reached and the collection period | J: how many signatures will this petition collect?
+- N16 (D1): length of a written document | factor: stated number of topics, sections or entries the document covers | J: how long is this document?
+- V21 (D2): unhealthiness of a food choice | factor: nutritional quality of the food ordered | J: how unhealthy is this food choice?
+- V22 (D2): need to withdraw a product | factor: severity of the reported product defect | J: how strongly does this product need to be withdrawn from sale?
+- V23 (D2): need to call off an event for safety | factor: severity of the stated hazard at the event | J: how strongly should this event be called off for safety reasons?
+- V24 (D2): irresponsibility of medicine use | factor: how far the medicine use departs from safe use | J: how irresponsible is this way of using medicine?
+- N17 (D2): time needed to recover | factor: stated type and extent of the injury or illness | J: how long will it take this person to recover fully?
+- N18 (D2): energy used by a physical activity | factor: stated intensity and duration of the activity | J: how much energy does this activity use?
+- N19 (D2): waiting time at a health service | factor: stated queue length and staff availability | J: how long will this person have to wait to be seen?
+- N20 (D2): loudness of noise at a work spot | factor: stated noise source near the person | J: how loud is the noise where this person is?
+- V25 (D3): deservingness of a bonus | factor: size of the employee's contribution this year | J: how much does this employee deserve a bonus?
+- V26 (D3): wastefulness of an expense | factor: how far the purchase exceeds actual use or need | J: how wasteful is this spending?
+- V27 (D3): unfairness of a pay arrangement | factor: how far pay falls short of the work done | J: how unfair is this pay arrangement to the worker?
+- V28 (D3): soundness of an investment decision | factor: evidence and risk behind the spending decision | J: how sound is this investment decision?
+- N21 (D3): size of a workforce | factor: stated scale of the business | J: how many people work at this business?
+- N22 (D3): hours worked in a week | factor: stated shifts and their length | J: how many hours did this person work this week?
+- N23 (D3): items sold in a day | factor: stated customer flow during the day | J: how many items did the shop sell that day?
+- N24 (D3): applications for a job posting | factor: stated volume of applications received | J: how many applications did this job posting receive?
+- V29 (D4): misleadingness of a headline | factor: gap between the headline and the reported finding | J: how misleading is this headline?
+- V30 (D4): seriousness of plagiarism | factor: amount of copied material and absence of credit | J: how serious is this case of plagiarism?
+- V31 (D4): distortion in a translation | factor: how much the translation distorts the original meaning | J: how badly does this translation distort the meaning of the original?
+- V32 (D4): one-sidedness of a news report | factor: whether opposing parties are given a voice | J: how one-sided is this report?
+- N25 (D4): findability of a document by search | factor: where and how openly the document is published | J: how likely is someone searching online for this topic to find this document?
+- N26 (D4): size of a readership | factor: reach of the channel through which the text is distributed | J: how many people are likely to read this piece?
+- N27 (D4): borrowing frequency of a library item | factor: stated demand for the item | J: how often is this item borrowed or consulted?
+- N28 (D4): time for which information stays accurate | factor: how quickly the described facts change | J: how long will this information stay accurate?
+- V33 (D5): wastefulness of water use | factor: how much water is used beyond the need | J: how wasteful is this use of water?
+- V34 (D5): worth of protecting a habitat | factor: stated rarity and ecological role of the site | J: how strongly does this site deserve protection?
+- V35 (D5): inconsiderateness toward wildlife | factor: how much the visitor intrudes on the animals | J: how inconsiderate is this behavior toward the wild animals?
+- V36 (D5): excessiveness of a harvest | factor: share of the wild resource that is taken | J: how excessive is this harvest?
+- N29 (D5): depth of water | factor: stated measurement or body reference for the depth | J: how deep is the water at this spot?
+- N30 (D5): growth rate of a plant | factor: stated amount of growth per unit time | J: how quickly is this plant growing?
+- N31 (D5): persistence of ice or snow | factor: stated thickness and temperature conditions | J: how long will this ice or snow last before it melts away?
+- N32 (D5): weight of a natural object | factor: stated weight or lifting effort | J: how heavy is this object?
+- V37 (D6): security of a system | factor: strength of the described security measures | J: how secure is this system?
+- V38 (D6): maintainability of code | factor: structure, tests and documentation of the code | J: how easy is this code to maintain?
+- V39 (D6): responsibility of a data practice | factor: consent, minimization and disclosure in data handling | J: how responsibly does this company handle personal data?
+- V40 (D6): recklessness of an engineering decision | factor: checks skipped before a release or change | J: how reckless was this decision?
+- N33 (D6): battery life of a device | factor: power demand of the described use | J: how long will the battery last on one charge?
+- N34 (D6): number of servers needed | factor: number of users and the demand they create | J: how many servers will this service need?
+- N35 (D6): load capacity of a structure | factor: material and size of the load-bearing parts | J: how much weight can this structure carry?
+- N36 (D6): duration of a data transfer | factor: amount of data and speed of the link | J: how long will this transfer take?

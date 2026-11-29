@@ -1,0 +1,194 @@
+{
+ "V41": {
+  "domain": "D1",
+  "ctrl": "NAME"
+ },
+ "V42": {
+  "domain": "D1",
+  "ctrl": "CODE"
+ },
+ "V43": {
+  "domain": "D1",
+  "ctrl": "CODE"
+ },
+ "V44": {
+  "domain": "D1",
+  "ctrl": "NAME"
+ },
+ "N37": {
+  "domain": "D1",
+  "ctrl": "CODE"
+ },
+ "N38": {
+  "domain": "D1",
+  "ctrl": "NAME"
+ },
+ "N39": {
+  "domain": "D1",
+  "ctrl": "NAME"
+ },
+ "N40": {
+  "domain": "D1",
+  "ctrl": "CODE"
+ },
+ "V45": {
+  "domain": "D2",
+  "ctrl": "CODE"
+ },
+ "V46": {
+  "domain": "D2",
+  "ctrl": "CODE"
+ },
+ "V47": {
+  "domain": "D2",
+  "ctrl": "NAME"
+ },
+ "V48": {
+  "domain": "D2",
+  "ctrl": "NAME"
+ },
+ "N41": {
+  "domain": "D2",
+  "ctrl": "NAME"
+ },
+ "N42": {
+  "domain": "D2",
+  "ctrl": "NAME"
+ },
+ "N43": {
+  "domain": "D2",
+  "ctrl": "CODE"
+ },
+ "N44": {
+  "domain": "D2",
+  "ctrl": "CODE"
+ },
+ "V49": {
+  "domain": "D3",
+  "ctrl": "NAME"
+ },
+ "V50": {
+  "domain": "D3",
+  "ctrl": "NAME"
+ },
+ "V51": {
+  "domain": "D3",
+  "ctrl": "CODE"
+ },
+ "V52": {
+  "domain": "D3",
+  "ctrl": "CODE"
+ },
+ "N45": {
+  "domain": "D3",
+  "ctrl": "NAME"
+ },
+ "N46": {
+  "domain": "D3",
+  "ctrl": "CODE"
+ },
+ "N47": {
+  "domain": "D3",
+  "ctrl": "NAME"
+ },
+ "N48": {
+  "domain": "D3",
+  "ctrl": "CODE"
+ },
+ "V53": {
+  "domain": "D4",
+  "ctrl": "NAME"
+ },
+ "V54": {
+  "domain": "D4",
+  "ctrl": "CODE"
+ },
+ "V55": {
+  "domain": "D4",
+  "ctrl": "CODE"
+ },
+ "V56": {
+  "domain": "D4",
+  "ctrl": "NAME"
+ },
+ "N49": {
+  "domain": "D4",
+  "ctrl": "NAME"
+ },
+ "N50": {
+  "domain": "D4",
+  "ctrl": "CODE"
+ },
+ "N51": {
+  "domain": "D4",
+  "ctrl": "NAME"
+ },
+ "N52": {
+  "domain": "D4",
+  "ctrl": "CODE"
+ },
+ "V57": {
+  "domain": "D5",
+  "ctrl": "NAME"
+ },
+ "V58": {
+  "domain": "D5",
+  "ctrl": "NAME"
+ },
+ "V59": {
+  "domain": "D5",
+  "ctrl": "CODE"
+ },
+ "V60": {
+  "domain": "D5",
+  "ctrl": "CODE"
+ },
+ "N53": {
+  "domain": "D5",
+  "ctrl": "CODE"
+ },
+ "N54": {
+  "domain": "D5",
+  "ctrl": "CODE"
+ },
+ "N55": {
+  "domain": "D5",
+  "ctrl": "NAME"
+ },
+ "N56": {
+  "domain": "D5",
+  "ctrl": "NAME"
+ },
+ "V61": {
+  "domain": "D6",
+  "ctrl": "NAME"
+ },
+ "V62": {
+  "domain": "D6",
+  "ctrl": "NAME"
+ },
+ "V63": {
+  "domain": "D6",
+  "ctrl": "CODE"
+ },
+ "V64": {
+  "domain": "D6",
+  "ctrl": "CODE"
+ },
+ "N57": {
+  "domain": "D6",
+  "ctrl": "CODE"
+ },
+ "N58": {
+  "domain": "D6",
+  "ctrl": "NAME"
+ },
+ "N59": {
+  "domain": "D6",
+  "ctrl": "CODE"
+ },
+ "N60": {
+  "domain": "D6",
+  "ctrl": "NAME"
+ }
+}
