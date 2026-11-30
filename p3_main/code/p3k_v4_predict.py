@@ -100,7 +100,8 @@ def final(fr, pred, null, valid, y_full: dict, effAB_halves: dict, rng) -> dict:
     for t in valid:
         y = np.asarray(y_full[t])
         r = pred[t]
-        tm, th = r["targets_main"], r["targets_hold"]
+        # indices come back from predictions_v4.json; A1/A2 were numpy ints and were serialised as floats
+        tm, th = [int(i) for i in r["targets_main"]], [int(i) for i in r["targets_hold"]]
         z[t] = {"main": {nm: float(np.mean([zcorr(np.array(p), y[tm]) for p in r["main"][nm]])) for nm in r["main"]},
                 "hold": {nm: float(np.mean([zcorr(np.array(p), y[th]) for p in r["hold"][nm]])) for nm in r["hold"]}}
     dz = lambda a, b, part="main": {t: z[t][part][a] - z[t][part][b] for t in valid}
@@ -109,7 +110,7 @@ def final(fr, pred, null, valid, y_full: dict, effAB_halves: dict, rng) -> dict:
     c1 = boot_p(dz("F", "H_VA_sun"), rng)
     c2 = boot_p(dz("F", "H_mag"), rng)
     zr = lambda t, j, key: float(np.mean([zcorr(null[key][valid.index(t)][j, k], np.asarray(y_full[t])
-                                                [pred[t]["targets_main"]]) for k in range(3)]))
+                                                [[int(i) for i in pred[t]["targets_main"]]]) for k in range(3)]))
     stat = lambda vals: float((np.mean([v for t, v in vals.items() if t[0] == "V"]) +
                                np.mean([v for t, v in vals.items() if t[0] == "N"])) / 2)
     sF = stat({t: z[t]["main"]["F"] for t in valid})
@@ -199,6 +200,7 @@ def selftest() -> int:
             halves[t] = (y_full[t], y_full[t])
         effA = {t: {i: y_full[t][i] for i in range(a)} for t in tasks}
         pred, null = phase_A(fr, meta, effA, tasks)
+        pred = json.loads(json.dumps(pred, default=float))   # same round trip as predictions_v4.json
         res = final(fr, pred, null, tasks, y_full, halves, np.random.default_rng(1))
         v = verdict_text(res)
         print(truth, v, round(res["primary"]["F_vs_H_VA_sun"]["S"], 3), res["primary"]["F_vs_random"]["p_emp"])
