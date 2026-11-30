@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/root/aiemo/p3/code/p3k_v4_predict.py", line 269, in <module>
+    main()
+  File "/root/aiemo/p3/code/p3k_v4_predict.py", line 261, in main
+    res = final(fr, P["pred"], null, P["valid"], y_full, halves, np.random.default_rng(SEED_BOOT))
+  File "/root/aiemo/p3/code/p3k_v4_predict.py", line 105, in final
+    "hold": {nm: float(np.mean([zcorr(np.array(p), y[th]) for p in r["hold"][nm]])) for nm in r["hold"]}}
+  File "/root/aiemo/p3/code/p3k_v4_predict.py", line 105, in <dictcomp>
+    "hold": {nm: float(np.mean([zcorr(np.array(p), y[th]) for p in r["hold"][nm]])) for nm in r["hold"]}}
+  File "/root/aiemo/p3/code/p3k_v4_predict.py", line 105, in <listcomp>
+    "hold": {nm: float(np.mean([zcorr(np.array(p), y[th]) for p in r["hold"][nm]])) for nm in r["hold"]}}
+IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices
