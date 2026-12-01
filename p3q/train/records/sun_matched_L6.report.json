@@ -1,0 +1,93 @@
+{
+ "rule": "smallest k in 2..26, lambda=0, in-sample r_V >= 0.9 and r_A >= 0.8 after GS",
+ "per_layer": {
+  "1": {
+   "k": null
+  },
+  "2": {
+   "k": null
+  },
+  "3": {
+   "k": null
+  },
+  "4": {
+   "k": null
+  },
+  "5": {
+   "k": null
+  },
+  "6": {
+   "k": null
+  },
+  "7": {
+   "k": null
+  },
+  "8": {
+   "k": null
+  },
+  "9": {
+   "k": null
+  },
+  "10": {
+   "k": null
+  },
+  "11": {
+   "k": null
+  },
+  "12": {
+   "k": null
+  },
+  "13": {
+   "k": null
+  },
+  "14": {
+   "k": null
+  },
+  "15": {
+   "k": null
+  },
+  "16": {
+   "k": null
+  },
+  "17": {
+   "k": null
+  },
+  "18": {
+   "k": null
+  },
+  "19": {
+   "k": null
+  },
+  "20": {
+   "k": null
+  },
+  "21": {
+   "k": null
+  },
+  "22": {
+   "k": null
+  },
+  "23": {
+   "k": null
+  },
+  "24": {
+   "k": null
+  },
+  "25": {
+   "k": null
+  },
+  "26": {
+   "k": null
+  },
+  "27": {
+   "k": null
+  },
+  "28": {
+   "k": null
+  }
+ },
+ "layer": 6,
+ "chosen": {
+  "k": null
+ }
+}

@@ -1,0 +1,20 @@
+layer 6
+9b74d008b790ac558c8d5bd6643c997329aeb9e543cc5930687d883fe6f25c92  p3k_common.py
+1beb85daf2c08a2c650551281ce76ac125ae0cd0661575909dfecd4d731300d3  p3k_gradients.py
+1f1f7469dfba5ef61ac4f021e7bb42e7b47bc2350e05fb265836f0bf4b1c4c54  p3k_kill_tests.py
+504f0e6d32cc42c68e59f9a849e93bab58f713d2df23b42d5d30a74095eafb91  p3k_pilot.py
+32e49522a772b0db83f308e9b686fd9162096e95d623eed3078cf2e6ce35cf5b  p3k_v4_freeze.py
+3483228fd611f113e34d8955a62fdc2858e65f52d082e6d3a9a5aa2d56965ee8  /root/aiemo/results/p3q/dirs/directions_L6.npz
+2026-12-01T00:45:49 eligibility start
+2026-12-01T00:46:22 eligibility rc=0
+eligible: V17,V18,V19,V20,V21,V23,V24,V25,V27,V28,V29,V30,V31,V32,V33,V34,V35,V36,V37,V38,V39,V40,N13,N14,N15,N16,N17,N18,N19,N20,N21,N22,N23,N24,N25,N26,N27,N28,N29,N30,N31,N32,N34,N35,N36
+2026-12-01T00:46:22 smoke start
+2026-12-01T00:46:49 smoke rc=0
+fd corr_random 0.9979198606288742 g_ratio_alpha16 0.9977571787214834
+SMOKE_CHECK_OK
+2026-12-01T00:46:49 gradients start
+2026-12-01T06:56:29 gradients rc=0
+{'n_valid': 36, 'n_V': 17, 'n_N': 19, 'valid': ['V17', 'V19', 'V20', 'V21', 'V24', 'V25', 'V27', 'V28', 'V29', 'V31', 'V32', 'V34', 'V36', 'V37', 'V38', 'V39', 'V40', 'N13', 'N14', 'N16', 'N17', 'N18', 'N19', 'N20', 'N21', 'N22', 'N23', 'N24', 'N25', 'N26', 'N28', 'N30', 'N31', 'N32', 'N35', 'N36'], 'ok': True}
+f8a0f3d9944d40180f2d1b32ac14d7f392a49903d7af6a2d18c3588c2b0b8669  frozen_v4.npz
+c8b44802ee1d153c40ede9d13a54d6a710e048bdd2ad69d876703f54e916f974  frozen_v4.json
+2026-12-01T06:56:39 P3Q_TRAIN_DONE layer=6

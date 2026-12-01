@@ -1,0 +1,18 @@
+{
+ "layers": {
+  "2": {
+   "split_cos_mean": 0.35539459207145446,
+   "split_cos_sd": 0.048534691132431335
+  },
+  "4": {
+   "split_cos_mean": 0.42260256187805956,
+   "split_cos_sd": 0.030875433080268244
+  },
+  "6": {
+   "split_cos_mean": 0.43769958315280066,
+   "split_cos_sd": 0.026567282095894776
+  }
+ },
+ "chosen": 6,
+ "data": "/root/aiemo/p3/data/goemotions/goemotions_single_sub400.csv"
+}
