@@ -46,3 +46,7 @@ Human candidates and dirPC2 mostly lie outside the x_dir range of the fitted sub
 ## (5) Subspace dimension k = 1..4 (exploratory, 2026-12-02)
 
 `p3q_k_sweep.py`; results `llama_k_sweep.json`, `qwen_k_sweep.json`. Gradient-derived top-k of C and direction-geometry top-k of D_A, same anchors and targets. Qwen N scores stay at or below .20 for every k.
+
+## (6) Residual effect energy r_M and leave-one-domain-out (exploratory, after external review 13, 2026-12-02)
+
+`p3q_review13_analyses.py`; results `llama_review13.json`, `qwen_review13.json`. r_M(U) = mean_j ||D_A^T (I - UU^T) g_j||^2 / ||D_A^T g_j||^2 (the quantity bounded by Proposition 1). Within-random Spearman with y: Llama -.68, Qwen -.51; spline R^2 over random + fit-matched: .95, .83. Leave-one-domain-out F_{-d} (training tasks of domain d removed) on the test tasks of domain d: S Llama 1.23, Qwen .39 (F: 1.24, .40); F_{-d} - H_VA_sun .57 [.45, .69], .11 [.01, .23].
