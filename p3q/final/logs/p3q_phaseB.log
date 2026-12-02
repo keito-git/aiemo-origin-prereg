@@ -1,0 +1,38 @@
+Loading checkpoint shards:   0%| 2026-12-02T03:45:47 verdict rc=0
+2026-12-02T03:45:56 principle rc=0
+��▌       | 1/4 [00:00<00:02,  1.14it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.37it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.62it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.51it/s]
+V41 B 26 dirs 213 s
+V42 B 27 dirs 227 s
+V44 B 26 dirs 198 s
+V45 B 26 dirs 233 s
+V46 B 26 dirs 250 s
+V47 B 27 dirs 233 s
+V49 B 26 dirs 218 s
+V51 B 27 dirs 235 s
+V52 B 25 dirs 212 s
+V53 B 27 dirs 246 s
+V54 B 28 dirs 265 s
+V55 B 27 dirs 242 s
+V58 B 25 dirs 199 s
+V59 B 26 dirs 227 s
+V60 B 27 dirs 229 s
+V61 B 27 dirs 206 s
+V62 B 26 dirs 203 s
+V63 B 26 dirs 218 s
+V64 B 25 dirs 217 s
+N37 B 27 dirs 246 s
+N40 B 27 dirs 228 s
+N42 B 28 dirs 339 s
+N44 B 26 dirs 463 s
+N45 B 26 dirs 418 s
+N46 B 25 dirs 426 s
+N49 B 26 dirs 410 s
+N50 B 28 dirs 502 s
+N52 B 26 dirs 471 s
+N53 B 27 dirs 575 s
+N54 B 27 dirs 724 s
+N55 B 25 dirs 618 s
+N56 B 25 dirs 618 s
+N57 B 26 dirs 693 s
+N58 B 27 dirs 689 s
+N59 B 29 dirs 763 s
