@@ -38,3 +38,11 @@ Human candidates and dirPC2 mostly lie outside the x_dir range of the fitted sub
 | signal SD / noise SD | .234 / .008 | .107 / .008 | .198 / .036 | .093 / .029 |
 | ceiling of r (sqrt reliability) | 1.00 | 1.00 | .985 | .967 |
 | F (mean z) | 1.43 | 1.04 | .71 | .10 |
+
+## (4) First-order account: effect-weighted capture x_M (exploratory, 2026-12-02)
+
+`p3q_theory_metric_capture.py`; results `llama_theory_metric.json`, `qwen_theory_metric.json`. x_M(U) = mean_t ||D_A^T U U^T c_t||^2 / ||D_A^T c_t||^2 over training gradients. Within-random Spearman with y (x_grad / x_dir / x_M): Llama .37 / .42 / .46, Qwen .28 / .48 / .44. Spline R^2 over random + fit-matched: Llama .909 / .767 / .920, Qwen .774 / .612 / .807.
+
+## (5) Subspace dimension k = 1..4 (exploratory, 2026-12-02)
+
+`p3q_k_sweep.py`; results `llama_k_sweep.json`, `qwen_k_sweep.json`. Gradient-derived top-k of C and direction-geometry top-k of D_A, same anchors and targets. Qwen N scores stay at or below .20 for every k.
