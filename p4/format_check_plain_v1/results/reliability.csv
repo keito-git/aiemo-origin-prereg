@@ -1,0 +1,16 @@
+indicator,n_directions,r_half_AB_split0,r_SB_median,medium_validation_pass,phrasing_used,adopted
+U_A,20,0.8679,0.9056,True,v6_initial,True
+U_B,20,0.9696,0.9841,True,v6_initial,True
+S_A,20,0.8914,0.9426,True,v6_initial,True
+S_B,20,0.714,0.8563,True,v6_initial,True
+R_A,20,0.7617,0.7811,True,v6_initial,True
+V_A,20,0.5825,0.725,True,v6_initial,True
+V_B,20,0.8002,0.8755,True,alt1,True
+G_A,20,0.9184,0.9558,True,v6_initial,True
+G_B,20,0.7853,0.9164,True,v6_initial,True
+A_A,20,0.6104,0.7604,True,v6_initial,True
+A_B,20,0.6831,0.8055,True,v6_initial,True
+C_A,20,0.8684,0.919,False,v6_initial,True
+C_B,20,0.8727,0.9502,True,v6_initial,True
+Ag_A,20,0.8161,0.8834,True,v6_initial,True
+Ag_B,20,0.7205,0.9053,True,alt1,True

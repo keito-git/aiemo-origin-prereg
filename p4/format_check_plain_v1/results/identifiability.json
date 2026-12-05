@@ -1,0 +1,104 @@
+{
+  "group_A": {
+    "U": {
+      "median_r_splithalves": 0.9767,
+      "n_selfmatch": 9,
+      "n_splits": 10,
+      "selfmatch_rate": 0.9
+    },
+    "S": {
+      "median_r_splithalves": 0.9799,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "R": {
+      "median_r_splithalves": 0.9892,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "V": {
+      "median_r_splithalves": 0.9936,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "G": {
+      "median_r_splithalves": 0.9872,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "A": {
+      "median_r_splithalves": 0.963,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "C": {
+      "median_r_splithalves": 0.9725,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "Ag": {
+      "median_r_splithalves": 0.9654,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    }
+  },
+  "group_B": {
+    "U": {
+      "median_r_splithalves": 0.9641,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "S": {
+      "median_r_splithalves": 0.9597,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "R": {
+      "median_r_splithalves": 0.9889,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "V": {
+      "median_r_splithalves": 0.9879,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "G": {
+      "median_r_splithalves": 0.9589,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "A": {
+      "median_r_splithalves": 0.9725,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "C": {
+      "median_r_splithalves": 0.9754,
+      "n_selfmatch": 10,
+      "n_splits": 10,
+      "selfmatch_rate": 1.0
+    },
+    "Ag": {
+      "median_r_splithalves": 0.7155,
+      "n_selfmatch": 8,
+      "n_splits": 10,
+      "selfmatch_rate": 0.8
+    }
+  },
+  "threshold_selfmatch_rate": 0.9,
+  "any_fail": true
+}

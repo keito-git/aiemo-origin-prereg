@@ -1,0 +1,23 @@
+{
+  "massive_dims": [
+    32,
+    458,
+    1009,
+    2570,
+    2604
+  ],
+  "borderline_dims": [
+    1043
+  ],
+  "threshold_mult": 20.0,
+  "borderline_tolerance": 0.1,
+  "v6_reference": [
+    20,
+    32,
+    458,
+    1461,
+    1923,
+    2570
+  ],
+  "n_prompts_used": 450
+}
