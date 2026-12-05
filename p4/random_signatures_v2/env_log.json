@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-12-04T23:50:35.383528+00:00",
+  "hostname": "research10-69bb784548-t4wlr",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.35",
+  "python_version": "3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "steer_layer": 6,
+  "massive_dims_used": [
+    32,
+    458,
+    1461,
+    1923,
+    2570
+  ],
+  "note_massive_dims": "prereg spec [32,458,1461,1923,2570]; v6 p6v6_run_all.py used [20,32,...] (dim 20 appeared in pilot v4/v5 at ratio=20.4x, just above 20x threshold; prereg predates that discovery).",
+  "n_directions": 1000,
+  "seed_dirs": 20261205,
+  "alpha_scale": 0.2,
+  "batch_sz": 16,
+  "git_commit_aiemo": "unavailable",
+  "gpu_uuid": "GPU-d707b1a8-6199-3bd8-6db3-62cafb515820",
+  "v2_fixes": [
+    "baseline: noop hook at STEER_LAYER (same code path as steered runs); no v6 CSV dependency",
+    "norm: final-layer last-token change norm instead of STEER_LAYER",
+    "directions: loaded from v1 (no regeneration)"
+  ],
+  "alpha": 6.185354232788086,
+  "t_total_s": 5203.180903196335,
+  "final_layer_idx": 27,
+  "n_model_layers": 28,
+  "baseline_max_det_diff": 0.0,
+  "baseline_mean_det_diff": 0.0
+}
