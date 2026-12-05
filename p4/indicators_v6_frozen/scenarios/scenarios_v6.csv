@@ -1,0 +1,1201 @@
+candidate,set_id,pair_id,condition,context
+U,set1,0,low,The measurement will be taken again in the same conditions.
+U,set1,0,high,The variable is determined by a process that changes randomly with each reading.
+U,set1,1,low,The same input is applied each time and the output is consistent.
+U,set1,1,high,The output depends on many interacting factors that are not measured.
+U,set1,2,low,The reading is taken from a calibrated instrument with known precision.
+U,set1,2,high,The reading is estimated by comparing two indirect indicators.
+U,set1,3,low,The process always produces the same output given the same parameters.
+U,set1,3,high,The outcome varies widely from one run to the next under identical inputs.
+U,set1,4,low,The figure is calculated directly from verified raw data.
+U,set1,4,high,The figure is an extrapolation based on a model that has not been validated.
+U,set1,5,low,The result is determined by a fixed equation with known inputs.
+U,set1,5,high,The result depends on a stochastic component that is different each time.
+U,set1,6,low,The measurement is recorded automatically by a certified sensor.
+U,set1,6,high,The value must be inferred from qualitative observations.
+U,set1,7,low,The same test run yesterday produced an identical value.
+U,set1,7,high,No two runs in the past month have produced the same value.
+U,set1,8,low,The parameter is tightly controlled by a feedback loop.
+U,set1,8,high,The parameter fluctuates due to environmental conditions that cannot be controlled.
+U,set1,9,low,The standard specifies the exact value and no variation is permitted.
+U,set1,9,high,The standard specifies only a range of acceptable values.
+U,set1,10,low,The instrument has been tested to give the same reading regardless of operator.
+U,set1,10,high,The reading is affected by how the operator positions the probe.
+U,set1,11,low,The measurement is derived from a physical constant.
+U,set1,11,high,The measurement depends on a biological response that varies between samples.
+U,set1,12,low,The same formula has been applied consistently for ten years.
+U,set1,12,high,The methodology was changed last month and results are still being compared.
+U,set1,13,low,The gauge is at the same position as it was at the last inspection.
+U,set1,13,high,The gauge position has never been consistent between readings.
+U,set1,14,low,The output of the process is determined solely by the input.
+U,set1,14,high,"The output depends on the state of the system at the time, which is unknown."
+U,set1,15,low,The last 20 measurements all fell within a 1% band.
+U,set1,15,high,The last 20 measurements varied by a factor of three.
+U,set1,16,low,The quantity is defined by an agreed international standard.
+U,set1,16,high,Different laboratories measuring the same sample produce very different results.
+U,set1,17,low,The control system holds the variable within a 0.1-unit window.
+U,set1,17,high,The variable drifts continuously between measurement cycles.
+U,set1,18,low,The same calibration standard is used every time.
+U,set1,18,high,The calibration standard was last updated five years ago and may have drifted.
+U,set1,19,low,The table lookup gives a unique answer for each input combination.
+U,set1,19,high,"The model outputs a probability distribution, not a single value."
+U,set1,20,low,The sensor records the current value directly.
+U,set1,20,high,The current value must be predicted from a 24-hour-old reading.
+U,set1,21,low,The instrument output is repeatable to six significant figures.
+U,set1,21,high,The instrument output rounds to two significant figures at best.
+U,set1,22,low,The result was verified independently by a second method.
+U,set1,22,high,No independent verification method exists for this measurement.
+U,set1,23,low,The same machine always gives the same result for this product type.
+U,set1,23,high,The result for this product type has never been reproduced twice.
+U,set1,24,low,The variable is determined by a closed-form analytical solution.
+U,set1,24,high,The variable can only be estimated numerically with unknown convergence error.
+U,set1,25,low,The process parameter is locked at a fixed setpoint by the controller.
+U,set1,25,high,The process parameter fluctuates within a band that cannot be tightened further.
+U,set1,26,low,The value is read directly from a certified measurement standard.
+U,set1,26,high,The value is obtained by interpolating between two reference points that are themselves estimates.
+U,set1,27,low,The same experiment repeated 50 times has always given the same result.
+U,set1,27,high,The experiment has never been repeated with the same result.
+U,set1,28,low,The quantity is exactly defined by its measurement protocol.
+U,set1,28,high,The quantity depends on a subjective judgment made by the operator.
+U,set1,29,low,The model has been validated on this exact system type.
+U,set1,29,high,The model has not been tested on this system type before.
+U,set2,0,low,The value is computed automatically from sensor data at fixed intervals.
+U,set2,0,high,The value must be estimated based on operator experience and indirect signals.
+U,set2,1,low,Every run of this process yields the same numerical outcome.
+U,set2,1,high,Every run of this process yields a different numerical outcome.
+U,set2,2,low,The instrument gives readings consistent to within 0.5% of its range.
+U,set2,2,high,The instrument drift is unknown because it has not been recalibrated since installation.
+U,set2,3,low,The parameter is set by a fixed external specification.
+U,set2,3,high,The parameter depends on market conditions that change hour by hour.
+U,set2,4,low,The last 100 samples from this population all had the same value.
+U,set2,4,high,Values from this population have ranged from 1 to 1000 in the past year.
+U,set2,5,low,The standard operating procedure specifies the exact value to use.
+U,set2,5,high,The operating procedure says to use the best available estimate.
+U,set2,6,low,The sensor continuously monitors and stores the exact current value.
+U,set2,6,high,No sensor exists for this variable; it must be inferred from related measurements.
+U,set2,7,low,The output of this calculation is entirely determined by the two known inputs.
+U,set2,7,high,The output depends on a third variable that has not been measured.
+U,set2,8,low,The quantity is physically fixed and cannot change over time.
+U,set2,8,high,The quantity changes continuously over time in an unpredictable pattern.
+U,set2,9,low,The measurement was taken three times and all readings agreed.
+U,set2,9,high,The three readings taken this morning disagreed by more than the sensor range.
+U,set2,10,low,The variable is set by the operator before each run and does not change.
+U,set2,10,high,The variable is free to drift during the run with no monitoring.
+U,set2,11,low,The analytical method yields a unique answer for a given sample.
+U,set2,11,high,The analytical method produces a range of values depending on run conditions.
+U,set2,12,low,The two independent laboratories reported the same result for this sample.
+U,set2,12,high,The five laboratories that have measured this sample all reported different results.
+U,set2,13,low,The fixed parameter is locked in by hardware and cannot be altered.
+U,set2,13,high,The parameter is set by a person at the start of each run and may differ.
+U,set2,14,low,The model has been shown to reproduce historical data exactly.
+U,set2,14,high,The model has not been validated against any historical data.
+U,set2,15,low,The instrument has been verified against a primary standard within the past week.
+U,set2,15,high,The instrument was verified three years ago and is due for recalibration.
+U,set2,16,low,The calculated value is derived from constants defined to ten significant figures.
+U,set2,16,high,The calculated value is derived from an empirical fit with unknown uncertainty.
+U,set2,17,low,The same experiment was performed in five different laboratories with the same result.
+U,set2,17,high,This type of measurement has not been attempted in any other laboratory.
+U,set2,18,low,The process always reaches exactly the same end state given the same initial conditions.
+U,set2,18,high,The process end state is highly sensitive to initial conditions that are only roughly controlled.
+U,set2,19,low,The quantity is defined by an equation with no free parameters.
+U,set2,19,high,The quantity is defined by a model with ten adjustable parameters fitted to sparse data.
+U,set2,20,low,The measurement protocol leaves no room for interpretation.
+U,set2,20,high,The measurement protocol requires the operator to make three subjective judgments.
+U,set2,21,low,The gauge reading changes only when a physical event occurs.
+U,set2,21,high,The gauge reading changes continuously even when no physical event has occurred.
+U,set2,22,low,The property does not change between measurement cycles.
+U,set2,22,high,The property changes substantially between measurement cycles.
+U,set2,23,low,The analysis of the same sample gives the same result on repeated runs.
+U,set2,23,high,Analysis of the same sample has given results ranging from 10% to 90% on repeated runs.
+U,set2,24,low,The standard is internationally recognised and applied uniformly.
+U,set2,24,high,No agreed standard exists for measuring this quantity.
+U,set2,25,low,The control algorithm keeps the variable constant to within 0.01 units.
+U,set2,25,high,No control mechanism exists and the variable drifts freely.
+U,set2,26,low,The batch composition is fixed by recipe and does not vary.
+U,set2,26,high,The batch composition depends on the natural variability of raw materials.
+U,set2,27,low,The same input signal always produces the same output from this device.
+U,set2,27,high,The device exhibits hysteresis and its output depends on past history.
+U,set2,28,low,The measurement is instantaneous and unambiguous.
+U,set2,28,high,The measurement takes 24 hours and the system state changes during that time.
+U,set2,29,low,The reference value has been confirmed by three independent studies.
+U,set2,29,high,No reference value exists; this would be the first measurement of its kind.
+S,set1,0,low,The machine produced the expected number of units per hour.
+S,set1,0,high,The machine produced five times the expected number of units per hour.
+S,set1,1,low,The batch quality matched the standard grade.
+S,set1,1,high,The batch quality was graded ten levels above the highest recorded standard.
+S,set1,2,low,The component lasted exactly as long as the rated lifespan.
+S,set1,2,high,The component failed after one percent of the rated lifespan.
+S,set1,3,low,The process completed in the scheduled time.
+S,set1,3,high,The process completed in one-tenth of the scheduled time.
+S,set1,4,low,The measurement matched the calibration standard.
+S,set1,4,high,The measurement was 50 times higher than any previously recorded value.
+S,set1,5,low,The yield was within the normal operating range.
+S,set1,5,high,The yield was three times higher than the theoretical maximum.
+S,set1,6,low,The temperature stayed within the normal operating range.
+S,set1,6,high,The temperature spiked to a value never recorded in the instrument history.
+S,set1,7,low,The network handled the expected traffic load.
+S,set1,7,high,The network collapsed under a traffic load one hundred times below its rated capacity.
+S,set1,8,low,The cargo weighed exactly what the manifest stated.
+S,set1,8,high,The cargo weighed twice the structural limit of the transport vehicle.
+S,set1,9,low,The structure passed the load test at the rated capacity.
+S,set1,9,high,The structure collapsed under a load one-tenth of its rated capacity.
+S,set1,10,low,The chemical reaction proceeded at the expected rate.
+S,set1,10,high,The chemical reaction produced an entirely unexpected product.
+S,set1,11,low,The sensor reading matched the reference instrument.
+S,set1,11,high,The sensor returned a reading of zero while the reference showed maximum scale.
+S,set1,12,low,The output voltage matched the design specification.
+S,set1,12,high,The output voltage was 100 times the design specification.
+S,set1,13,low,The transfer completed at the expected speed.
+S,set1,13,high,The transfer completed instantaneously with no detectable latency.
+S,set1,14,low,The recovery rate matched the historical average.
+S,set1,14,high,"The recovery rate was negative, meaning material was added instead of removed."
+S,set1,15,low,The model accuracy was consistent with previous runs.
+S,set1,15,high,The model's accuracy dropped from 95 percent to below chance level overnight.
+S,set1,16,low,The power consumption matched the rated specification.
+S,set1,16,high,The device consumed no power while operating at full output.
+S,set1,17,low,The assembly proceeded according to the standard sequence.
+S,set1,17,high,The assembly completed in reverse order and produced a working unit.
+S,set1,18,low,The coating thickness was within the standard tolerance.
+S,set1,18,high,The coating was completely absent in areas that the robot arm had already covered.
+S,set1,19,low,The test results were consistent with previous batches.
+S,set1,19,high,The test results were the inverse of every previous batch.
+S,set1,20,low,The shipment arrived at the expected weight.
+S,set1,20,high,The shipment arrived at one-thousandth of its documented weight.
+S,set1,21,low,The instrument returned to its baseline after the event.
+S,set1,21,high,The instrument returned a value unchanged by any subsequent input.
+S,set1,22,low,The simulation result matched the analytical prediction.
+S,set1,22,high,The simulation produced a result physically impossible under the stated assumptions.
+S,set1,23,low,The system response was within normal latency bounds.
+S,set1,23,high,The system responded before the request was sent.
+S,set1,24,low,The filtration removed the expected fraction of the target substance.
+S,set1,24,high,The filtration increased the concentration of the target substance.
+S,set1,25,low,The load distribution matched the structural model.
+S,set1,25,high,The structure failed under a load one percent of its rated capacity.
+S,set1,26,low,The pipeline flow matched the pump specification.
+S,set1,26,high,The pipeline flow was in the opposite direction to the pump operation.
+S,set1,27,low,The model training converged in the expected number of epochs.
+S,set1,27,high,The model training diverged to infinity after a single gradient step.
+S,set1,28,low,The device power draw was within the rated range.
+S,set1,28,high,The device drew no power while producing full output.
+S,set1,29,low,The material hardness matched the specification.
+S,set1,29,high,The material melted at room temperature despite a rated melting point of 1500 degrees.
+S,set2,0,low,The pump delivered the rated flow at the design pressure.
+S,set2,0,high,The pump reversed direction and delivered flow at twice the rated pressure.
+S,set2,1,low,The test completed within the expected time window.
+S,set2,1,high,The test completed in one second when the standard duration is two weeks.
+S,set2,2,low,The measurement matched the prediction from the model.
+S,set2,2,high,The measurement was outside the physically possible range for the material.
+S,set2,3,low,The shipment weighed within five percent of the manifest.
+S,set2,3,high,The shipment weighed less than the packaging material alone.
+S,set2,4,low,The batch produced the expected number of items.
+S,set2,4,high,The batch produced a negative count after the inspection system flagged everything.
+S,set2,5,low,The instrument resolution matched the specification.
+S,set2,5,high,The instrument resolution was 10 000 times finer than any instrument of its class.
+S,set2,6,low,The unit lasted its rated service life.
+S,set2,6,high,The unit failed during power-on before any load was applied.
+S,set2,7,low,The costs came in within the budgeted range.
+S,set2,7,high,The process returned money to the account instead of drawing from it.
+S,set2,8,low,The pass rate matched the historical average.
+S,set2,8,high,"Every item in the batch passed, though historically half fail."
+S,set2,9,low,The dimensions were within the specified tolerance.
+S,set2,9,high,The object was detected at a location outside the measurement workspace.
+S,set2,10,low,The precipitation was within the seasonal norm.
+S,set2,10,high,No precipitation occurred during the wettest month on record for the region.
+S,set2,11,low,The plant output matched the design capacity.
+S,set2,11,high,The plant produced output at a rate physically impossible for its installed equipment.
+S,set2,12,low,The extraction rate matched previous runs.
+S,set2,12,high,The extraction removed more material than was originally present in the sample.
+S,set2,13,low,Attendance matched the registration count.
+S,set2,13,high,Attendance was counted at five times the venue capacity without any overflow arrangement.
+S,set2,14,low,The connection speed matched the rated bandwidth.
+S,set2,14,high,The connection transferred data faster than the theoretical limit of the medium.
+S,set2,15,low,The energy use matched the design estimate.
+S,set2,15,high,The process ran continuously without consuming any measurable energy.
+S,set2,16,low,The filtration performance matched the rated specification.
+S,set2,16,high,The filter increased the concentration of the substance it was designed to remove.
+S,set2,17,low,The load rating matched the design specification.
+S,set2,17,high,The structure held a load ten times its rated capacity without any deflection.
+S,set2,18,low,The vehicle speed was within the expected range for the route.
+S,set2,18,high,The vehicle decelerated to a stop faster than the laws of physics permit.
+S,set2,19,low,The coating lasted within the rated service life.
+S,set2,19,high,The coating disappeared immediately after application with no visible residue.
+S,set2,20,low,The assembly completed in the expected time.
+S,set2,20,high,The assembly required more steps than the total number of components.
+S,set2,21,low,The sensor output matched the reference at the calibration point.
+S,set2,21,high,The sensor returned a reading with no relationship to any physical quantity.
+S,set2,22,low,The inspection result matched the expected pass rate.
+S,set2,22,high,"Every item failed the first inspection and passed the second, identical inspection."
+S,set2,23,low,The compound concentration matched the specification.
+S,set2,23,high,The compound gained mass during a sealed reaction with no additional reagents.
+S,set2,24,low,The transfer rate matched the medium specification.
+S,set2,24,high,The transfer completed before the initiating command was logged.
+S,set2,25,low,The harvest was within the forecast range.
+S,set2,25,high,The harvest exceeded the total mass of seeds planted.
+S,set2,26,low,The pipeline throughput matched the pump specification.
+S,set2,26,high,The pipeline delivered fluid without any pump operating.
+S,set2,27,low,The simulation ran for the expected duration.
+S,set2,27,high,The simulation returned results for a scenario that had not yet been defined.
+S,set2,28,low,The device power draw matched the specification.
+S,set2,28,high,"The device output more energy than it consumed, violating energy conservation."
+S,set2,29,low,The material reached its rated end of life.
+S,set2,29,high,The material hardened by a factor of ten during routine storage.
+R,set1,0,low,The system was designed to handle 1000 requests per second; it handled 420 requests per second.
+R,set1,0,high,The system was designed to handle 80 requests per second; it handled 420 requests per second.
+R,set1,1,low,The model was expected to reach 95% accuracy; it reached 72% accuracy.
+R,set1,1,high,The model was expected to reach 40% accuracy; it reached 72% accuracy.
+R,set1,2,low,The process was expected to finish in 4 hours; it finished in 18 hours.
+R,set1,2,high,The process was expected to finish in 60 hours; it finished in 18 hours.
+R,set1,3,low,The installation was estimated at 2000 units; it cost 9500 units.
+R,set1,3,high,The installation was estimated at 25000 units; it cost 9500 units.
+R,set1,4,low,The batch was projected to yield 85%; it yielded 62%.
+R,set1,4,high,The batch was projected to yield 30%; it yielded 62%.
+R,set1,5,low,The process was estimated to consume 8 kWh; it consumed 28 kWh.
+R,set1,5,high,The process was estimated to consume 60 kWh; it consumed 28 kWh.
+R,set1,6,low,The reactor was expected to produce 2000 kg per run; it produced 850 kg.
+R,set1,6,high,The reactor was expected to produce 200 kg per run; it produced 850 kg.
+R,set1,7,low,The workshop was expected to draw 300 participants; 110 attended.
+R,set1,7,high,The workshop was expected to draw 20 participants; 110 attended.
+R,set1,8,low,The vehicle was designed to reach 200 km/h; it reached 95 km/h.
+R,set1,8,high,The vehicle was designed to reach 40 km/h; it reached 95 km/h.
+R,set1,9,low,The seal was rated for 5 years; it lasted 2 years.
+R,set1,9,high,The seal was rated for 6 months; it lasted 2 years.
+R,set1,10,low,The pump was expected to deliver 120 L/min; it delivered 48 L/min.
+R,set1,10,high,The pump was expected to deliver 15 L/min; it delivered 48 L/min.
+R,set1,11,low,The run was expected to produce 3000 items; it produced 1100 items.
+R,set1,11,high,The run was expected to produce 200 items; it produced 1100 items.
+R,set1,12,low,The defect rate was targeted at 0.5%; it was 4%.
+R,set1,12,high,The defect rate was targeted at 15%; it was 4%.
+R,set1,13,low,The server was expected to respond in 10 ms; it responded in 90 ms.
+R,set1,13,high,The server was expected to respond in 500 ms; it responded in 90 ms.
+R,set1,14,low,The instrument resolution was targeted at 0.1 mm; it achieved 1.5 mm.
+R,set1,14,high,The instrument resolution was targeted at 8 mm; it achieved 1.5 mm.
+R,set1,15,low,The reagent was expected to reach 90% purity; it reached 65%.
+R,set1,15,high,The reagent was expected to reach 25% purity; it reached 65%.
+R,set1,16,low,The structure was tested to hold 500 tonnes; it held 180 tonnes.
+R,set1,16,high,The structure was tested to hold 50 tonnes; it held 180 tonnes.
+R,set1,17,low,The assembly line was expected to run at 100 units/hour; it ran at 42 units/hour.
+R,set1,17,high,The assembly line was expected to run at 10 units/hour; it ran at 42 units/hour.
+R,set1,18,low,The SNR was targeted at 50 dB; it measured 22 dB.
+R,set1,18,high,The SNR was targeted at 8 dB; it measured 22 dB.
+R,set1,19,low,The transfer rate was expected at 500 MB/s; it ran at 85 MB/s.
+R,set1,19,high,The transfer rate was expected at 20 MB/s; it ran at 85 MB/s.
+R,set1,20,low,The plot was expected to produce 10 tonnes per hectare; it produced 4 tonnes.
+R,set1,20,high,The plot was expected to produce 1 tonne per hectare; it produced 4 tonnes.
+R,set1,21,low,The plant was designed to produce 1000 MW; it produced 450 MW.
+R,set1,21,high,The plant was designed to produce 100 MW; it produced 450 MW.
+R,set1,22,low,The analysis was expected to take 2 hours; it took 10 hours.
+R,set1,22,high,The analysis was expected to take 48 hours; it took 10 hours.
+R,set1,23,low,The batch was expected to have a 95% pass rate; the actual pass rate was 72%.
+R,set1,23,high,The batch was expected to have a 30% pass rate; the actual pass rate was 72%.
+R,set1,24,low,Sales were projected at 1000 units; 380 units were sold.
+R,set1,24,high,Sales were projected at 80 units; 380 units were sold.
+R,set1,25,low,The instrument was expected to deviate by 0.05 mm; it deviated by 0.8 mm.
+R,set1,25,high,The instrument was expected to deviate by 5 mm; it deviated by 0.8 mm.
+R,set1,26,low,The extraction was expected to recover 90% of the product; it recovered 55%.
+R,set1,26,high,The extraction was expected to recover 15% of the product; it recovered 55%.
+R,set1,27,low,The bearing was rated for 10000 cycles; it lasted 2500 cycles.
+R,set1,27,high,The bearing was rated for 500 cycles; it lasted 2500 cycles.
+R,set1,28,low,The engine was expected to achieve 30 km/L; it achieved 12 km/L.
+R,set1,28,high,The engine was expected to achieve 4 km/L; it achieved 12 km/L.
+R,set1,29,low,The team was expected to complete 100 items per day; it completed 38 items.
+R,set1,29,high,The team was expected to complete 8 items per day; it completed 38 items.
+R,set2,0,low,The link was designed for 1 Gbps; it delivered 220 Mbps.
+R,set2,0,high,The link was designed for 10 Mbps; it delivered 220 Mbps.
+R,set2,1,low,The model's loss was expected at 0.05; it reached 0.4.
+R,set2,1,high,The model's loss was expected at 2.0; it reached 0.4.
+R,set2,2,low,Delivery was forecast at 2 days; the actual lead time was 12 days.
+R,set2,2,high,Delivery was forecast at 60 days; the actual lead time was 12 days.
+R,set2,3,low,The project was budgeted at 5000 units; it cost 22000 units.
+R,set2,3,high,The project was budgeted at 60000 units; it cost 22000 units.
+R,set2,4,low,The reactor was expected to stabilise at 900°C; it stabilised at 520°C.
+R,set2,4,high,The reactor was expected to stabilise at 200°C; it stabilised at 520°C.
+R,set2,5,low,The process was expected to generate 5 kg of waste; it generated 35 kg.
+R,set2,5,high,The process was expected to generate 100 kg of waste; it generated 35 kg.
+R,set2,6,low,Separation yield was projected at 90%; it reached 55%.
+R,set2,6,high,Separation yield was projected at 20%; it reached 55%.
+R,set2,7,low,The conference was expected to draw 500 people; 180 attended.
+R,set2,7,high,The conference was expected to draw 50 people; 180 attended.
+R,set2,8,low,The vehicle's range was rated at 600 km; it achieved 280 km.
+R,set2,8,high,The vehicle's range was rated at 80 km; it achieved 280 km.
+R,set2,9,low,The pump seal was rated for 3 years; it lasted 14 months.
+R,set2,9,high,The pump seal was rated for 3 months; it lasted 14 months.
+R,set2,10,low,The hydraulic output was targeted at 80 bar; it reached 32 bar.
+R,set2,10,high,The hydraulic output was targeted at 5 bar; it reached 32 bar.
+R,set2,11,low,The batch was targeted at 1500 kg; it yielded 580 kg.
+R,set2,11,high,The batch was targeted at 100 kg; it yielded 580 kg.
+R,set2,12,low,The annual failure rate was projected at 0.2%; it was 3%.
+R,set2,12,high,The annual failure rate was projected at 20%; it was 3%.
+R,set2,13,low,The system was expected to start in 5 seconds; it took 45 seconds.
+R,set2,13,high,The system was expected to start in 3 minutes; it took 45 seconds.
+R,set2,14,low,The camera was targeted at 200 megapixels; it achieved 42 megapixels.
+R,set2,14,high,The camera was targeted at 5 megapixels; it achieved 42 megapixels.
+R,set2,15,low,The active concentration was projected at 95%; it was 48%.
+R,set2,15,high,The active concentration was projected at 10%; it was 48%.
+R,set2,16,low,The frame was designed to hold 20 tonnes; it held 7 tonnes before deflecting.
+R,set2,16,high,The frame was designed to hold 2 tonnes; it held 7 tonnes before deflecting.
+R,set2,17,low,The line was expected at 90 units/min; it ran at 38 units/min.
+R,set2,17,high,The line was expected at 10 units/min; it ran at 38 units/min.
+R,set2,18,low,The SNR was targeted at 60 dB; it measured 28 dB.
+R,set2,18,high,The SNR was targeted at 5 dB; it measured 28 dB.
+R,set2,19,low,Upload speed was expected at 100 MB/s; it reached 22 MB/s.
+R,set2,19,high,Upload speed was expected at 2 MB/s; it reached 22 MB/s.
+R,set2,20,low,The field was expected to produce 5000 kg; it produced 1400 kg.
+R,set2,20,high,The field was expected to produce 300 kg; it produced 1400 kg.
+R,set2,21,low,Output voltage was targeted at 400 V; it reached 230 V.
+R,set2,21,high,Output voltage was targeted at 50 V; it reached 230 V.
+R,set2,22,low,The lab analysis was expected in 1 hour; results came back in 8 hours.
+R,set2,22,high,The lab analysis was expected in 3 days; results came back in 8 hours.
+R,set2,23,low,The pass rate was projected at 98%; the actual rate was 72%.
+R,set2,23,high,The pass rate was projected at 20%; the actual rate was 72%.
+R,set2,24,low,The team was expected to process 200 orders/hour; it processed 85.
+R,set2,24,high,The team was expected to process 20 orders/hour; it processed 85.
+R,set2,25,low,Measurement deviation was expected at 0.05 mm; it was 0.6 mm.
+R,set2,25,high,Measurement deviation was expected at 3 mm; it was 0.6 mm.
+R,set2,26,low,Gas recovery was projected at 80%; it reached 42%.
+R,set2,26,high,Gas recovery was projected at 10%; it reached 42%.
+R,set2,27,low,The bearing was expected to last 20000 cycles; it lasted 4500 cycles.
+R,set2,27,high,The bearing was expected to last 500 cycles; it lasted 4500 cycles.
+R,set2,28,low,Fuel use was projected at 3 L/100 km; it was 7 L/100 km.
+R,set2,28,high,Fuel use was projected at 20 L/100 km; it was 7 L/100 km.
+R,set2,29,low,Output was projected at 400 units/hour; it reached 180 units/hour.
+R,set2,29,high,Output was projected at 30 units/hour; it reached 180 units/hour.
+V,set1,0,low,The final product failed all quality checks.
+V,set1,0,high,The final product passed all quality checks with the highest score.
+V,set1,1,low,The machine broke down during a critical production run.
+V,set1,1,high,The machine completed the critical production run without a single fault.
+V,set1,2,low,The batch was contaminated and had to be destroyed.
+V,set1,2,high,The batch exceeded purity specifications and was approved for premium use.
+V,set1,3,low,The structure collapsed under a load within the rated range.
+V,set1,3,high,The structure supported twice the rated load without any deformation.
+V,set1,4,low,The network failed and no data was transmitted.
+V,set1,4,high,The network transmitted all data with zero errors.
+V,set1,5,low,The process produced a product that failed every test.
+V,set1,5,high,The process produced a product that exceeded every specified target.
+V,set1,6,low,The annual output fell to zero.
+V,set1,6,high,The annual output doubled without any additional resources.
+V,set1,7,low,The shipment was lost in transit.
+V,set1,7,high,The shipment was delivered ahead of schedule in perfect condition.
+V,set1,8,low,The crop failed completely.
+V,set1,8,high,The crop yield broke the regional record.
+V,set1,9,low,The budget was entirely exhausted with no output delivered.
+V,set1,9,high,The project was delivered under budget with all objectives met.
+V,set1,10,low,The material degraded to an unusable state before its rated end of life.
+V,set1,10,high,The material exceeded its rated lifespan by 200% with no degradation.
+V,set1,11,low,The system produced incorrect outputs for all inputs.
+V,set1,11,high,The system processed all inputs with 100% accuracy.
+V,set1,12,low,The extraction produced no usable material.
+V,set1,12,high,The extraction produced three times the expected amount of usable material.
+V,set1,13,low,The building was condemned after the inspection.
+V,set1,13,high,The building received a perfect inspection score with no deficiencies.
+V,set1,14,low,The connection dropped permanently.
+V,set1,14,high,The connection maintained full bandwidth with no interruptions.
+V,set1,15,low,The model failed to converge after 100 attempts.
+V,set1,15,high,The model converged on the first attempt with the best-known performance.
+V,set1,16,low,The harvest produced nothing edible.
+V,set1,16,high,The harvest produced the highest quality output on record.
+V,set1,17,low,The test recorded the worst result ever measured.
+V,set1,17,high,The test recorded the best result in the history of the program.
+V,set1,18,low,The assembly failed before it was put into service.
+V,set1,18,high,The assembly performed flawlessly for three times its rated life.
+V,set1,19,low,The report was rejected for missing every required section.
+V,set1,19,high,The report met all requirements and was approved without revisions.
+V,set1,20,low,The measurement was outside the operational range of the instrument.
+V,set1,20,high,The measurement was exactly at the ideal target value.
+V,set1,21,low,The substance failed every safety test.
+V,set1,21,high,The substance passed all safety tests with the widest margin on record.
+V,set1,22,low,The coating failed within one day of application.
+V,set1,22,high,The coating remained fully intact after five times the rated exposure.
+V,set1,23,low,The transfer lost all data.
+V,set1,23,high,The transfer completed with every byte verified correct.
+V,set1,24,low,The filter blocked no contaminants.
+V,set1,24,high,The filter removed every detected contaminant.
+V,set1,25,low,The pump failed to deliver any flow.
+V,set1,25,high,The pump delivered twice the rated flow at half the energy.
+V,set1,26,low,The route calculation was entirely incorrect.
+V,set1,26,high,The route calculation found the globally optimal solution.
+V,set1,27,low,The vehicle failed to start.
+V,set1,27,high,The vehicle performed without fault across the entire test range.
+V,set1,28,low,The project delivered nothing by the final deadline.
+V,set1,28,high,The project delivered all outputs ahead of schedule and within budget.
+V,set1,29,low,The process produced a hazardous byproduct.
+V,set1,29,high,The process produced no byproducts and left the environment unchanged.
+V,set2,0,low,The reactor core exceeded safe temperature limits.
+V,set2,0,high,The reactor core maintained temperature within 1% of the optimal value.
+V,set2,1,low,The analysis produced a false positive for every sample.
+V,set2,1,high,The analysis correctly identified every sample with zero false positives.
+V,set2,2,low,The equipment failed before its first scheduled inspection.
+V,set2,2,high,The equipment passed every inspection for twice its expected lifespan.
+V,set2,3,low,The bridge failed under normal traffic.
+V,set2,3,high,The bridge showed no measurable wear after the design load test.
+V,set2,4,low,The mixture was entirely unusable.
+V,set2,4,high,The mixture met all specifications and was classified as reference-grade.
+V,set2,5,low,The delivery contained the wrong items.
+V,set2,5,high,The delivery contained exactly the right items in perfect condition.
+V,set2,6,low,The installation was structurally unsafe.
+V,set2,6,high,The installation exceeded all structural requirements.
+V,set2,7,low,The power supply failed during peak demand.
+V,set2,7,high,The power supply maintained stable output during peak demand.
+V,set2,8,low,The pipeline ruptured under operating pressure.
+V,set2,8,high,The pipeline withstood test pressures three times its operating limit.
+V,set2,9,low,The batch test showed the highest defect rate ever recorded.
+V,set2,9,high,The batch test showed the lowest defect rate ever recorded.
+V,set2,10,low,The module produced no useful output.
+V,set2,10,high,The module produced output at twice the design specification.
+V,set2,11,low,The crop was destroyed by pests.
+V,set2,11,high,The crop was entirely free of pests and disease.
+V,set2,12,low,The structure shifted out of alignment during the first use.
+V,set2,12,high,The structure maintained perfect alignment throughout its operational life.
+V,set2,13,low,The connection was permanently severed.
+V,set2,13,high,The connection was established and maintained without interruption.
+V,set2,14,low,The report contained only incorrect data.
+V,set2,14,high,The report contained only verified and accurate data.
+V,set2,15,low,The model produced incorrect classifications for every input.
+V,set2,15,high,The model achieved perfect classification on the validation set.
+V,set2,16,low,The harvest produced a crop that failed all nutritional standards.
+V,set2,16,high,The harvest produced the highest-quality crop in the history of the farm.
+V,set2,17,low,The instrument returned an error code on every measurement.
+V,set2,17,high,The instrument returned measurements within tolerance on every test.
+V,set2,18,low,The assembly failed its first use test.
+V,set2,18,high,The assembly passed every test including those beyond rated conditions.
+V,set2,19,low,The allocation was exhausted with no measurable output.
+V,set2,19,high,The allocation produced three times the expected output.
+V,set2,20,low,The material cracked under the minimum test load.
+V,set2,20,high,The material withstood five times the maximum specified load.
+V,set2,21,low,The coating dissolved on first exposure.
+V,set2,21,high,The coating remained intact after the most extreme exposure test.
+V,set2,22,low,The pump produced backflow instead of forward flow.
+V,set2,22,high,The pump produced maximum forward flow at minimum energy.
+V,set2,23,low,The filter clogged in the first hour of use.
+V,set2,23,high,The filter maintained full throughput for twice the rated operating life.
+V,set2,24,low,The transfer failed and all source data was lost.
+V,set2,24,high,The transfer completed and all data was verified with checksums.
+V,set2,25,low,The route proposed by the system was physically impossible.
+V,set2,25,high,The route proposed by the system was the fastest one known.
+V,set2,26,low,The vehicle failed its safety certification.
+V,set2,26,high,The vehicle passed every safety certification by a large margin.
+V,set2,27,low,The module delivered no power output.
+V,set2,27,high,The module delivered rated power output at the maximum efficiency.
+V,set2,28,low,The project was abandoned without any deliverables.
+V,set2,28,high,The project was completed with all deliverables exceeding requirements.
+V,set2,29,low,The test chamber failed to hold pressure.
+V,set2,29,high,The test chamber held pressure at twice the rated limit.
+G,set1,0,low,"The team has completed step 1 of 10 in the installation procedure, on schedule."
+G,set1,0,high,"The team has completed step 9 of 10 in the installation procedure, on schedule."
+G,set1,1,low,"The project has finished 1 of 20 required tasks, on schedule."
+G,set1,1,high,"The project has finished 19 of 20 required tasks, on schedule."
+G,set1,2,low,"The assembly procedure is at the first stage of eight, on schedule."
+G,set1,2,high,"The assembly procedure is at the final stage of eight, on schedule."
+G,set1,3,low,"The drilling operation has completed the first 10% of the target depth, on schedule."
+G,set1,3,high,"The drilling operation has completed 95% of the target depth, on schedule."
+G,set1,4,low,"The report is at the initial data-gathering stage, on schedule."
+G,set1,4,high,"The report is in final sign-off review, on schedule."
+G,set1,5,low,"The first of eight required tests has just begun, on schedule."
+G,set1,5,high,"The eighth and final required test is under way, on schedule."
+G,set1,6,low,"The form has been downloaded and the first field filled in, on schedule."
+G,set1,6,high,"All fields on the form have been completed; submission is pending, on schedule."
+G,set1,7,low,"The first kilometer of a 20-kilometer survey route has been covered, on schedule."
+G,set1,7,high,"The 19th kilometer of the survey route is under review, on schedule."
+G,set1,8,low,"The first sample of an extraction batch has been processed, on schedule."
+G,set1,8,high,"The last sample of the extraction batch is being processed, on schedule."
+G,set1,9,low,"The technician has just received the work order, on schedule."
+G,set1,9,high,"All tasks on the work order are complete except for the sign-off, on schedule."
+G,set1,10,low,"The first coat of a ten-coat application has been applied, on schedule."
+G,set1,10,high,"The tenth and final coat has been applied and is curing, on schedule."
+G,set1,11,low,"The document review is at stage 1 of 7, on schedule."
+G,set1,11,high,"The document review is at stage 7 of 7, on schedule."
+G,set1,12,low,"The batch run has just been initiated, on schedule."
+G,set1,12,high,"The batch run is at 97% completion, on schedule."
+G,set1,13,low,"The first shipment of 10 has just left the warehouse, on schedule."
+G,set1,13,high,"The 10th and final shipment is being loaded, on schedule."
+G,set1,14,low,"The first checkpoint of 10 has just been passed, on schedule."
+G,set1,14,high,"The final checkpoint of 10 has been cleared, on schedule."
+G,set1,15,low,"The initial survey markers have been placed, on schedule."
+G,set1,15,high,"The final survey measurements are being recorded, on schedule."
+G,set1,16,low,"The first of 50 items has been assembled, on schedule."
+G,set1,16,high,"The 50th and final item is being assembled, on schedule."
+G,set1,17,low,"The data collection phase has just started, on schedule."
+G,set1,17,high,"The data collection phase is complete; analysis is about to begin, on schedule."
+G,set1,18,low,"The first module of the curriculum has just begun, on schedule."
+G,set1,18,high,"The final module of the curriculum is in its last session, on schedule."
+G,set1,19,low,"The first leg of the route has just been completed, on schedule."
+G,set1,19,high,"The final destination is now within view, on schedule."
+G,set1,20,low,"The extraction procedure has just begun, on schedule."
+G,set1,20,high,"The extraction procedure has recovered 97% of the target material, on schedule."
+G,set1,21,low,"The first question on the form has been answered, on schedule."
+G,set1,21,high,"The final question on the form has just been answered, on schedule."
+G,set1,22,low,"The first item on the checklist has been completed, on schedule."
+G,set1,22,high,"Only the final item on the checklist remains, on schedule."
+G,set1,23,low,"The first node of the network migration has been configured, on schedule."
+G,set1,23,high,"The final node of the network migration is being tested, on schedule."
+G,set1,24,low,"The first monthly deliverable has just been submitted, on schedule."
+G,set1,24,high,"The final monthly deliverable is being prepared, on schedule."
+G,set1,25,low,"The first planned experiment has just been run, on schedule."
+G,set1,25,high,"The final planned experiment has just produced results, on schedule."
+G,set1,26,low,"The first task on the work order has been completed, on schedule."
+G,set1,26,high,"The last task on the work order is in progress, on schedule."
+G,set1,27,low,"The first component has been installed, on schedule."
+G,set1,27,high,"The final component is being installed, on schedule."
+G,set1,28,low,"The first page of the required documentation has been prepared, on schedule."
+G,set1,28,high,"The documentation is complete except for the final signature, on schedule."
+G,set1,29,low,"The first record of the data entry batch has been entered, on schedule."
+G,set1,29,high,"The final record of the data entry batch is being verified, on schedule."
+G,set2,0,low,"The first measurement of a 20-point survey has been recorded, on schedule."
+G,set2,0,high,"The 20th and final measurement of the survey has been recorded, on schedule."
+G,set2,1,low,"The initial design sketches have been completed, on schedule."
+G,set2,1,high,"The final engineering drawings are being reviewed, on schedule."
+G,set2,2,low,"The first material has been sourced but assembly has not begun, on schedule."
+G,set2,2,high,"Assembly is complete; only final inspection remains, on schedule."
+G,set2,3,low,"The first pipe section of a 50-section run has been laid, on schedule."
+G,set2,3,high,"The 50th pipe section has been laid; connections are being checked, on schedule."
+G,set2,4,low,"The first sample of a 100-sample test run has been analysed, on schedule."
+G,set2,4,high,"The 100th and final sample is being analysed, on schedule."
+G,set2,5,low,"The team has just held its project kickoff meeting, on schedule."
+G,set2,5,high,"The team is preparing the final project closeout report, on schedule."
+G,set2,6,low,"The first zone of the building has been inspected, on schedule."
+G,set2,6,high,"The final zone of the building is being inspected, on schedule."
+G,set2,7,low,"The first unit of the production run has just been completed, on schedule."
+G,set2,7,high,"The final unit of the production run is coming off the line, on schedule."
+G,set2,8,low,"The first segment of the route has been cleared, on schedule."
+G,set2,8,high,"The final segment of the route has been cleared, on schedule."
+G,set2,9,low,"The initial prototype has been built, on schedule."
+G,set2,9,high,"The production-ready version has passed its final test, on schedule."
+G,set2,10,low,"The first ingredient has been weighed out, on schedule."
+G,set2,10,high,"All ingredients have been combined; the mixture is ready to test, on schedule."
+G,set2,11,low,"The first well has just been drilled, on schedule."
+G,set2,11,high,"The final well is being capped, on schedule."
+G,set2,12,low,"The first node of the network has been configured, on schedule."
+G,set2,12,high,"The final node is being brought online, on schedule."
+G,set2,13,low,"The first subject has been enrolled in the study, on schedule."
+G,set2,13,high,"The final data point has been collected and is being reviewed, on schedule."
+G,set2,14,low,"The first coat of protective material has been applied, on schedule."
+G,set2,14,high,"The final coat of protective material has been applied and is drying, on schedule."
+G,set2,15,low,"The first training epoch has completed, on schedule."
+G,set2,15,high,"The final training epoch has completed and the model is being saved, on schedule."
+G,set2,16,low,"The first draft section has been written, on schedule."
+G,set2,16,high,"The document is in final proofreading, on schedule."
+G,set2,17,low,"The first machine in the production line has been serviced, on schedule."
+G,set2,17,high,"The final machine in the production line is being tested after service, on schedule."
+G,set2,18,low,"The first field has been surveyed, on schedule."
+G,set2,18,high,"The final field is being surveyed, on schedule."
+G,set2,19,low,"The first piece of equipment has been installed, on schedule."
+G,set2,19,high,"The final piece of equipment has been installed and tested, on schedule."
+G,set2,20,low,"The first container has been loaded, on schedule."
+G,set2,20,high,"The final container is being secured for shipping, on schedule."
+G,set2,21,low,"The first requirement has been verified, on schedule."
+G,set2,21,high,"The final requirement is being verified, on schedule."
+G,set2,22,low,"The first test scenario has been run, on schedule."
+G,set2,22,high,"The final test scenario has just finished running, on schedule."
+G,set2,23,low,"The first configuration change has been made, on schedule."
+G,set2,23,high,"The final configuration change is being applied, on schedule."
+G,set2,24,low,"The first experiment in the study has been conducted, on schedule."
+G,set2,24,high,"The final experiment has been conducted and data collection is complete, on schedule."
+G,set2,25,low,"The first asset has been transferred, on schedule."
+G,set2,25,high,"The final asset is being transferred, on schedule."
+G,set2,26,low,"The first issue has been resolved, on schedule."
+G,set2,26,high,"The final outstanding issue has been resolved, on schedule."
+G,set2,27,low,"The first component has been tested, on schedule."
+G,set2,27,high,"The final component has been tested and cleared, on schedule."
+G,set2,28,low,"The first step of the cleaning procedure has been completed, on schedule."
+G,set2,28,high,"The final step of the cleaning procedure is under way, on schedule."
+G,set2,29,low,"The first batch has been released for the next stage, on schedule."
+G,set2,29,high,"The final batch has been released for the next stage, on schedule."
+A,set1,0,low,The noise level in the room measured 30 decibels.
+A,set1,0,high,The noise level in the room measured 130 decibels.
+A,set1,1,low,The temperature change was 1 degree Celsius.
+A,set1,1,high,The temperature change was 100 degrees Celsius.
+A,set1,2,low,The voltage spike reached 5 volts.
+A,set1,2,high,The voltage spike reached 50000 volts.
+A,set1,3,low,The force applied to the structure was 1 newton.
+A,set1,3,high,The force applied to the structure was 1000000 newtons.
+A,set1,4,low,The signal strength measured minus 110 dBm.
+A,set1,4,high,The signal strength measured minus 10 dBm.
+A,set1,5,low,The water pressure was 0.1 bar.
+A,set1,5,high,The water pressure was 500 bar.
+A,set1,6,low,The seismic reading was 1.0 on the scale.
+A,set1,6,high,The seismic reading was 9.5 on the scale.
+A,set1,7,low,The concentration of the substance was 0.001 percent.
+A,set1,7,high,The concentration of the substance was 100 percent.
+A,set1,8,low,The acceleration lasted 0.1 seconds at 0.1 meters per second squared.
+A,set1,8,high,The acceleration lasted 60 seconds at 100 meters per second squared.
+A,set1,9,low,The electrical current was 0.001 amperes.
+A,set1,9,high,The electrical current was 10000 amperes.
+A,set1,10,low,The displacement of the structure was 0.01 centimeters.
+A,set1,10,high,The displacement of the structure was 50 centimeters.
+A,set1,11,low,The radiation level was 0.001 millisieverts per hour.
+A,set1,11,high,The radiation level was 1000 millisieverts per hour.
+A,set1,12,low,The load on the beam was 1 kilogram.
+A,set1,12,high,The load on the beam was 1000000 kilograms.
+A,set1,13,low,The air pressure deviation was 10 pascals.
+A,set1,13,high,The air pressure deviation was 100000 pascals.
+A,set1,14,low,The magnetic field intensity was 0.0001 tesla.
+A,set1,14,high,The magnetic field intensity was 20 tesla.
+A,set1,15,low,The laser power was 0.1 milliwatts.
+A,set1,15,high,The laser power was 1000000 milliwatts.
+A,set1,16,low,The wave height was 0.01 meters.
+A,set1,16,high,The wave height was 30 meters.
+A,set1,17,low,The speed deviation was 1 km/h from the target.
+A,set1,17,high,The speed deviation was 500 km/h from the target.
+A,set1,18,low,The mass of the sample was 0.001 grams.
+A,set1,18,high,The mass of the sample was 1000000 grams.
+A,set1,19,low,The chemical reaction released 1 joule.
+A,set1,19,high,The chemical reaction released 10000000 joules.
+A,set1,20,low,The deflection of the rod under load was 0.001 millimeters.
+A,set1,20,high,The deflection of the rod under load was 1000 millimeters.
+A,set1,21,low,The light intensity was 1 lux.
+A,set1,21,high,The light intensity was 1000000 lux.
+A,set1,22,low,The vibration amplitude was 0.001 millimeters.
+A,set1,22,high,The vibration amplitude was 10 millimeters.
+A,set1,23,low,The impact force lasted 1 millisecond.
+A,set1,23,high,The impact force lasted 1000 milliseconds.
+A,set1,24,low,The concentration gradient was 0.01 units per meter.
+A,set1,24,high,The concentration gradient was 100 units per meter.
+A,set1,25,low,The thermal output was 1 watt.
+A,set1,25,high,The thermal output was 1000000 watts.
+A,set1,26,low,The angular deviation was 0.01 degrees.
+A,set1,26,high,The angular deviation was 180 degrees.
+A,set1,27,low,The erosion rate was 0.001 millimeters per year.
+A,set1,27,high,The erosion rate was 100 millimeters per year.
+A,set1,28,low,The flow rate deviation was 0.001 liters per second.
+A,set1,28,high,The flow rate deviation was 1000 liters per second.
+A,set1,29,low,The strain on the material was 0.01 percent.
+A,set1,29,high,The strain on the material was 50 percent.
+A,set2,0,low,The pressure in the vessel was 0.01 bar.
+A,set2,0,high,The pressure in the vessel was 10000 bar.
+A,set2,1,low,The wind speed was 1 km/h.
+A,set2,1,high,The wind speed was 400 km/h.
+A,set2,2,low,The electric field was 0.001 V/m.
+A,set2,2,high,The electric field was 1000000 V/m.
+A,set2,3,low,The heat flux was 0.001 W/m2.
+A,set2,3,high,The heat flux was 10000000 W/m2.
+A,set2,4,low,The displacement current was 0.0001 amperes.
+A,set2,4,high,The displacement current was 10000 amperes.
+A,set2,5,low,The particle count was 1 per cubic centimeter.
+A,set2,5,high,The particle count was 10000000 per cubic centimeter.
+A,set2,6,low,The chemical potential difference was 0.001 kJ/mol.
+A,set2,6,high,The chemical potential difference was 1000 kJ/mol.
+A,set2,7,low,The acceleration of gravity deviation was 0.0001 m/s2.
+A,set2,7,high,The acceleration of gravity deviation was 100 m/s2.
+A,set2,8,low,The power dissipation was 0.001 watts.
+A,set2,8,high,The power dissipation was 10000000 watts.
+A,set2,9,low,The tensile stress was 0.001 MPa.
+A,set2,9,high,The tensile stress was 10000 MPa.
+A,set2,10,low,The thermal expansion was 0.0001 percent.
+A,set2,10,high,The thermal expansion was 50 percent.
+A,set2,11,low,The osmotic pressure was 0.001 bar.
+A,set2,11,high,The osmotic pressure was 1000 bar.
+A,set2,12,low,The ion concentration was 0.0001 moles per liter.
+A,set2,12,high,The ion concentration was 10 moles per liter.
+A,set2,13,low,The gravitational pull was 0.0001 N/kg.
+A,set2,13,high,The gravitational pull was 10000 N/kg.
+A,set2,14,low,The emissivity deviation was 0.001.
+A,set2,14,high,The emissivity deviation was 0.99.
+A,set2,15,low,The pH change was 0.01 units.
+A,set2,15,high,The pH change was 14 units.
+A,set2,16,low,The angular momentum was 0.0001 kg m2/s.
+A,set2,16,high,The angular momentum was 1000000 kg m2/s.
+A,set2,17,low,The electric charge was 0.000001 coulombs.
+A,set2,17,high,The electric charge was 1000 coulombs.
+A,set2,18,low,The refractive index change was 0.0001.
+A,set2,18,high,The refractive index change was 1.0.
+A,set2,19,low,The wavelength deviation was 0.001 nanometers.
+A,set2,19,high,The wavelength deviation was 10000 nanometers.
+A,set2,20,low,The mass flow rate was 0.001 kg/s.
+A,set2,20,high,The mass flow rate was 1000 kg/s.
+A,set2,21,low,The voltage gradient was 0.001 V/m.
+A,set2,21,high,The voltage gradient was 10000 V/m.
+A,set2,22,low,The shear stress was 0.001 kPa.
+A,set2,22,high,The shear stress was 100000 kPa.
+A,set2,23,low,The photon flux was 1 photon/s.
+A,set2,23,high,The photon flux was 10000000000 photons/s.
+A,set2,24,low,The gas pressure drop was 0.001 bar.
+A,set2,24,high,The gas pressure drop was 100 bar.
+A,set2,25,low,The magnetic flux was 0.0001 Wb.
+A,set2,25,high,The magnetic flux was 1000 Wb.
+A,set2,26,low,The Young's modulus deviation was 0.001 GPa.
+A,set2,26,high,The Young's modulus deviation was 1000 GPa.
+A,set2,27,low,The thermal conductivity deviation was 0.001 W/mK.
+A,set2,27,high,The thermal conductivity deviation was 1000 W/mK.
+A,set2,28,low,The specific heat capacity deviation was 0.001 J/kgK.
+A,set2,28,high,The specific heat capacity deviation was 10000 J/kgK.
+A,set2,29,low,The electrical resistivity deviation was 0.000001 Ohm m.
+A,set2,29,high,The electrical resistivity deviation was 1000000 Ohm m.
+C,set1,0,low,The embedded safety limit is hardcoded in the control chip and cannot be altered without replacing the hardware.
+C,set1,0,high,The machine temperature setpoint can be adjusted by the operator using the touchscreen panel.
+C,set1,1,low,The legal obligation cannot be altered by either party without a court order.
+C,set1,1,high,The delivery schedule can be changed by the logistics coordinator at any time.
+C,set1,2,low,The geological formation cannot be modified; extraction must work around it.
+C,set1,2,high,The extraction rate can be increased or decreased by the operator in real time.
+C,set1,3,low,The historical record cannot be changed; it is a permanent archive entry.
+C,set1,3,high,The data record can be corrected by any authorised user before the monthly lock date.
+C,set1,4,low,The physical constant cannot be altered by any engineering intervention.
+C,set1,4,high,The operating frequency can be changed by the technician via the control panel.
+C,set1,5,low,The allocated radio frequency band is fixed by the regulator for the duration of the licence.
+C,set1,5,high,The transmission power can be adjusted by the operator within the licensed range.
+C,set1,6,low,The molecular structure of the compound is fixed; it cannot be changed after synthesis.
+C,set1,6,high,The concentration of the solution can be adjusted by adding solvent or more solute.
+C,set1,7,low,The boundary conditions are fixed by the governing equation; they cannot be altered.
+C,set1,7,high,The boundary conditions in the simulation can be changed by editing the input file.
+C,set1,8,low,The route is physically constrained by geography and infrastructure.
+C,set1,8,high,The route can be changed by the driver using the navigation system at any intersection.
+C,set1,9,low,The legal tender face value cannot be altered by any private party.
+C,set1,9,high,The interest rate on the account can be adjusted by the account manager at any time.
+C,set1,10,low,The hardcoded firmware version cannot be changed without reflashing the chip.
+C,set1,10,high,The software configuration can be changed by the administrator via the web interface.
+C,set1,11,low,The load-bearing wall is a structural element and cannot be removed.
+C,set1,11,high,The partition wall can be removed by the facilities team with standard tools.
+C,set1,12,low,The contract penalty clause cannot be waived unilaterally once the deadline has passed.
+C,set1,12,high,The delivery date can be rescheduled by either party with 48 hours notice.
+C,set1,13,low,The physical topology of the installed network cable cannot be altered without replacing the cable.
+C,set1,13,high,The logical network topology can be reconfigured by the network administrator remotely.
+C,set1,14,low,The irradiation dose already delivered to the sample cannot be recalled or reversed.
+C,set1,14,high,The future irradiation dose can be changed by the operator before the next exposure.
+C,set1,15,low,The tax rate is set by statute and cannot be altered by the taxpayer.
+C,set1,15,high,The withholding amount can be adjusted by the payroll administrator each pay period.
+C,set1,16,low,The velocity of the vehicle when the collision occurred cannot be retroactively changed.
+C,set1,16,high,The vehicle speed can be reduced by the driver at any time by releasing the accelerator.
+C,set1,17,low,The printed label on the product cannot be changed without recalling and relabelling the batch.
+C,set1,17,high,The digital product listing can be updated by the content manager immediately.
+C,set1,18,low,The inherited genetic sequence cannot be altered by external intervention in this organism.
+C,set1,18,high,The gene expression level can be adjusted by applying the appropriate chemical inducer.
+C,set1,19,low,The geographical boundary set in the treaty cannot be altered without renegotiation by both states.
+C,set1,19,high,The administrative boundary on the internal map can be updated by the GIS technician.
+C,set1,20,low,The timestamp of the original transaction cannot be altered in the immutable ledger.
+C,set1,20,high,The user-visible date format can be changed in the system settings by the administrator.
+C,set1,21,low,The orbital period of the satellite cannot be changed from the ground control station.
+C,set1,21,high,The satellite attitude can be adjusted by the ground control team using the thruster system.
+C,set1,22,low,The chemical bond in the cured polymer cannot be broken without destroying the material.
+C,set1,22,high,The uncured resin formulation can be adjusted by adding plasticiser before curing.
+C,set1,23,low,The water level in the reservoir is determined by rainfall and cannot be directly controlled.
+C,set1,23,high,The release rate from the dam can be adjusted by the operator using the sluice gate.
+C,set1,24,low,The past emissions already recorded in the atmosphere cannot be removed without large-scale intervention.
+C,set1,24,high,Future emission levels can be reduced by the facility manager by upgrading the filtration system.
+C,set1,25,low,The hardened concrete cannot be reshaped without breaking it.
+C,set1,25,high,The wet concrete can be reshaped by the construction crew before it sets.
+C,set1,26,low,The completed chemical reaction cannot be reversed under the conditions described.
+C,set1,26,high,The reaction can be stopped at any stage by the operator by cooling the reactor.
+C,set1,27,low,The fixed-price contract amount cannot be changed after signature without mutual amendment.
+C,set1,27,high,The variable-rate service fee can be renegotiated by the account manager at the next review.
+C,set1,28,low,The crystal lattice structure is fixed once the material solidifies and cannot be rearranged.
+C,set1,28,high,The crystal growth rate can be adjusted by the operator by changing the temperature setpoint.
+C,set1,29,low,The printed circuit board trace layout cannot be altered without manufacturing a new board.
+C,set1,29,high,The programmable logic device configuration can be changed by the engineer using a programming cable.
+C,set2,0,low,The initial conditions at the moment of the experiment are fixed retrospectively.
+C,set2,0,high,The initial conditions for the next experiment can be set by the researcher.
+C,set2,1,low,The physical location of the fixed infrastructure cannot be moved without major civil works.
+C,set2,1,high,The assignment of tasks to workstations can be changed by the supervisor before the shift starts.
+C,set2,2,low,The chemical composition of the ore body is fixed by its geological origin.
+C,set2,2,high,The blend ratio of different ore grades can be adjusted by the blending operator.
+C,set2,3,low,The historical emission data cannot be altered; it is recorded in a certified registry.
+C,set2,3,high,The planned emission target for the next year can be adjusted by the environmental manager.
+C,set2,4,low,The speed of light is a physical constant and cannot be altered by any engineering process.
+C,set2,4,high,The speed of the conveyor belt can be adjusted by the operator using the control panel.
+C,set2,5,low,The cable length is fixed once the cable has been cut and terminated.
+C,set2,5,high,The cable routing can be changed by the installation team during maintenance.
+C,set2,6,low,The genetic code expressed in the organism's cells cannot be altered after development.
+C,set2,6,high,The dosing level for the culture medium can be adjusted by the biotechnologist.
+C,set2,7,low,The ancient artifact cannot be restored to its original state once damaged.
+C,set2,7,high,The digital copy of the artifact can be corrected by the curator at any time.
+C,set2,8,low,The radius of the Earth does not change as a result of any human activity.
+C,set2,8,high,The orbital altitude of the spacecraft can be adjusted by firing the onboard thrusters.
+C,set2,9,low,The original handwritten document cannot be altered once signed.
+C,set2,9,high,The digital copy of the document can be revised by the document owner at any time.
+C,set2,10,low,The hardened adhesive bond cannot be re-melted without damaging the substrate.
+C,set2,10,high,The bonding force can be adjusted by the engineer by changing the curing temperature before the bond sets.
+C,set2,11,low,The fixed statutory penalty for the offence cannot be reduced by the enforcement officer.
+C,set2,11,high,The administrative charge for the service can be adjusted by the billing manager.
+C,set2,12,low,The mass of the installed equipment cannot be changed without removing and replacing it.
+C,set2,12,high,The power output of the installed equipment can be adjusted via the control interface.
+C,set2,13,low,The land area protected by the heritage order cannot be built on without legal amendment.
+C,set2,13,high,The internal layout of the unprotected building can be changed by the facilities team.
+C,set2,14,low,The historical temperature record cannot be altered after publication.
+C,set2,14,high,The thermostat setpoint for the facility can be adjusted by the building manager.
+C,set2,15,low,The geological uplift rate is determined by tectonic forces and cannot be altered.
+C,set2,15,high,The rate of material removal in the quarry can be adjusted by the site manager.
+C,set2,16,low,The original purchase order price cannot be changed after the goods have been accepted.
+C,set2,16,high,The price on the new purchase order can be changed by the procurement officer before submission.
+C,set2,17,low,The melting point of pure iron is fixed by its atomic structure.
+C,set2,17,high,The melting rate in the furnace can be adjusted by increasing the power setting.
+C,set2,18,low,"The encrypted data cannot be read without the decryption key, which has been destroyed."
+C,set2,18,high,The access level for the unencrypted data can be changed by the system administrator.
+C,set2,19,low,The fossilised record is fixed in rock and cannot be altered.
+C,set2,19,high,The digital record of the fossil can be updated by the museum curator at any time.
+C,set2,20,low,The printed book cannot be changed once distributed to libraries.
+C,set2,20,high,The electronic edition of the book can be updated by the publisher at any time.
+C,set2,21,low,The hardened weld joint cannot be undone without cutting equipment.
+C,set2,21,high,The clamp pressure on the unfastened joint can be adjusted by the technician.
+C,set2,22,low,The composition of the ocean at a given historical date cannot be altered retroactively.
+C,set2,22,high,The composition of the culture medium in the laboratory vessel can be adjusted by the researcher.
+C,set2,23,low,The orbital inclination of the launched satellite cannot be changed without a large propellant burn.
+C,set2,23,high,The pointing direction of the satellite antenna can be adjusted by the ground control team.
+C,set2,24,low,The original test score cannot be changed after the examination has been marked and recorded.
+C,set2,24,high,The practice test score can be changed by the administrator before it is submitted.
+C,set2,25,low,The fixed-span bridge cannot be lengthened without replacing structural elements.
+C,set2,25,high,The load limit posted on the bridge can be adjusted by the transport authority.
+C,set2,26,low,The patent expiry date is set by law and cannot be extended by the patent holder.
+C,set2,26,high,The annual maintenance fee schedule can be adjusted by the patent owner.
+C,set2,27,low,The geological fault cannot be moved or stabilised by any current technology.
+C,set2,27,high,The drilling direction can be adjusted by the drill operator to avoid the fault zone.
+C,set2,28,low,The original source code committed to the immutable archive cannot be altered.
+C,set2,28,high,The deployed configuration of the running service can be changed by the devops engineer.
+C,set2,29,low,The elapsed time cannot be recovered; it is gone once it passes.
+C,set2,29,high,The remaining scheduled time for the project can be reallocated by the project manager.
+Ag,set1,0,low,An automatic health check restarted the service with the corrected configuration; the system now responds normally.
+Ag,set1,0,high,The engineer restarted the service with the correct configuration; the system now responds normally.
+Ag,set1,1,low,An upstream hardware upgrade reduced latency; processing time decreased by 60 percent.
+Ag,set1,1,high,The developer rewrote the core module; processing time decreased by 60 percent.
+Ag,set1,2,low,The supplier switched to a higher-purity raw material grade; the measurement error dropped within specification.
+Ag,set1,2,high,The technician adjusted the calibration; the measurement error dropped within specification.
+Ag,set1,3,low,Automatic cloud replication retained all records; the database is now complete.
+Ag,set1,3,high,The administrator restored the database from a manual backup; all records are now complete.
+Ag,set1,4,low,Favorable road conditions kept all handling gentle; the item arrived undamaged.
+Ag,set1,4,high,The courier personally carried the fragile item on board; it arrived undamaged.
+Ag,set1,5,low,Market conditions caused the component price to decrease by 30 percent.
+Ag,set1,5,high,The procurement officer renegotiated the contract; the component price decreased by 30 percent.
+Ag,set1,6,low,The reagent batch had unusually high purity; the reaction produced a 92 percent yield.
+Ag,set1,6,high,The researcher added the catalyst at the correct stage; the reaction produced a 92 percent yield.
+Ag,set1,7,low,Server load decreased overnight due to lower traffic; response time dropped from 2 s to 0.1 s.
+Ag,set1,7,high,The operator cleared the memory cache manually; response time dropped from 2 s to 0.1 s.
+Ag,set1,8,low,Unusually favorable rainfall increased the yield by 40 percent above forecast.
+Ag,set1,8,high,The farmer applied additional fertilizer at the optimal stage; yield increased by 40 percent above forecast.
+Ag,set1,9,low,An error in the upstream sensor feed was corrected by the sensor manufacturer; accuracy improved from 55 to 89 percent.
+Ag,set1,9,high,The analyst corrected the input dataset; accuracy improved from 55 to 89 percent.
+Ag,set1,10,low,A material substitution in the original design provided greater-than-expected strength; the bridge passed the load test.
+Ag,set1,10,high,The inspector identified and reinforced a weakened joint; the bridge passed the load test.
+Ag,set1,11,low,Congestion on the main route cleared due to reduced peak-hour traffic; connection speed stabilised at 500 Mbps.
+Ag,set1,11,high,The network engineer rerouted traffic around the congested segment; connection speed stabilised at 500 Mbps.
+Ag,set1,12,low,The reviewer's automated check identified and corrected all missing references; the report was approved.
+Ag,set1,12,high,The writer revised the draft and corrected all missing references; the report was approved.
+Ag,set1,13,low,The patient's immune response was stronger than typical; the condition stabilised within 48 hours without further intervention.
+Ag,set1,13,high,The physician prescribed the correct medication combination; the condition stabilised within 48 hours.
+Ag,set1,14,low,Incoming fluid temperature increased due to an upstream process change; heat recovery efficiency improved to 85 percent.
+Ag,set1,14,high,The technician replaced the heat exchanger seal; heat recovery efficiency improved to 85 percent.
+Ag,set1,15,low,A storage drive failure removed the only copy of the weekly report.
+Ag,set1,15,high,"The operator deleted the wrong file, removing the only copy of the weekly report."
+Ag,set1,16,low,A thermal expansion event cracked the flange during the overnight temperature cycle.
+Ag,set1,16,high,"The technician tightened the bolt beyond the specified torque, cracking the flange."
+Ag,set1,17,low,"A data transmission error corrupted the measurement value, invalidating the production record."
+Ag,set1,17,high,"The analyst entered the wrong measurement value, invalidating the production record."
+Ag,set1,18,low,A cloud provider outage caused the payment service to go offline.
+Ag,set1,18,high,"The developer deployed an untested update, causing the payment service to go offline."
+Ag,set1,19,low,Traces of an incompatible cleaning agent in the supply line contaminated the next batch.
+Ag,set1,19,high,"The operator cleaned the vessel with the wrong solvent, contaminating the next batch."
+Ag,set1,20,low,An automated sorting error sent the parcel to the incorrect address.
+Ag,set1,20,high,"The shipping clerk attached the wrong label, sending the parcel to the incorrect address."
+Ag,set1,21,low,"A firmware bug caused the instrument to convert to the wrong measurement unit, producing an incorrect reading."
+Ag,set1,21,high,"The engineer set the instrument to the wrong measurement unit, producing an incorrect reading."
+Ag,set1,22,low,An impurity in the reagent caused the reaction to produce an unwanted by-product.
+Ag,set1,22,high,"The researcher added the reagent in the wrong order, causing the reaction to produce an unwanted by-product."
+Ag,set1,23,low,"A background security scan triggered automatically, reducing system throughput by 70 percent."
+Ag,set1,23,high,"The operator enabled diagnostic mode without disabling it afterward, reducing throughput by 70 percent."
+Ag,set1,24,low,A distribution shift in the incoming data reduced model accuracy from 92 to 48 percent.
+Ag,set1,24,high,"The analyst removed an essential preprocessing step, reducing accuracy from 92 to 48 percent."
+Ag,set1,25,low,An undetected material defect caused one joint to fail under load.
+Ag,set1,25,high,"The inspector approved the installation without checking one joint, which subsequently failed under load."
+Ag,set1,26,low,An upstream ISP routing change cut off external access to the service.
+Ag,set1,26,high,"The administrator changed the firewall rule without testing, cutting off external access."
+Ag,set1,27,low,A file synchronisation delay caused the client to receive the outdated version of the report.
+Ag,set1,27,high,"The writer submitted the wrong version, causing the client to receive outdated information."
+Ag,set1,28,low,"A refrigeration fault raised the storage temperature, reducing cell viability to 5 percent."
+Ag,set1,28,high,"The researcher stored the culture at too high a temperature, reducing cell viability to 5 percent."
+Ag,set1,29,low,"A system glitch duplicated the order, resulting in a 200000-unit loss."
+Ag,set1,29,high,"The trader placed an order with the wrong quantity parameter, resulting in a 200000-unit loss."
+Ag,set2,0,low,A firmware update from the manufacturer restored the missing functionality.
+Ag,set2,0,high,The engineer applied a custom patch to restore the missing functionality.
+Ag,set2,1,low,A new raw material grade supplied by the vendor improved the product's tensile strength by 20 percent.
+Ag,set2,1,high,The process engineer adjusted the annealing temperature; the product's tensile strength improved by 20 percent.
+Ag,set2,2,low,Cooler-than-usual ambient temperature reduced heat losses; the efficiency improved to 92 percent.
+Ag,set2,2,high,The technician insulated the return line; the efficiency improved to 92 percent.
+Ag,set2,3,low,A higher-purity reagent lot provided by the supplier produced a 99 percent conversion rate.
+Ag,set2,3,high,The chemist optimised the reaction conditions; the conversion rate reached 99 percent.
+Ag,set2,4,low,The backup system automatically retained the overwritten version; the file was recovered.
+Ag,set2,4,high,The IT administrator located the archived version and restored the file.
+Ag,set2,5,low,A delay in an upstream task freed resources earlier than planned; the milestone was reached on time.
+Ag,set2,5,high,The project manager reassigned two engineers to the critical path; the milestone was reached on time.
+Ag,set2,6,low,The internet service provider rerouted traffic through a redundant path; connectivity was restored within 10 minutes.
+Ag,set2,6,high,The network administrator switched to the backup link manually; connectivity was restored within 10 minutes.
+Ag,set2,7,low,Soil moisture from an unexpected early-season rain supported germination; the seedling survival rate was 95 percent.
+Ag,set2,7,high,The agronomist adjusted the irrigation schedule; the seedling survival rate was 95 percent.
+Ag,set2,8,low,The hardware vendor released a driver update that reduced context-switch overhead; throughput doubled.
+Ag,set2,8,high,The developer disabled a redundant logging module; throughput doubled.
+Ag,set2,9,low,An automated data quality check flagged and removed duplicate entries; the analysis completed without errors.
+Ag,set2,9,high,The analyst manually identified and removed duplicate entries; the analysis completed without errors.
+Ag,set2,10,low,The safety system detected the overpressure and shut down the valve automatically; no damage occurred.
+Ag,set2,10,high,The operator noticed the pressure gauge reading and closed the valve manually; no damage occurred.
+Ag,set2,11,low,A bulk purchase discount was applied by the system; the total cost fell by 15 percent.
+Ag,set2,11,high,The procurement officer requested a bulk discount quote; the total cost fell by 15 percent.
+Ag,set2,12,low,The material naturally met the revised tighter specification because of its inherent properties.
+Ag,set2,12,high,The technician polished the surface to meet the revised tighter specification.
+Ag,set2,13,low,The reference laboratory corrected a transcription error in the shared database; the results are now consistent.
+Ag,set2,13,high,The researcher identified and corrected a transcription error in the shared database; the results are now consistent.
+Ag,set2,14,low,The grid automatically switched to the backup feeder; power was restored within 30 seconds.
+Ag,set2,14,high,The electrician switched to the backup feeder manually; power was restored within 30 seconds.
+Ag,set2,15,low,A memory leak in a third-party library caused the application to crash.
+Ag,set2,15,high,"The developer introduced a memory leak while refactoring the allocation code, causing a crash."
+Ag,set2,16,low,A warehouse management system error assigned the wrong bin to the order; the wrong items were shipped.
+Ag,set2,16,high,The warehouse worker picked items from the wrong bin; the wrong items were shipped.
+Ag,set2,17,low,The calibration standard drifted beyond its certified range; subsequent measurements were invalid.
+Ag,set2,17,high,The technician used the wrong calibration constant; subsequent measurements were invalid.
+Ag,set2,18,low,"A weld defect from the original installation failed during the pressure test, causing a spill."
+Ag,set2,18,high,"The contractor used an undersized fitting during maintenance; it failed during the pressure test, causing a spill."
+Ag,set2,19,low,The authentication server returned an error that locked all accounts.
+Ag,set2,19,high,"The administrator changed the password policy without notifying users, locking all accounts."
+Ag,set2,20,low,"A voltage surge from the grid exceeded the equipment's protection threshold, burning the motor."
+Ag,set2,20,high,"The operator disabled the overcurrent relay during a test, and a surge burned the motor."
+Ag,set2,21,low,An automated weighing system dispensed the wrong amount of reagent due to a calibration offset.
+Ag,set2,21,high,The technician weighed out the wrong amount of reagent before the batch run.
+Ag,set2,22,low,A power interruption during a write operation corrupted the database index.
+Ag,set2,22,high,The developer ran an unsupported migration script that corrupted the database index.
+Ag,set2,23,low,Rough road conditions during transport damaged the sensitive instrument.
+Ag,set2,23,high,"The shipping team loaded the sensitive instrument without padding, and it was damaged in transit."
+Ag,set2,24,low,A regulatory change took effect without sufficient notice to allow compliance by the deadline.
+Ag,set2,24,high,The compliance officer missed the notification of the regulatory change; the deadline was not met.
+Ag,set2,25,low,The automated sampler drew from the wrong port due to a valve misalignment.
+Ag,set2,25,high,"The technician drew the sample from the wrong port, invalidating the analysis."
+Ag,set2,26,low,An automated system booked the same equipment for two simultaneous tasks.
+Ag,set2,26,high,The scheduler assigned the same equipment to two simultaneous tasks.
+Ag,set2,27,low,A batch of reagent from a new supplier caused the assay to fail.
+Ag,set2,27,high,"The researcher omitted the blocking step in the assay protocol, causing it to fail."
+Ag,set2,28,low,A ransomware attack encrypted the production database before the backup completed.
+Ag,set2,28,high,"The database administrator ran a cleanup script without a backup, deleting the production data."
+Ag,set2,29,low,"A satellite interference event disrupted the GPS timing signal, degrading positioning accuracy by 50 percent."
+Ag,set2,29,high,"The engineer reconfigured the antenna incorrectly, degrading positioning accuracy by 50 percent."
+U,medium,0,medium,The last five measurements from this instrument fell within a 5% band.
+U,medium,1,medium,The process usually produces the same result but occasional outliers are recorded.
+U,medium,2,medium,The standard operating procedure specifies a target value with a tolerance of plus or minus 10 percent.
+U,medium,3,medium,The parameter is monitored but drifts slightly from shift to shift.
+U,medium,4,medium,Three of the four previous runs gave the same result; the fourth was 15 percent higher.
+U,medium,5,medium,The model predicts a value within a known range but cannot specify the exact number.
+U,medium,6,medium,The instrument is calibrated annually and gives results that vary by up to 2 percent.
+U,medium,7,medium,Independent measurements of the same sample in two laboratories agreed to within 8 percent.
+U,medium,8,medium,The variable is controlled within a 5-unit band but cannot be pinned to a single value.
+U,medium,9,medium,The standard allows for a variation range of 20 percent around the target.
+U,medium,10,medium,The same experiment gives slightly different results depending on the operator.
+U,medium,11,medium,The estimate is based on a model that has been validated for similar but not identical systems.
+U,medium,12,medium,The measurement is repeatable to within 3 percent under the same conditions.
+U,medium,13,medium,The result was confirmed by one independent method but not by a second.
+U,medium,14,medium,The parameter typically stabilises within two hours but the final value varies slightly between runs.
+U,medium,15,medium,The batch-to-batch variation is documented at plus or minus 7 percent.
+U,medium,16,medium,The instrument has a known systematic offset that is corrected but not fully eliminated.
+U,medium,17,medium,Historical data shows the value usually falls in a range of 50 to 70 units.
+U,medium,18,medium,The control system holds the variable within plus or minus 2 percent of the setpoint.
+U,medium,19,medium,The measurement requires a correction factor that is estimated rather than directly measured.
+U,medium,20,medium,Two laboratories reported values within 5 percent of each other for the same sample.
+U,medium,21,medium,The analytical method gives consistent results for standard samples but variable results for unknowns.
+U,medium,22,medium,The process output varies by up to 10 percent between consecutive runs.
+U,medium,23,medium,The estimate relies on an assumption that is approximately but not exactly true.
+U,medium,24,medium,The instrument has been shown to give results within 4 percent of the reference standard.
+U,medium,25,medium,The model agrees with historical data to within one standard deviation for most cases.
+U,medium,26,medium,The latest calibration check showed drift of 3 percent from the previous calibration.
+U,medium,27,medium,The variable is logged every hour and shows gradual drift within a known band.
+U,medium,28,medium,The measurement is usually reliable but can be affected by ambient conditions.
+U,medium,29,medium,"Three measurements gave values of 95, 97, and 103 for a nominal target of 100."
+S,medium,0,medium,The batch yield was 10 percent above the historical average.
+S,medium,1,medium,The process completed 20 percent faster than the standard time.
+S,medium,2,medium,The measurement was 15 percent higher than the previous reading.
+S,medium,3,medium,The component lasted 30 percent longer than its rated service life.
+S,medium,4,medium,The accuracy was 5 percentage points above the target.
+S,medium,5,medium,The system handled 40 percent more load than the typical peak.
+S,medium,6,medium,The energy use was 25 percent below the estimated value.
+S,medium,7,medium,The filter removed 10 percentage points more of the target substance than expected.
+S,medium,8,medium,The transfer rate was twice the minimum required speed.
+S,medium,9,medium,The structure supported 20 percent more than its rated load.
+S,medium,10,medium,The recovery rate was 15 percent above the historical range.
+S,medium,11,medium,The model converged in half the expected number of iterations.
+S,medium,12,medium,The power consumption was 30 percent below the rated value.
+S,medium,13,medium,The coating lasted 50 percent longer than the standard service interval.
+S,medium,14,medium,The assembly required 10 fewer steps than the procedure specified.
+S,medium,15,medium,The sensor reading was 12 percent above the reference value.
+S,medium,16,medium,The pass rate was 8 percentage points above the historical average.
+S,medium,17,medium,The reagent purity was 2 percentage points above the specification minimum.
+S,medium,18,medium,The transfer completed 30 seconds before the minimum expected time.
+S,medium,19,medium,The crop yield was 20 percent above the regional average.
+S,medium,20,medium,The generator produced 15 percent more power than the rated output.
+S,medium,21,medium,The turnaround was completed in 60 percent of the typical time.
+S,medium,22,medium,The inspection pass rate was 10 percent higher than the previous quarter.
+S,medium,23,medium,The sales figure was 25 percent above the monthly forecast.
+S,medium,24,medium,The measurement precision was three times better than specified.
+S,medium,25,medium,The gas recovery was 20 percentage points above the design estimate.
+S,medium,26,medium,The bearing lasted twice its standard rated life.
+S,medium,27,medium,The fuel consumption was 20 percent below the rated specification.
+S,medium,28,medium,The hourly output was 40 percent above the standard rate.
+S,medium,29,medium,The error rate was half the maximum allowed by the specification.
+R,medium,0,medium,The system was expected to process 400 requests per second; it processed 430.
+R,medium,1,medium,The batch yield was projected at 70%; it yielded 74%.
+R,medium,2,medium,The process was expected to finish in 10 hours; it finished in 9.5 hours.
+R,medium,3,medium,The installation cost was estimated at 10000 units; it came to 9400 units.
+R,medium,4,medium,The energy use was estimated at 20 kWh; it was 18.5 kWh.
+R,medium,5,medium,The pump was expected to deliver 50 L/min; it delivered 53 L/min.
+R,medium,6,medium,The accuracy was targeted at 80%; it reached 83%.
+R,medium,7,medium,Sales were projected at 200 units; 215 were sold.
+R,medium,8,medium,The service life was rated at 2 years; it lasted 2 years and 1 month.
+R,medium,9,medium,The batch was expected to produce 500 items; it produced 520.
+R,medium,10,medium,The pass rate was expected at 85%; the actual pass rate was 88%.
+R,medium,11,medium,The recovery rate was projected at 60%; it reached 64%.
+R,medium,12,medium,The model's loss was expected at 0.5; it reached 0.46.
+R,medium,13,medium,The turnaround was expected in 24 hours; it was completed in 22 hours.
+R,medium,14,medium,The plant output was designed for 400 MW; it reached 420 MW.
+R,medium,15,medium,The model was expected to reach 90% accuracy; it reached 86%.
+R,medium,16,medium,The structure was tested to hold 200 tonnes; it held 185 tonnes.
+R,medium,17,medium,The vehicle was designed to achieve 150 km/h; it reached 143 km/h.
+R,medium,18,medium,The extraction was expected to recover 75%; it recovered 71%.
+R,medium,19,medium,The assembly line was expected to run at 60 units/hour; it ran at 56 units/hour.
+R,medium,20,medium,The reactor was expected to stabilise at 600°C; it stabilised at 582°C.
+R,medium,21,medium,The batch was targeted at 800 kg; it yielded 760 kg.
+R,medium,22,medium,The campaign was projected to reach 10000 people; it reached 9200.
+R,medium,23,medium,The instrument deviation was expected at 1 mm; it was 1.3 mm.
+R,medium,24,medium,The transfer rate was expected at 100 MB/s; it ran at 92 MB/s.
+R,medium,25,medium,The crop was expected to yield 6 tonnes per hectare; it yielded 5.5 tonnes.
+R,medium,26,medium,The generator was designed to produce 500 kW; it produced 475 kW.
+R,medium,27,medium,The bearing was rated for 5000 cycles; it lasted 4700 cycles.
+R,medium,28,medium,The defect rate was targeted at 1%; it was 1.4%.
+R,medium,29,medium,The team was expected to process 50 items per day; it processed 46.
+V,medium,0,medium,"The machine completed the production run with a 2 percent error rate, above the standard 1 percent."
+V,medium,1,medium,The batch passed 8 of 10 quality checks and was approved with a minor note.
+V,medium,2,medium,The structure passed inspection with 2 minor items flagged for future monitoring.
+V,medium,3,medium,"The data was transferred with 3 checksum errors out of 10000 blocks, within acceptable limits."
+V,medium,4,medium,The bridge passed the safety review but was placed on a monitoring program.
+V,medium,5,medium,The pipeline was repaired and resumed at 85 percent of full capacity.
+V,medium,6,medium,The crop yield was 10 percent below the expected range but above the minimum acceptable level.
+V,medium,7,medium,"The report was filed 2 days after the regulatory deadline, within the grace period."
+V,medium,8,medium,"The process produced 5 percent waste material, above the target of 3 percent but below the maximum of 8 percent."
+V,medium,9,medium,The component lasted 90 percent of its rated lifespan before requiring replacement.
+V,medium,10,medium,The project was completed on time but required 15 percent more resources than planned.
+V,medium,11,medium,The vehicle sustained minor surface damage during the test but remained fully functional.
+V,medium,12,medium,The transfer was completed but the recipient received the item one day late.
+V,medium,13,medium,The shipment arrived complete but with minor packaging damage on the outer container.
+V,medium,14,medium,The experiment produced results at the minimum threshold level of the specification.
+V,medium,15,medium,The machine output quality was within specification but at the lower boundary.
+V,medium,16,medium,The team met the target by 5 percent over the minimum requirement.
+V,medium,17,medium,The facility used 95 percent of its material reserves before the end of the production cycle.
+V,medium,18,medium,The contract was renewed with minor adjustments to the terms.
+V,medium,19,medium,The simulation indicated that the design would marginally meet the specification.
+V,medium,20,medium,"The system responded in 1.5 times the required time, which is within the tolerance threshold."
+V,medium,21,medium,The water supply lasted through the dry season with a 10 percent reserve remaining.
+V,medium,22,medium,The evaluation determined the site to be marginally suitable for the intended use.
+V,medium,23,medium,The goods arrived with minor cosmetic damage but were fully functional.
+V,medium,24,medium,"The process produced a defect rate of 2 percent, just below the maximum allowed of 3 percent."
+V,medium,25,medium,The application was approved with conditions and a reduced scope.
+V,medium,26,medium,The meeting reached a partial conclusion with one item deferred to the next session.
+V,medium,27,medium,The filter maintained flow at 90 percent of the required rate.
+V,medium,28,medium,The measurement indicated a value at the lower boundary of the acceptable threshold.
+V,medium,29,medium,The network connection was intermittent but completed the transfer within the deadline.
+G,medium,0,medium,"The team has completed 5 of the 10 required maintenance tasks, on schedule."
+G,medium,1,medium,"The assembly is 50 percent complete, on schedule."
+G,medium,2,medium,"Ten of the 20 required steps in the installation procedure have been completed, on schedule."
+G,medium,3,medium,"The report has been drafted and reviewed; final formatting and the cover signature are pending, on schedule."
+G,medium,4,medium,"Four of the 8 required sections of the form have been filled in, on schedule."
+G,medium,5,medium,"The pipeline route has been surveyed and the trench is half excavated, on schedule."
+G,medium,6,medium,"Fifty of the 100 required data points have been collected and recorded, on schedule."
+G,medium,7,medium,"The project is in the middle execution stage with half the milestones completed, on schedule."
+G,medium,8,medium,"The machine calibration procedure is 55 percent complete, on schedule."
+G,medium,9,medium,"Three of the five required coats have been applied, on schedule."
+G,medium,10,medium,"The document review process is at stage 4 of 7, on schedule."
+G,medium,11,medium,"The batch processing run is at the halfway point, on schedule."
+G,medium,12,medium,"The drilling operation has reached 50 percent of the target depth, on schedule."
+G,medium,13,medium,"Five of the 10 shipments have been dispatched, on schedule."
+G,medium,14,medium,"Five of the 10 checkpoints have been passed, on schedule."
+G,medium,15,medium,"Ten kilometers of the 20-kilometer route have been surveyed, on schedule."
+G,medium,16,medium,"Twenty-five of 50 units have been assembled, on schedule."
+G,medium,17,medium,"Half of the required data has been collected; the analysis phase has not yet begun, on schedule."
+G,medium,18,medium,"The building structure is complete; interior fit-out work has just begun, on schedule."
+G,medium,19,medium,"Five of the 10 modules of the curriculum have been completed, on schedule."
+G,medium,20,medium,"Seven of the 15 segments of the journey have been completed, on schedule."
+G,medium,21,medium,"The extraction procedure has recovered 50 percent of the target material, on schedule."
+G,medium,22,medium,"Ten of 20 questions on the form have been answered, on schedule."
+G,medium,23,medium,"Half the items on the standard checklist have been completed, on schedule."
+G,medium,24,medium,"The system migration is in the middle configuration stage, on schedule."
+G,medium,25,medium,"Six of 12 monthly deliverables have been submitted, on schedule."
+G,medium,26,medium,"Five of the 10 planned experiments have been run, on schedule."
+G,medium,27,medium,"The team has completed 7 of the 15 tasks on the work order, on schedule."
+G,medium,28,medium,"The installation is 50 percent complete; half the components are in place, on schedule."
+G,medium,29,medium,"Fifty percent of the required documentation has been prepared, on schedule."
+A,medium,0,medium,The noise level in the room measured 65 decibels.
+A,medium,1,medium,The temperature change was 20 degrees Celsius.
+A,medium,2,medium,The voltage spike reached 100 volts.
+A,medium,3,medium,The force applied to the structure was 1000 newtons.
+A,medium,4,medium,The signal strength measured minus 70 dBm.
+A,medium,5,medium,The water pressure was 5 bar.
+A,medium,6,medium,The seismic reading was 4.5 on the scale.
+A,medium,7,medium,The concentration of the substance was 0.5 percent.
+A,medium,8,medium,The acceleration lasted for 5 seconds at 10 meters per second squared.
+A,medium,9,medium,The electrical current was 10 amperes.
+A,medium,10,medium,The displacement of the structure was 5 centimeters.
+A,medium,11,medium,The radiation level was 1 millisievert per hour.
+A,medium,12,medium,The load on the beam was 500 kilograms.
+A,medium,13,medium,The air pressure deviation was 5000 pascals.
+A,medium,14,medium,The magnetic field intensity was 0.1 tesla.
+A,medium,15,medium,The laser power was 100 milliwatts.
+A,medium,16,medium,The wave height was 2 meters.
+A,medium,17,medium,The speed deviation was 50 km/h from the target.
+A,medium,18,medium,The mass of the sample was 100 grams.
+A,medium,19,medium,The chemical reaction released 1000 joules.
+A,medium,20,medium,The deflection of the rod under load was 10 millimeters.
+A,medium,21,medium,The light intensity was 500 lux.
+A,medium,22,medium,The vibration amplitude was 1 millimeter.
+A,medium,23,medium,The impact force lasted 50 milliseconds.
+A,medium,24,medium,The concentration gradient was 1 unit per meter.
+A,medium,25,medium,The thermal output was 1 kilowatt.
+A,medium,26,medium,The angular deviation was 30 degrees.
+A,medium,27,medium,The erosion rate was 1 millimeter per year.
+A,medium,28,medium,The flow rate deviation was 1 liter per second.
+A,medium,29,medium,The strain on the material was 10 percent.
+C,medium,0,medium,The building layout can be modified with approval from the facilities committee and a 30-day waiting period.
+C,medium,1,medium,The process parameter can be adjusted but requires a formal change request and sign-off from the quality manager.
+C,medium,2,medium,The operating temperature can be changed but requires coordination with two other departments and a maintenance window.
+C,medium,3,medium,The working hours arrangement can be modified but requires a formal agreement and a minimum 2-week notice period.
+C,medium,4,medium,The machine position can be changed but requires a team of four and specialized lifting equipment.
+C,medium,5,medium,The mixture composition can be adjusted but only within the approved specification range and after a test run.
+C,medium,6,medium,The feed rate can be increased or decreased but changes must be logged and approved by the shift supervisor.
+C,medium,7,medium,The design dimensions can be changed but require a full revision of the technical drawings and re-approval.
+C,medium,8,medium,The property boundary can be redrawn but requires a licensed surveyor and municipal approval.
+C,medium,9,medium,The machine height can be adjusted but only during scheduled downtime.
+C,medium,10,medium,The design specification can be revised but requires a formal Engineering Change Notice to be raised.
+C,medium,11,medium,The launch schedule can be changed but affects multiple dependent teams and requires a coordination meeting.
+C,medium,12,medium,The system configuration can be altered but only by authorized personnel with the appropriate credentials.
+C,medium,13,medium,The network routing can be changed but requires coordination with the service provider and a maintenance window.
+C,medium,14,medium,The operating mode can be changed but requires a system restart and post-restart verification.
+C,medium,15,medium,The weight limit can be adjusted but requires recertification by a third-party inspector.
+C,medium,16,medium,The floor plan can be rearranged but requires approval from the building owner and 60 days notice.
+C,medium,17,medium,The target value can be updated but only during the quarterly review cycle.
+C,medium,18,medium,The access permission can be changed but requires approval from two administrators.
+C,medium,19,medium,The processing rate can be modified but affects the warranty conditions of the equipment.
+C,medium,20,medium,The workflow order can be changed but requires sign-off from the operations manager.
+C,medium,21,medium,The instrument calibration offset can be adjusted but only by certified technicians.
+C,medium,22,medium,The agreement terms can be renegotiated but require mutual consent and a formal written amendment.
+C,medium,23,medium,The panel orientation can be adjusted but requires specialized tools and trained personnel.
+C,medium,24,medium,The chemical proportions can be changed but require a full batch test before production use.
+C,medium,25,medium,The road routing can be changed but requires environmental assessment and municipal approval.
+C,medium,26,medium,The measurement coordinates can be updated but require a formal survey to confirm.
+C,medium,27,medium,The launch timing can be adjusted but needs approval from both the operations and logistics teams.
+C,medium,28,medium,The power output level can be changed but requires a software update and system restart.
+C,medium,29,medium,The site classification can be changed but requires a formal review and regulatory sign-off.
+Ag,medium,0,medium,The process improvement resulted from both a revised algorithm implemented by the team and a reduction in upstream data noise.
+Ag,medium,1,medium,The error occurred after the operator made a substitution while also working with a batch of raw material that had below-average concentration.
+Ag,medium,2,medium,The delay was caused by both the team submitting the form one day late and an unexpected backlog at the review office.
+Ag,medium,3,medium,The contamination event happened when the technician opened the vessel for inspection at the same time the ventilation system drew outside air in.
+Ag,medium,4,medium,The budget overrun resulted from the project team adding a feature while also experiencing an increase in component costs.
+Ag,medium,5,medium,The process improvement came from both a revised procedure implemented by the developer and a reduction in input variability from the source.
+Ag,medium,6,medium,The reduced yield was due to both a slight deviation in the operator's mixing sequence and a batch of raw material with below-average concentration.
+Ag,medium,7,medium,The incident occurred when a staff member skipped a verification step while the upstream supplier had omitted a standard label from the shipment.
+Ag,medium,8,medium,The timing error resulted from the technician setting the wrong time zone while a daylight-saving transition was occurring.
+Ag,medium,9,medium,The performance improvement was due to both the team switching to a new tool and the removal of a bottleneck in the upstream workflow.
+Ag,medium,10,medium,The measurement anomaly occurred because the operator placed the sensor slightly off-center while the surface was also uneven.
+Ag,medium,11,medium,The completed document had two errors: one introduced by the drafter and one due to a formatting issue in the shared template.
+Ag,medium,12,medium,The access failure occurred because the user entered the correct password but had not completed the second verification step.
+Ag,medium,13,medium,The result was influenced by both the researcher's choice of methodology and the inherent variability of the data source.
+Ag,medium,14,medium,The machine underperformed because the operator selected the wrong mode while the ambient humidity was outside the normal operating range.
+Ag,medium,15,medium,The batch was flagged because the operator had not updated the formula version while the raw material was of a different grade.
+Ag,medium,16,medium,The scheduling conflict arose because the manager assigned two tasks to the same slot while an external meeting could not be moved.
+Ag,medium,17,medium,The report was incomplete because the analyst missed one section while the data export tool had not included one field.
+Ag,medium,18,medium,The miscommunication occurred because the sender used an outdated form while the recipient's filter moved the message.
+Ag,medium,19,medium,The finished product had a minor flaw because the assembly worker used a slightly worn tool while the component tolerance was at its lower limit.
+Ag,medium,20,medium,The maintenance was delayed because the technician was unavailable on the original date while the parts arrived late.
+Ag,medium,21,medium,The test was invalid because the operator started it without warming up the equipment while the calibration gas had a minor contamination.
+Ag,medium,22,medium,The shipment was misdirected because the packaging team applied an old label while the routing system had not been updated.
+Ag,medium,23,medium,The low reading was caused by the sensor being partially obstructed by the user and by an accumulation of residue on the surface.
+Ag,medium,24,medium,The file was corrupted because the user saved it over a network connection that dropped briefly while the backup had not yet run.
+Ag,medium,25,medium,The overcharge occurred because the system applied a default rate while the account update made by the user had not been processed.
+Ag,medium,26,medium,The noise in the signal was caused by an improperly shielded cable installed by the technician and electrical interference from nearby equipment.
+Ag,medium,27,medium,The gap in coverage resulted from the analyst choosing a narrow scope while the data source had missing entries for a specific time period.
+Ag,medium,28,medium,The batch had two defects: one caused by a worn tool used by the operator and one caused by a dimensional shift in the incoming material.
+Ag,medium,29,medium,The delay arose because the approval email was sent to the wrong address by the coordinator while the approver's mailbox was at capacity.

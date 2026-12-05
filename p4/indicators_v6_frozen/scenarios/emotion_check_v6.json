@@ -1,0 +1,72 @@
+[
+  {
+    "candidate": "U",
+    "set_id": "set2",
+    "pair_id": 18,
+    "condition": "high",
+    "words": [
+      "sensitive"
+    ],
+    "context": "The process end state is highly sensitive to initial conditions that are only roughly controlled."
+  },
+  {
+    "candidate": "U",
+    "set_id": "set2",
+    "pair_id": 29,
+    "condition": "high",
+    "words": [
+      "kind"
+    ],
+    "context": "No reference value exists; this would be the first measurement of its kind."
+  },
+  {
+    "candidate": "V",
+    "set_id": "set2",
+    "pair_id": 0,
+    "condition": "low",
+    "words": [
+      "safe"
+    ],
+    "context": "The reactor core exceeded safe temperature limits."
+  },
+  {
+    "candidate": "C",
+    "set_id": "set1",
+    "pair_id": 17,
+    "condition": "high",
+    "words": [
+      "content"
+    ],
+    "context": "The digital product listing can be updated by the content manager immediately."
+  },
+  {
+    "candidate": "Ag",
+    "set_id": "set2",
+    "pair_id": 23,
+    "condition": "low",
+    "words": [
+      "sensitive"
+    ],
+    "context": "Rough road conditions during transport damaged the sensitive instrument."
+  },
+  {
+    "candidate": "Ag",
+    "set_id": "set2",
+    "pair_id": 23,
+    "condition": "high",
+    "words": [
+      "sensitive"
+    ],
+    "context": "The shipping team loaded the sensitive instrument without padding, and it was damaged in transit."
+  },
+  {
+    "candidate": "C",
+    "set_id": "medium",
+    "pair_id": 11,
+    "condition": "medium",
+    "words": [
+      "dependent"
+    ],
+    "context": "The launch schedule can be changed but affects multiple dependent teams and requires a coordination meeting."
+  }
+]
