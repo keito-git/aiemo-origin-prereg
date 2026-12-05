@@ -1,0 +1,14 @@
+5b833096ea0ccad2ed6b0c6c9816ec16  common.py
+4cc81293b626e3c809b3075602b7383e  cpu_unit_tests.py
+2a065cece3ec87ddd5676ae018524be9  extract_stimuli.py
+c2075b25d5890618afdc5316212c4b49  p4_directions.py
+05c1b765b8f4a894c55d80786c7303b5  stage0_prep.py
+5d6aa708641cb9f4c1720e63a8c510c4  stage1_indicator.py
+24ec5aa46672771745f695c0c10dfe89  stage2_group_a.py
+b32a7240b0d317614b5f38f9e71c9f57  stage3_group_b.py
+bda0627ed75a12852fb54b2508567600  stage4_promotion.py
+ac1c839cef47023f8ec326c2bccc85f7  chain_stage0_1.sh
+3d99212eb7b7018051e1fb20fb7eb565  launch_stage0.sh
+fe6bf91cc34e4c4280a080879a654bf7  launch_stage1.sh
+d65f55151bc1cac8ec0ddc4867848d6a  launch_stage2.sh
+2b7013a9171fba09b53c900281e66a35  launch_stage3.sh
