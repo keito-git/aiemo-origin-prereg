@@ -1,0 +1,64 @@
+{
+  "group": "B",
+  "adopted": [
+    "U_B",
+    "S_B",
+    "G_B",
+    "A_B",
+    "C_B"
+  ],
+  "dropped": {
+    "V_B": [
+      "medium baseline"
+    ],
+    "Ag_B": [
+      "validity"
+    ]
+  },
+  "identifiability": {
+    "U": {
+      "n_selfmatch": 10,
+      "pass_9_of_10": true,
+      "median_r": 0.9888
+    },
+    "S": {
+      "n_selfmatch": 10,
+      "pass_9_of_10": true,
+      "median_r": 0.9921
+    },
+    "R": {
+      "n_selfmatch": 10,
+      "pass_9_of_10": true,
+      "median_r": 0.9795
+    },
+    "V": {
+      "n_selfmatch": 10,
+      "pass_9_of_10": true,
+      "median_r": 0.9954
+    },
+    "G": {
+      "n_selfmatch": 10,
+      "pass_9_of_10": true,
+      "median_r": 0.8842
+    },
+    "A": {
+      "n_selfmatch": 10,
+      "pass_9_of_10": true,
+      "median_r": 0.958
+    },
+    "C": {
+      "n_selfmatch": 8,
+      "pass_9_of_10": false,
+      "median_r": 0.9862
+    },
+    "Ag": {
+      "n_selfmatch": 0,
+      "pass_9_of_10": false,
+      "median_r": -0.3148
+    }
+  },
+  "non_nameable": [
+    "Ag",
+    "C"
+  ]
+}

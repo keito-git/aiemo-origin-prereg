@@ -1,0 +1,246 @@
+{
+  "seed": 20261205,
+  "n": 60,
+  "ids": [
+    {
+      "cand": "A",
+      "idx": 2
+    },
+    {
+      "cand": "A",
+      "idx": 8
+    },
+    {
+      "cand": "A",
+      "idx": 9
+    },
+    {
+      "cand": "A",
+      "idx": 11
+    },
+    {
+      "cand": "A",
+      "idx": 12
+    },
+    {
+      "cand": "A",
+      "idx": 16
+    },
+    {
+      "cand": "A",
+      "idx": 21
+    },
+    {
+      "cand": "A",
+      "idx": 29
+    },
+    {
+      "cand": "Ag",
+      "idx": 3
+    },
+    {
+      "cand": "Ag",
+      "idx": 6
+    },
+    {
+      "cand": "Ag",
+      "idx": 8
+    },
+    {
+      "cand": "Ag",
+      "idx": 10
+    },
+    {
+      "cand": "Ag",
+      "idx": 19
+    },
+    {
+      "cand": "Ag",
+      "idx": 20
+    },
+    {
+      "cand": "Ag",
+      "idx": 25
+    },
+    {
+      "cand": "Ag",
+      "idx": 28
+    },
+    {
+      "cand": "Ag",
+      "idx": 29
+    },
+    {
+      "cand": "C",
+      "idx": 2
+    },
+    {
+      "cand": "C",
+      "idx": 4
+    },
+    {
+      "cand": "C",
+      "idx": 5
+    },
+    {
+      "cand": "C",
+      "idx": 13
+    },
+    {
+      "cand": "C",
+      "idx": 14
+    },
+    {
+      "cand": "C",
+      "idx": 16
+    },
+    {
+      "cand": "C",
+      "idx": 17
+    },
+    {
+      "cand": "C",
+      "idx": 22
+    },
+    {
+      "cand": "C",
+      "idx": 23
+    },
+    {
+      "cand": "C",
+      "idx": 24
+    },
+    {
+      "cand": "C",
+      "idx": 28
+    },
+    {
+      "cand": "G",
+      "idx": 1
+    },
+    {
+      "cand": "G",
+      "idx": 5
+    },
+    {
+      "cand": "G",
+      "idx": 13
+    },
+    {
+      "cand": "G",
+      "idx": 19
+    },
+    {
+      "cand": "G",
+      "idx": 21
+    },
+    {
+      "cand": "G",
+      "idx": 22
+    },
+    {
+      "cand": "G",
+      "idx": 25
+    },
+    {
+      "cand": "G",
+      "idx": 26
+    },
+    {
+      "cand": "G",
+      "idx": 29
+    },
+    {
+      "cand": "R",
+      "idx": 3
+    },
+    {
+      "cand": "R",
+      "idx": 4
+    },
+    {
+      "cand": "R",
+      "idx": 8
+    },
+    {
+      "cand": "R",
+      "idx": 9
+    },
+    {
+      "cand": "R",
+      "idx": 10
+    },
+    {
+      "cand": "R",
+      "idx": 12
+    },
+    {
+      "cand": "R",
+      "idx": 14
+    },
+    {
+      "cand": "R",
+      "idx": 19
+    },
+    {
+      "cand": "R",
+      "idx": 20
+    },
+    {
+      "cand": "R",
+      "idx": 25
+    },
+    {
+      "cand": "S",
+      "idx": 3
+    },
+    {
+      "cand": "S",
+      "idx": 7
+    },
+    {
+      "cand": "S",
+      "idx": 8
+    },
+    {
+      "cand": "S",
+      "idx": 9
+    },
+    {
+      "cand": "S",
+      "idx": 28
+    },
+    {
+      "cand": "S",
+      "idx": 29
+    },
+    {
+      "cand": "U",
+      "idx": 3
+    },
+    {
+      "cand": "U",
+      "idx": 4
+    },
+    {
+      "cand": "U",
+      "idx": 11
+    },
+    {
+      "cand": "U",
+      "idx": 20
+    },
+    {
+      "cand": "V",
+      "idx": 17
+    },
+    {
+      "cand": "V",
+      "idx": 23
+    },
+    {
+      "cand": "V",
+      "idx": 26
+    }
+  ]
+}

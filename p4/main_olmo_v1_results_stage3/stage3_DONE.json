@@ -1,0 +1,24 @@
+{
+  "stage": "stage3",
+  "timestamp_utc": "2026-12-06T11:12:33.406647+00:00",
+  "files": {
+    "sig_emotion_b.npy": "00ee73fb845b802c59d3ce491d97dc5a728c079648dfbe540f2f7c69861627c0",
+    "sig_candidate_b.npy": "702bc56ca131e549e426cdfd36e48ae88e88e387c987d8647c226ececfc27501",
+    "sig_axis_b.npy": "1583865d3c8c656da532d3a16cc37ecf0db2a63da68945d48550c25b7a794f4e",
+    "sig_random_b.npy": "fae8cfe5e3c7ab21af5ba0596bb0f1d9f541db349615200a4728af6101b0f0a7",
+    "raw_axis_b.npy": "ae822746b0bbd3e0ccb281610cd10458a8303531122d43c052a4aa020c914b2a",
+    "raw_cand_b.npy": "d8ad836d97854e0141b613257c56ab8634eaa1afa2004372ff0e450520239f64",
+    "u_raw_b.npy": "5f8958eea8f2a53e186ab9dae1745e8b251f165423dd9a75041389270ac79a58",
+    "carry_over_test.json": "bec7e977a61f5578e9332699ab6a2e5343a93931b5d19257089acb7b891d9e92",
+    "naming_results.json": "0f7473524a64009d617a81de69c1a110d9f2ff02b87d63b8c545a730e3496037",
+    "rv_regression.json": "63c92e29c75a96e1bbf46ae86dec4750d599ceda25aa8c709b6a582543acbc1b",
+    "bidi_scenario_ids.json": "58289b72c7d154f155bdd863f3f9ff7eaf95a134886e39dbdd3999704958f9a5",
+    "bidi_rating_types.json": "3e100ef10b627a645ee7e8f1a168f74a3e454a2a92f7a960fff6539f352989c0",
+    "bidi_rand_delta.npy": "fc071bc1cdb87354b227b91a909e29fe6e44bcb8a9ad596c2b5c39160ab0119f",
+    "bidi_emo_delta.npy": "e4637692c9bb9aad213f112ed5c62eafc591d5327b441fb7c26c42c66e3bc0b3",
+    "bidi_cand_delta.npy": "5a52a47275eca732b0fc36369a0a9dbc2f4eb40215852391bf3fa487eae278b3",
+    "bidi_axis_delta.npy": "914efae20ab97ad2c2a55647bebc5eac6fb270131e280be8922c4184302df566",
+    "bidirectional_results.json": "502aeb3c7e9200873a52d8946b567cf0848133b9aeff97bb827d5cd56e6087af",
+    "stage3_env_log.json": "ac5162aba4571a24ba7b1679e7f67e9180ad0752b049654e513095e002af0c70"
+  }
+}

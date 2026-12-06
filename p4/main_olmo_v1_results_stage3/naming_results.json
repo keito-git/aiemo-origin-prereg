@@ -1,0 +1,39 @@
+{
+  "naming_results": [
+    {
+      "axis_idx": 0,
+      "carry_over_pass": true,
+      "best_cand": "A",
+      "best_r": 0.8,
+      "gate1_pass": true,
+      "gate1_thresh": 0.6,
+      "gate2_pass": false,
+      "gate2_pvals_holm": {
+        "Ag": 0.0,
+        "C": 0.0072,
+        "G": 0.0,
+        "R": 0.8206,
+        "S": 0.0,
+        "U": 0.0,
+        "V": 0.7672
+      },
+      "gate2_method": "scenario_bootstrap_B10000",
+      "gate3_pass": false,
+      "gate3_thresh": 0.9,
+      "gate3_rand_95th": 0.9,
+      "all_r": {
+        "A": 0.8,
+        "Ag": -0.6,
+        "C": -0.2,
+        "G": -0.3,
+        "R": 0.8,
+        "S": -0.8,
+        "U": -0.9,
+        "V": 0.8
+      },
+      "rv_pair_rival_excluded_from_gate2": null,
+      "mixed_nnls": null,
+      "final_name": "unnamed"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "stage3",
+  "timestamp_utc": "2026-12-06T11:12:33.403377+00:00",
+  "hostname": "research1-67b5cf899-w54dd",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.35",
+  "python_version": "3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "model_id": "allenai/OLMo-2-1124-7B-Instruct",
+  "model_revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "steer_layer": 6,
+  "hidden_dim": 4096,
+  "git_commit_aiemo": "unavailable",
+  "gpu_uuid": "GPU-28477ea9-13b6-958a-1e70-b3801192918a",
+  "format": "chat",
+  "alpha": 1.0589618666966756,
+  "n_axes": 1,
+  "n_pass_carry_over": 1,
+  "passed_cands": [
+    "A",
+    "Ag",
+    "C",
+    "G",
+    "R",
+    "S",
+    "U",
+    "V"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "carry_over_results": [
+    {
+      "axis_idx": 0,
+      "r2_obs": 0.3188,
+      "null_95th": 0.0704,
+      "pass_carry_over": true,
+      "r2_per_indicator": [
+        0.2288,
+        0.5473,
+        0.3095,
+        0.0271,
+        0.4815
+      ]
+    }
+  ]
+}
