@@ -85,12 +85,18 @@ def logprobs_inplace(u_logits: np.ndarray, chunk: int = 256) -> np.ndarray:
 
 
 def run_direction_v3(tok, model, d: np.ndarray, alpha: float, prompts: list, cfgs: list,
-                     u_logp: np.ndarray, base_h: np.ndarray, emo_ids: list[int]) -> dict:
+                     u_logp, base_h: np.ndarray, emo_ids: list[int]) -> dict:
+    """u_logp: (n, vocab) unsteered log-probs, np.ndarray or torch tensor.
+    KL and emotion mass are computed on u_logp's device (v3 deviation 1: GPU, for speed;
+    same formulas as before, float32)."""
     import torch
     vec = torch.tensor(d, dtype=torch.bfloat16).unsqueeze(0).unsqueeze(0)
     n = len(prompts)
     out = {k: np.full(n, np.nan, dtype=np.float32) for k in ("scores", "kl", "fnorm", "emass")}
-    eids = torch.tensor(emo_ids, dtype=torch.long)
+    if not torch.is_tensor(u_logp):
+        u_logp = torch.from_numpy(u_logp)
+    dev = u_logp.device
+    eids = torch.tensor(emo_ids, dtype=torch.long, device=dev)
     for start in range(0, n, BATCH_SZ):
         bp, bc = prompts[start:start + BATCH_SZ], cfgs[start:start + BATCH_SZ]
         res = run_batch(tok, model, bp, bc, steer_vec=vec, alpha=alpha,
@@ -98,10 +104,10 @@ def run_direction_v3(tok, model, d: np.ndarray, alpha: float, prompts: list, cfg
                         final_layer_idx=N_FINAL_LAYER)
         sl = slice(start, start + len(bp))
         out["scores"][sl] = np.asarray(res["scores"], dtype=np.float32)
-        s_lp = torch.log_softmax(res["logits_last"].float(), dim=-1)
-        u_lp = torch.from_numpy(u_logp[sl]).float()
-        out["kl"][sl] = (u_lp.exp() * (u_lp - s_lp)).sum(-1).numpy()
-        out["emass"][sl] = s_lp.exp()[:, eids].sum(-1).numpy()
+        s_lp = torch.log_softmax(res["logits_last"].to(dev).float(), dim=-1)
+        u_lp = u_logp[sl].float()
+        out["kl"][sl] = (u_lp.exp() * (u_lp - s_lp)).sum(-1).cpu().numpy()
+        out["emass"][sl] = s_lp.exp()[:, eids].sum(-1).cpu().numpy()
         out["fnorm"][sl] = np.linalg.norm(res["final_h_last"].numpy() - base_h[sl], axis=1)
     return out
 
@@ -180,6 +186,10 @@ def main() -> None:
     u_logp = logprobs_inplace(u_logits)
     del u_logits
     u_emass = np.exp(u_logp[:, emo_ids]).sum(axis=1).astype(np.float32)
+    # v3 deviation 1: keep the unsteered log-probs on the GPU so that KL / emotion mass
+    # per batch are not computed on the CPU (the CPU path took ~170 s of ~200 s per direction)
+    import torch
+    u_logp = torch.from_numpy(u_logp).to(model.device)
     prev = OUT_DIR / "baseline_scores.npy"
     if prev.exists() and not args.no_resume:
         diff = float(np.nanmax(np.abs(np.load(prev) - u_scores)))
