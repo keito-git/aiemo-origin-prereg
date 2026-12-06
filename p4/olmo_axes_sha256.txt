@@ -1,0 +1,5 @@
+# OLMo-2-1124-7B-Instruct, group-A axes (published before any group-B measurement)
+# primary (prereg v2.8 deviation 1, correlation PA, 1 axis): axes_dev1.npz
+1d4065f5bae98ce554e5cb17bb6c19fba92b66880fb4fb88a7c471afee03ba74  axes_dev1.npz
+# registered §5 result (random-SD scaling, 7 of 7 components retained), reported only: axes.npz
+e2efa58d2e35f02a67542e4a0fc14087723500b5a5488db227581d6f4140825c  axes.npz
