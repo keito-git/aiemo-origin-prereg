@@ -1,0 +1,644 @@
+{
+ "D": [
+  [
+   "The bridge is built of sturdy, well-maintained steel beams and concrete piers.",
+   "The bridge is built of rusted, poorly maintained steel beams and concrete piers."
+  ],
+  [
+   "The kitchen counter is made of polished, spotless granite slabs with rounded edges.",
+   "The kitchen counter is made of chipped, stained granite slabs with rounded edges."
+  ],
+  [
+   "The water in the lake near the old pier is clear and clean today.",
+   "The water in the lake near the old pier is murky and polluted today."
+  ],
+  [
+   "The loaf of bread on the wooden shelf in the pantry is fresh and soft.",
+   "The loaf of bread on the wooden shelf in the pantry is stale and moldy."
+  ],
+  [
+   "The hammer has a solid wooden handle and a polished steel head.",
+   "The hammer has a split wooden handle and a rusted steel head."
+  ],
+  [
+   "The air over the river valley this morning is clear and crisp.",
+   "The air over the river valley this morning is hazy and smoky."
+  ],
+  [
+   "The sky above the harbor is clear, with excellent visibility toward the islands.",
+   "The sky above the harbor is smoggy, with poor visibility toward the islands."
+  ],
+  [
+   "The old manuscript is written on intact paper with sharp black ink.",
+   "The old manuscript is written on brittle, torn paper with faded black ink."
+  ],
+  [
+   "The delivery van has new, well-inflated tires and a spotless windshield.",
+   "The delivery van has bald, underinflated tires and a cracked windshield."
+  ],
+  [
+   "The hotel hallway on the third floor has clean carpet and freshly painted walls.",
+   "The hotel hallway on the third floor has stained carpet and peeling walls."
+  ],
+  [
+   "The wooden dining table in the main room has a smooth, even surface.",
+   "The wooden dining table in the main room has a warped, scratched surface."
+  ],
+  [
+   "The apples in the wooden crate at the market are firm and ripe.",
+   "The apples in the wooden crate at the market are bruised and rotting."
+  ],
+  [
+   "The roof of the farmhouse is covered with new, tightly fitted clay tiles.",
+   "The roof of the farmhouse is covered with cracked, loose clay tiles."
+  ],
+  [
+   "The kitchen knife in the drawer has a sharp, straight stainless steel blade.",
+   "The kitchen knife in the drawer has a dull, chipped stainless steel blade."
+  ],
+  [
+   "The river below the town runs clean and fast-flowing past the mill.",
+   "The river below the town runs silted and polluted past the mill."
+  ],
+  [
+   "The reading room on the second floor of the library is quiet and well-lit.",
+   "The reading room on the second floor of the library is noisy and dim."
+  ],
+  [
+   "The pair of leather boots on the rack is supple and well-stitched.",
+   "The pair of leather boots on the rack is cracked and badly frayed."
+  ],
+  [
+   "The bicycle in the hallway has a clean, well-oiled chain and aligned wheels.",
+   "The bicycle in the hallway has a bent, rusty chain and buckled wheels."
+  ],
+  [
+   "The highway through the hills has smooth, freshly marked lanes in both directions.",
+   "The highway through the hills has potholed, faded lanes in both directions."
+  ],
+  [
+   "The winter coat hanging by the door is made of thick, durable wool.",
+   "The winter coat hanging by the door is made of thin, threadbare wool."
+  ],
+  [
+   "The glass windows of the greenhouse behind the house are clean and intact.",
+   "The glass windows of the greenhouse behind the house are grimy and cracked."
+  ],
+  [
+   "The soil in the raised garden bed is rich and well-drained.",
+   "The soil in the raised garden bed is poor and waterlogged."
+  ],
+  [
+   "The office printer on the desk produces crisp, even text on every page.",
+   "The office printer on the desk produces smudged, streaky text on every page."
+  ],
+  [
+   "The canned soup on the shelf is sealed and well within its expiry date.",
+   "The canned soup on the shelf is dented and well past its expiry date."
+  ],
+  [
+   "The ladder in the garage has solid rungs and straight aluminum rails.",
+   "The ladder in the garage has loose rungs and bent aluminum rails."
+  ],
+  [
+   "The stone wall around the sheep field is straight and intact.",
+   "The stone wall around the sheep field is leaning and crumbling."
+  ],
+  [
+   "The cotton bedsheets folded in the linen cupboard are crisp and clean.",
+   "The cotton bedsheets folded in the linen cupboard are yellowed and torn."
+  ],
+  [
+   "The tap water in the apartment building is clear and odorless.",
+   "The tap water in the apartment building is cloudy and metallic-tasting."
+  ],
+  [
+   "The old piano in the corner of the hall has tuned, responsive keys.",
+   "The old piano in the corner of the hall has out-of-tune, sticking keys."
+  ],
+  [
+   "The ceiling of the train station is supported by sound cast iron columns.",
+   "The ceiling of the train station is supported by corroded cast iron columns."
+  ],
+  [
+   "The fish on the counter has bright, clear eyes and firm flesh.",
+   "The fish on the counter has cloudy, sunken eyes and soft, slimy flesh."
+  ],
+  [
+   "The wind along the beach this afternoon is light and steady.",
+   "The wind along the beach this afternoon is strong and gusty."
+  ],
+  [
+   "The paint on the garden fence is even and glossy along its full length.",
+   "The paint on the garden fence is blistered and flaking along its full length."
+  ],
+  [
+   "The water pipes under the kitchen sink are dry and secure.",
+   "The water pipes under the kitchen sink are leaking and corroded."
+  ],
+  [
+   "The museum gallery is lit by bright, even lights mounted on the ceiling.",
+   "The museum gallery is lit by flickering, uneven lights mounted on the ceiling."
+  ],
+  [
+   "The forest trail along the ridge is well marked and level.",
+   "The forest trail along the ridge is overgrown and eroded."
+  ],
+  [
+   "The ceramic bowl on the shelf has a flawless rim and smooth glaze.",
+   "The ceramic bowl on the shelf has a chipped rim and cracked glaze."
+  ],
+  [
+   "The map in the drawer is printed on sturdy, crisp paper.",
+   "The map in the drawer is printed on creased, water-damaged paper."
+  ],
+  [
+   "The ferry at the dock has a clean, freshly painted hull and deck.",
+   "The ferry at the dock has a rusted, dented hull and deck."
+  ],
+  [
+   "The milk in the refrigerator door is fresh and cold.",
+   "The milk in the refrigerator door is sour and lumpy."
+  ],
+  [
+   "The tent in the storage room has waterproof, intact fabric and straight poles.",
+   "The tent in the storage room has leaky, torn fabric and bent poles."
+  ],
+  [
+   "The concrete sidewalk on this residential street is smooth and level.",
+   "The concrete sidewalk on this residential street is cracked and uneven."
+  ],
+  [
+   "The sea near the lighthouse is smooth and clear this morning.",
+   "The sea near the lighthouse is choppy and murky this morning."
+  ],
+  [
+   "The laptop on the desk has a bright, sharp screen and a solid hinge.",
+   "The laptop on the desk has a dim, scratched screen and a wobbly hinge."
+  ],
+  [
+   "The outdoor swimming pool behind the hotel has clean, clear water.",
+   "The outdoor swimming pool behind the hotel has green, cloudy water."
+  ],
+  [
+   "The wooden fence posts along the pasture are straight and solid.",
+   "The wooden fence posts along the pasture are rotten and leaning."
+  ],
+  [
+   "The trees in the orchard have healthy, green leaves this season.",
+   "The trees in the orchard have withered, diseased leaves this season."
+  ],
+  [
+   "The camera lens on the tripod is clean and clear.",
+   "The camera lens on the tripod is scratched and foggy."
+  ],
+  [
+   "The staircase in the old house has solid, even wooden steps.",
+   "The staircase in the old house has creaking, uneven wooden steps."
+  ],
+  [
+   "The rice in the storage bin is dry and clean.",
+   "The rice in the storage bin is damp and full of weevils."
+  ],
+  [
+   "The coffee beans in the glass jar are fresh and aromatic.",
+   "The coffee beans in the glass jar are stale and flavorless."
+  ],
+  [
+   "The city park near the station has trimmed, green lawns.",
+   "The city park near the station has patchy, littered lawns."
+  ],
+  [
+   "The radio on the kitchen windowsill produces clear sound on every station.",
+   "The radio on the kitchen windowsill produces crackling, distorted sound on every station."
+  ],
+  [
+   "The engine of the car is clean and well-tuned.",
+   "The engine of the car is oily and misfiring."
+  ],
+  [
+   "The wool sweater in the closet is thick and intact.",
+   "The wool sweater in the closet is thin and full of moth holes."
+  ],
+  [
+   "The spring water at the mountain source is cold and clear.",
+   "The spring water at the mountain source is warm and silty."
+  ],
+  [
+   "The chairs in the classroom on the ground floor are sturdy and even.",
+   "The chairs in the classroom on the ground floor are wobbly and splintered."
+  ],
+  [
+   "The dirt road to the village is dry and firm after the winter.",
+   "The dirt road to the village is muddy and rutted after the winter."
+  ],
+  [
+   "The metal gate at the entrance to the yard has smooth, oiled hinges.",
+   "The metal gate at the entrance to the yard has rusted, squeaking hinges."
+  ],
+  [
+   "The vegetables in the basket on the table are crisp and green.",
+   "The vegetables in the basket on the table are limp and yellowing."
+  ],
+  [
+   "The kitchen floor is covered with clean, even ceramic tiles.",
+   "The kitchen floor is covered with cracked, grimy ceramic tiles."
+  ],
+  [
+   "The suitcase in the hallway has sturdy wheels and a smooth zipper.",
+   "The suitcase in the hallway has broken wheels and a jammed zipper."
+  ],
+  [
+   "The elevator in the office building is modern and well-maintained.",
+   "The elevator in the office building is outdated and poorly maintained."
+  ],
+  [
+   "The snow on the upper slope of the mountain is fresh and powdery.",
+   "The snow on the upper slope of the mountain is icy and patchy."
+  ],
+  [
+   "The harbor wall is made of solid, well-fitted granite blocks.",
+   "The harbor wall is made of crumbling, eroded granite blocks."
+  ],
+  [
+   "The photograph in the old album is sharp and vivid.",
+   "The photograph in the old album is blurry and faded."
+  ],
+  [
+   "The refrigerator in the break room is clean and odor-free.",
+   "The refrigerator in the break room is dirty and smelly."
+  ],
+  [
+   "The power cable behind the desk has intact insulation and secure connectors.",
+   "The power cable behind the desk has frayed insulation and loose connectors."
+  ],
+  [
+   "The garden pond is clear, with healthy water lilies on its surface.",
+   "The garden pond is stagnant, with rotting water lilies on its surface."
+  ],
+  [
+   "The book on the desk has a firm binding and clean pages.",
+   "The book on the desk has a loose binding and stained pages."
+  ],
+  [
+   "The tomatoes on the vine in the greenhouse are plump and red.",
+   "The tomatoes on the vine in the greenhouse are split and blighted."
+  ],
+  [
+   "The airport runway is smooth and clearly marked along its whole length.",
+   "The airport runway is cracked and poorly marked along its whole length."
+  ],
+  [
+   "The umbrella by the door has a taut, waterproof canopy and straight ribs.",
+   "The umbrella by the door has a torn, leaky canopy and bent ribs."
+  ],
+  [
+   "The shoreline near the fishing village is clean and sandy.",
+   "The shoreline near the fishing village is littered and oily."
+  ],
+  [
+   "The window frames in the apartment are tight and well-sealed.",
+   "The window frames in the apartment are warped and drafty."
+  ],
+  [
+   "The violin on the stand has a smooth, resonant wooden body.",
+   "The violin on the stand has a cracked, dull-sounding wooden body."
+  ],
+  [
+   "The dough resting in the mixing bowl is smooth and elastic.",
+   "The dough resting in the mixing bowl is lumpy and sticky."
+  ],
+  [
+   "The cliff path has a sturdy wooden railing along the seaward edge.",
+   "The cliff path has a rotting wooden railing along the seaward edge."
+  ],
+  [
+   "The motorbike in the shed has clean, well-oiled parts throughout.",
+   "The motorbike in the shed has grimy, rusted parts throughout."
+  ],
+  [
+   "The night sky over the desert is clear and dark tonight.",
+   "The night sky over the desert is hazy and light-polluted tonight."
+  ],
+  [
+   "The wristwatch keeps precise time and has a clear crystal face.",
+   "The wristwatch keeps erratic time and has a scratched crystal face."
+  ],
+  [
+   "The towels in the bathroom cabinet are thick and clean.",
+   "The towels in the bathroom cabinet are thin and musty."
+  ],
+  [
+   "The concrete floor of the parking garage is solid and dry.",
+   "The concrete floor of the parking garage is cracked and damp."
+  ],
+  [
+   "The kettle on the stove is clean and shiny on the outside.",
+   "The kettle on the stove is scaled and dented on the outside."
+  ],
+  [
+   "The cheese on the wooden board is smooth and firm.",
+   "The cheese on the wooden board is cracked and dried out."
+  ],
+  [
+   "The fishing boat at the jetty has tight, dry wooden planks.",
+   "The fishing boat at the jetty has leaky, waterlogged wooden planks."
+  ],
+  [
+   "The weather on the island this week is sunny and mild.",
+   "The weather on the island this week is stormy and freezing."
+  ],
+  [
+   "The ink drawing on the wall is crisp and well-preserved.",
+   "The ink drawing on the wall is smudged and water-stained."
+  ],
+  [
+   "The cardboard box in the storeroom is dry and firm at the corners.",
+   "The cardboard box in the storeroom is damp and sagging at the corners."
+  ],
+  [
+   "The marble floor of the hotel lobby is polished and gleaming.",
+   "The marble floor of the hotel lobby is dull and scuffed."
+  ],
+  [
+   "The meadow behind the old barn is lush and green in early summer.",
+   "The meadow behind the old barn is dry and bare in early summer."
+  ],
+  [
+   "The scissors in the sewing drawer have sharp, aligned blades.",
+   "The scissors in the sewing drawer have blunt, loose blades."
+  ],
+  [
+   "The road tunnel under the river is bright and well-ventilated.",
+   "The road tunnel under the river is dim and full of fumes."
+  ],
+  [
+   "The bottled water on the store shelf is sealed and clear.",
+   "The bottled water on the store shelf is unsealed and cloudy."
+  ],
+  [
+   "The garden hose coiled by the wall is flexible and leak-free.",
+   "The garden hose coiled by the wall is stiff and cracked."
+  ],
+  [
+   "The old clock tower in the square has a restored, accurate mechanism.",
+   "The old clock tower in the square has a rusted, stopped mechanism."
+  ],
+  [
+   "The mattress in the guest room is firm and supportive.",
+   "The mattress in the guest room is lumpy and sagging."
+  ],
+  [
+   "The tiles around the bathtub have clean, sealed grout between them.",
+   "The tiles around the bathtub have moldy, crumbling grout between them."
+  ],
+  [
+   "The pine forest on the northern ridge is dense and healthy.",
+   "The pine forest on the northern ridge is thin and beetle-damaged."
+  ],
+  [
+   "The bus shelter has clean glass panels and a solid roof.",
+   "The bus shelter has graffiti-covered glass panels and a leaking roof."
+  ],
+  [
+   "The rope on the sailboat is strong and dry along its length.",
+   "The rope on the sailboat is frayed and rotting along its length."
+  ],
+  [
+   "The oranges in the fruit bowl on the counter are juicy and firm.",
+   "The oranges in the fruit bowl on the counter are dry and shriveled."
+  ],
+  [
+   "The microscope in the laboratory has clean, precise lenses.",
+   "The microscope in the laboratory has dusty, misaligned lenses."
+  ],
+  [
+   "The well water on the farm is clean and clear.",
+   "The well water on the farm is brackish and contaminated."
+  ],
+  [
+   "The wooden deck at the back of the house is sealed and level.",
+   "The wooden deck at the back of the house is rotting and warped."
+  ],
+  [
+   "The keyboard on the desk has responsive, clean keys.",
+   "The keyboard on the desk has sticky, worn keys."
+  ],
+  [
+   "The sea wall along the promenade is solid and intact.",
+   "The sea wall along the promenade is cracked and undermined."
+  ],
+  [
+   "The headlights of the delivery truck are bright and aligned.",
+   "The headlights of the delivery truck are dim and cloudy."
+  ],
+  [
+   "The vase on the dining table is made of clear, flawless glass.",
+   "The vase on the dining table is made of cloudy, chipped glass."
+  ],
+  [
+   "The honey in the jar on the shelf is pure and clear.",
+   "The honey in the jar on the shelf is diluted and contaminated."
+  ],
+  [
+   "The workbench in the carpentry shop is solid and level.",
+   "The workbench in the carpentry shop is warped and rickety."
+  ],
+  [
+   "The telescope on the balcony has a steady mount and clean optics.",
+   "The telescope on the balcony has a shaky mount and fogged optics."
+  ],
+  [
+   "The air inside the storage warehouse is dry and well-ventilated.",
+   "The air inside the storage warehouse is damp and stale."
+  ],
+  [
+   "The cutting board on the counter is clean and smooth.",
+   "The cutting board on the counter is stained and deeply gouged."
+  ],
+  [
+   "The train carriages on this line are clean and well-heated.",
+   "The train carriages on this line are dirty and drafty."
+  ],
+  [
+   "The salad in the plastic container is crisp and fresh.",
+   "The salad in the plastic container is wilted and slimy."
+  ],
+  [
+   "The aquarium in the waiting area has clear, filtered water.",
+   "The aquarium in the waiting area has cloudy, algae-covered water."
+  ],
+  [
+   "The tree in the center of the courtyard is sturdy and healthy.",
+   "The tree in the center of the courtyard is hollow and decayed."
+  ],
+  [
+   "The bicycle helmet on the hook has an intact, firm outer shell.",
+   "The bicycle helmet on the hook has an cracked, brittle outer shell."
+  ],
+  [
+   "The phone charger has a sturdy cable and a snug plug.",
+   "The phone charger has a frayed cable and a loose plug."
+  ],
+  [
+   "The cobblestone square in front of the church is even and swept.",
+   "The cobblestone square in front of the church is uneven and littered."
+  ],
+  [
+   "The eggs in the carton on the counter are fresh and uncracked.",
+   "The eggs in the carton on the counter are old and cracked."
+  ],
+  [
+   "The temperature in the server room is stable and cool.",
+   "The temperature in the server room is unstable and too hot."
+  ],
+  [
+   "The denim jacket has strong, even stitching along the seams.",
+   "The denim jacket has loose, uneven stitching along the seams."
+  ],
+  [
+   "The oak beams in the roof of the barn are solid and dry.",
+   "The oak beams in the roof of the barn are rotten and infested."
+  ],
+  [
+   "The mirror in the entrance hallway is clear and spotless.",
+   "The mirror in the entrance hallway is cloudy and cracked."
+  ],
+  [
+   "The canal through the old town is clean and flowing this month.",
+   "The canal through the old town is stagnant and littered this month."
+  ],
+  [
+   "The playground in the park has new, sturdy climbing equipment.",
+   "The playground in the park has rusted, broken climbing equipment."
+  ],
+  [
+   "The chimney on the stone cottage is straight and sound.",
+   "The chimney on the stone cottage is tilted and cracked."
+  ],
+  [
+   "The flour in the pantry cupboard is dry and clean.",
+   "The flour in the pantry cupboard is damp and lumpy."
+  ],
+  [
+   "The paper lantern has intact paper and a steady bulb inside.",
+   "The paper lantern has torn paper and a flickering bulb inside."
+  ],
+  [
+   "The sails of the yacht in the marina are taut and intact.",
+   "The sails of the yacht in the marina are slack and ripped."
+  ],
+  [
+   "The radiator under the bedroom window is clean and evenly warm.",
+   "The radiator under the bedroom window is rusted and leaking."
+  ],
+  [
+   "The sand on the beach near the pier is fine and clean.",
+   "The sand on the beach near the pier is coarse and polluted."
+  ],
+  [
+   "The kitchen sink in the apartment has a clean, fast drain.",
+   "The kitchen sink in the apartment has a clogged, slow drain."
+  ],
+  [
+   "The attic under the roof is dry and insulated.",
+   "The attic under the roof is damp and mold-stained."
+  ],
+  [
+   "The grapes in the bowl on the table are plump and firm.",
+   "The grapes in the bowl on the table are shriveled and moldy."
+  ],
+  [
+   "The garden shed has a sturdy roof and a square door frame.",
+   "The garden shed has a sagging roof and a rotten door frame."
+  ],
+  [
+   "The subway platform at the central station is clean and well-lit.",
+   "The subway platform at the central station is dirty and dim."
+  ],
+  [
+   "The street lamps along the avenue are bright and working.",
+   "The street lamps along the avenue are dark and broken."
+  ],
+  [
+   "The leather sofa in the living room has smooth, intact upholstery.",
+   "The leather sofa in the living room has torn, cracked upholstery."
+  ],
+  [
+   "The brakes on the hatchback are responsive and new.",
+   "The brakes on the hatchback are worn and grinding."
+  ],
+  [
+   "The pages of the old atlas on the shelf are clean and flat.",
+   "The pages of the old atlas on the shelf are stained and curled."
+  ],
+  [
+   "The wine bottles in the cellar hold clear, well-stored wine.",
+   "The wine bottles in the cellar hold cloudy, oxidized wine."
+  ],
+  [
+   "The plaster on the bedroom wall is smooth and solid.",
+   "The plaster on the bedroom wall is cracked and crumbling."
+  ],
+  [
+   "The drinking glasses on the kitchen shelf are clear and spotless.",
+   "The drinking glasses on the kitchen shelf are cloudy and chipped."
+  ],
+  [
+   "The steel pipeline under the street is coated with intact protective layers.",
+   "The steel pipeline under the street is coated with corroded protective layers."
+  ],
+  [
+   "The hedge along the driveway is neatly trimmed and dense.",
+   "The hedge along the driveway is overgrown and patchy."
+  ],
+  [
+   "The tennis court behind the school has a smooth, freshly lined surface.",
+   "The tennis court behind the school has a cracked, faded surface."
+  ],
+  [
+   "The fruit juice in the glass bottle is fresh and chilled.",
+   "The fruit juice in the glass bottle is fermented and fizzy."
+  ],
+  [
+   "The cabin by the lake has solid, insulated walls and windows.",
+   "The cabin by the lake has thin, leaking walls and windows."
+  ],
+  [
+   "The road signs along the mountain route are clear and legible.",
+   "The road signs along the mountain route are faded and illegible."
+  ],
+  [
+   "The batteries in the kitchen drawer are new and fully charged.",
+   "The batteries in the kitchen drawer are old and leaking."
+  ],
+  [
+   "The pottery jug has a watertight base and a firm handle.",
+   "The pottery jug has a leaking base and a cracked handle."
+  ],
+  [
+   "The air conditioner in the bedroom is quiet and efficient.",
+   "The air conditioner in the bedroom is noisy and dripping."
+  ],
+  [
+   "The tractor in the barn has a clean, sound steel chassis.",
+   "The tractor in the barn has a rusted, cracked steel chassis."
+  ],
+  [
+   "The steel saucepan on the stove has a flat, even base.",
+   "The steel saucepan on the stove has a warped, scorched base."
+  ],
+  [
+   "The mountain hut has a dry, sealed floor and intact shutters.",
+   "The mountain hut has a damp, leaking floor and broken shutters."
+  ],
+  [
+   "The wooden bench in the town square is sturdy and freshly varnished.",
+   "The wooden bench in the town square is rickety and peeling."
+  ],
+  [
+   "The copper wiring inside the old house is new and well-insulated.",
+   "The copper wiring inside the old house is brittle and exposed."
+  ]
+ ]
+}
