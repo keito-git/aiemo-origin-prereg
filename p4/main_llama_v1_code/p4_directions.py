@@ -71,7 +71,13 @@ def _find_text_last_token_pos_offset(tok, stimulus_text: str) -> int:
         tokenize=False,
         add_generation_prompt=False,
     )
-    char_start = chat_prompt.find(stimulus_text)
+    # The text is the last message, so search from the end: a short text (e.g. 'end')
+    # can also occur inside the template header. Some templates (Llama-3.1) trim the
+    # message content; then match the stripped text. (Deviation 2, 2026-12-08.)
+    char_start = chat_prompt.rfind(stimulus_text)
+    if char_start < 0 and stimulus_text.strip():
+        stimulus_text = stimulus_text.strip()
+        char_start = chat_prompt.rfind(stimulus_text)
     if char_start < 0:
         raise ValueError(
             f"Stimulus text not found verbatim in chat prompt.\n"

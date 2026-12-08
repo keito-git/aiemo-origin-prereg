@@ -1,0 +1,204 @@
+{
+ "qwen": {
+  "goemotions_raw": {
+   "n": 211225,
+   "same": 211222,
+   "differ": 3,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": [
+    "art",
+    "art",
+    "art"
+   ]
+  },
+  "goemotions_sub400": {
+   "n": 11151,
+   "same": 11151,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "emobank": {
+   "n": 10062,
+   "same": 10061,
+   "differ": 1,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": [
+    "."
+   ]
+  },
+  "nrc": {
+   "n": 44728,
+   "same": 44696,
+   "differ": 32,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": [
+    "ant",
+    "are",
+    "art",
+    "as",
+    "assist"
+   ]
+  },
+  "contrasts": {
+   "n": 3707,
+   "same": 3707,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "olmo_stimuli_v3": {
+   "n": 2582,
+   "same": 2582,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "D_stimuli": {
+   "n": 320,
+   "same": 320,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  }
+ },
+ "olmo": {
+  "goemotions_raw": {
+   "n": 211225,
+   "same": 211225,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "goemotions_sub400": {
+   "n": 11151,
+   "same": 11151,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "emobank": {
+   "n": 10062,
+   "same": 10062,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "nrc": {
+   "n": 44728,
+   "same": 44719,
+   "differ": 9,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": [
+    "do",
+    "end",
+    "ex",
+    "of",
+    "oft"
+   ]
+  },
+  "contrasts": {
+   "n": 3707,
+   "same": 3707,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "olmo_stimuli_v3": {
+   "n": 2582,
+   "same": 2582,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "D_stimuli": {
+   "n": 320,
+   "same": 320,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  }
+ },
+ "llama": {
+  "goemotions_raw": {
+   "n": 211225,
+   "same": 198050,
+   "differ": 3,
+   "old_fail_new_ok": 13172,
+   "new_fail": 0,
+   "differ_examples": [
+    "art",
+    "art",
+    "art"
+   ]
+  },
+  "goemotions_sub400": {
+   "n": 11151,
+   "same": 10453,
+   "differ": 0,
+   "old_fail_new_ok": 698,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "emobank": {
+   "n": 10062,
+   "same": 10062,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "nrc": {
+   "n": 44728,
+   "same": 44695,
+   "differ": 33,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": [
+    "ad",
+    "art",
+    "at",
+    "ate",
+    "ay"
+   ]
+  },
+  "contrasts": {
+   "n": 3707,
+   "same": 3707,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "olmo_stimuli_v3": {
+   "n": 2582,
+   "same": 2582,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  },
+  "D_stimuli": {
+   "n": 320,
+   "same": 320,
+   "differ": 0,
+   "old_fail_new_ok": 0,
+   "new_fail": 0,
+   "differ_examples": []
+  }
+ }
+}
