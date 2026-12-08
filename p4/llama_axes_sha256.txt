@@ -1,0 +1,5 @@
+# Llama-3.1-8B-Instruct, group-A axes (published before any group-B measurement)
+# primary (prereg v2.8 deviation 1, correlation PA, 1 axis retained by the "at least 1" rule): axes_dev1.npz
+88dbe07201ba6c7042f584bcc15792c82e7c512552a18d5f4623e749e52d852e  axes_dev1.npz
+# registered §5 result (random-SD scaling, 4 of 7 components retained), reported only: axes.npz
+11271c3743a15f755b625e09772bf71ea57e29d4ab60c3b17f3d8f522fa39f6a  axes.npz

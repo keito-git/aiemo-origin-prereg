@@ -1,0 +1,17 @@
+{
+  "group": "A",
+  "adopted": [
+    "U_A",
+    "S_A",
+    "R_A",
+    "V_A",
+    "A_A",
+    "C_A",
+    "Ag_A"
+  ],
+  "dropped": {
+    "G_A": [
+      "medium baseline"
+    ]
+  }
+}

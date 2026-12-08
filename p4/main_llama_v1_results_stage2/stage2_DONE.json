@@ -1,0 +1,15 @@
+{
+  "stage": "stage2",
+  "timestamp_utc": "2026-12-08T07:58:22.823156+00:00",
+  "files": {
+    "sig_emotion_a.npy": "1e65d70f46e0f4732d1aab1b29bdad396a9ba8c858a0066edd99632a1854c926",
+    "sig_candidate_a.npy": "2113785859f8cc7bf5d589b7a2015f31dba4ba217198d36c9d9ad15fbb9df707",
+    "sig_random_a.npy": "33c70adfc47d64a09dc90aaa6e6bf64836976b8297b00ace7e3785803eaf40f9",
+    "kl_random.npy": "47090ce88ad948508ea45e3ae903e45305a7d20f9bd8c92801516751f7abb761",
+    "final_norm_random.npy": "faeff5b57cb3c6abf490faeaeb3ade4eedd632ea88726e08c72efdd5fdecf66d",
+    "axes.npz": "11271c3743a15f755b625e09772bf71ea57e29d4ab60c3b17f3d8f522fa39f6a",
+    "axes_meta.json": "7e2fa418e354403f091000bfbefc311ed25ef55fb2bb84d694e5b7c208f8e805",
+    "pca_result_a.json": "adce8d7cf27ab15091360ea5e1e11cfa0700daeeb773293a37090ee83a4580d0",
+    "stage2_env_log.json": "bad62634f7a5fb8a6926303f610c5e273d0ff755129bf3dadcd6e25f2df241bc"
+  }
+}

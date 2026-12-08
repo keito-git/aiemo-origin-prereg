@@ -1,0 +1,14 @@
+{
+  "stage": "stage0",
+  "timestamp_utc": "2026-12-08T07:12:04.668092+00:00",
+  "files": {
+    "massive_dims.json": "4d16cdcabc8fc807b6ff568fa7e17a3cae544af4f2dea6156c9ae93db79daf84",
+    "emotion_directions.npy": "dc1e7023ecd7f4d9eda058c83b6db67bf222692834b18b95191ef8ab93a5fc18",
+    "emotion_names.json": "b54b2ae3547f4ab80d33c81e7605c9950853dc054ffb8bcb34e00856d0f09585",
+    "candidate_directions.npz": "d5ca837902ad1abdaa0fe550cf0ab769e1b2bb7012f63375865a6880eb9af0ac",
+    "auc_results.json": "a795f8d2e9d9a15ede957a609dfe9a59e05f709b625dd3ee3b0823360b658356",
+    "cos_check.json": "525f2d9c68fbeca87595f3c29f7c64b451dbb654a3773cea50b7a120c3044bc2",
+    "random_directions.npy": "deb91068b726740f5375e4ae1dd400250cac53b648e3a254b1a74c04590ee2bc",
+    "stage0_env_log.json": "bc8d962e9cbe3a26cd4b08b59e0e0301ff72ccda935ace55b27e5fb5a2562a64"
+  }
+}

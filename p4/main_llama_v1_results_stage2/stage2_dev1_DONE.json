@@ -1,0 +1,9 @@
+{
+  "stage": "stage2_dev1",
+  "timestamp_utc": "2026-12-08T07:58:23.852498+00:00",
+  "files": {
+    "pca_result_a_dev1.json": "29571312df47901a9d37f31719a56089e314732c50c9e273e60c1ac2b395458f",
+    "axes_dev1.npz": "88dbe07201ba6c7042f584bcc15792c82e7c512552a18d5f4623e749e52d852e",
+    "axes_meta_dev1.json": "346fbc733c29e565208cdbb1e9e90b8209eaa3aa429397a4d1b16d24d27c4d69"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "threshold_factor": 20.0,
+  "borderline_tol": 0.1,
+  "median_mean_abs": 0.07918274402618408,
+  "massive_dims": [
+    4055
+  ],
+  "borderline_dims": [],
+  "massive_dim_stats": {
+    "4055": {
+      "mean_abs": 3.7939341068267822,
+      "ratio": 47.91364669799805
+    }
+  },
+  "n_texts_used": 7082
+}
