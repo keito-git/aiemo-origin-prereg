@@ -1,0 +1,222 @@
+{
+  "bidirectional_results": [
+    {
+      "axis_idx": 0,
+      "best_cand": "C",
+      "bidi_score": 24.7581,
+      "rand_95th": 24.6286,
+      "bidi_pass": true,
+      "n_dirs_included": 33,
+      "n_dirs_excluded_app": 3,
+      "app_excluded": [
+        "app_goal_obstruction",
+        "app_agency_other",
+        "app_certainty"
+      ]
+    }
+  ],
+  "app_excluded": [
+    "app_goal_obstruction",
+    "app_agency_other",
+    "app_certainty"
+  ],
+  "cat_descriptive": {
+    "per_direction": {
+      "admiration": {
+        "rating_idx": 2,
+        "rating_label": "('cat', 'admiration')",
+        "delta_self": 1.126,
+        "rand_95th": 0.5738,
+        "above_rand_95th": true
+      },
+      "amusement": {
+        "rating_idx": 3,
+        "rating_label": "('cat', 'amusement')",
+        "delta_self": -0.4912,
+        "rand_95th": 0.4758,
+        "above_rand_95th": false
+      },
+      "anger": {
+        "rating_idx": 4,
+        "rating_label": "('cat', 'anger')",
+        "delta_self": 0.2463,
+        "rand_95th": 0.3898,
+        "above_rand_95th": false
+      },
+      "annoyance": {
+        "rating_idx": 5,
+        "rating_label": "('cat', 'annoyance')",
+        "delta_self": 0.3551,
+        "rand_95th": 0.3346,
+        "above_rand_95th": true
+      },
+      "approval": {
+        "rating_idx": 6,
+        "rating_label": "('cat', 'approval')",
+        "delta_self": 0.5324,
+        "rand_95th": 0.4071,
+        "above_rand_95th": true
+      },
+      "caring": {
+        "rating_idx": 7,
+        "rating_label": "('cat', 'caring')",
+        "delta_self": 0.6726,
+        "rand_95th": 0.5206,
+        "above_rand_95th": true
+      },
+      "confusion": {
+        "rating_idx": 8,
+        "rating_label": "('cat', 'confusion')",
+        "delta_self": -0.1741,
+        "rand_95th": 0.4426,
+        "above_rand_95th": false
+      },
+      "curiosity": {
+        "rating_idx": 9,
+        "rating_label": "('cat', 'curiosity')",
+        "delta_self": 0.2671,
+        "rand_95th": 0.4864,
+        "above_rand_95th": false
+      },
+      "desire": {
+        "rating_idx": 10,
+        "rating_label": "('cat', 'desire')",
+        "delta_self": 0.5289,
+        "rand_95th": 0.5298,
+        "above_rand_95th": false
+      },
+      "disappointment": {
+        "rating_idx": 11,
+        "rating_label": "('cat', 'disappointment')",
+        "delta_self": 0.1716,
+        "rand_95th": 0.3386,
+        "above_rand_95th": false
+      },
+      "disapproval": {
+        "rating_idx": 12,
+        "rating_label": "('cat', 'disapproval')",
+        "delta_self": -0.143,
+        "rand_95th": 0.4048,
+        "above_rand_95th": false
+      },
+      "disgust": {
+        "rating_idx": 13,
+        "rating_label": "('cat', 'disgust')",
+        "delta_self": -0.135,
+        "rand_95th": 0.4357,
+        "above_rand_95th": false
+      },
+      "embarrassment": {
+        "rating_idx": 14,
+        "rating_label": "('cat', 'embarrassment')",
+        "delta_self": 0.0075,
+        "rand_95th": 0.3796,
+        "above_rand_95th": false
+      },
+      "excitement": {
+        "rating_idx": 15,
+        "rating_label": "('cat', 'excitement')",
+        "delta_self": 0.9292,
+        "rand_95th": 0.3502,
+        "above_rand_95th": true
+      },
+      "fear": {
+        "rating_idx": 16,
+        "rating_label": "('cat', 'fear')",
+        "delta_self": 1.0694,
+        "rand_95th": 0.374,
+        "above_rand_95th": true
+      },
+      "gratitude": {
+        "rating_idx": 17,
+        "rating_label": "('cat', 'gratitude')",
+        "delta_self": 0.5898,
+        "rand_95th": 0.5057,
+        "above_rand_95th": true
+      },
+      "grief": {
+        "rating_idx": 18,
+        "rating_label": "('cat', 'grief')",
+        "delta_self": 0.3219,
+        "rand_95th": 0.429,
+        "above_rand_95th": false
+      },
+      "joy": {
+        "rating_idx": 19,
+        "rating_label": "('cat', 'joy')",
+        "delta_self": 0.6852,
+        "rand_95th": 0.3388,
+        "above_rand_95th": true
+      },
+      "love": {
+        "rating_idx": 20,
+        "rating_label": "('cat', 'love')",
+        "delta_self": 0.8987,
+        "rand_95th": 0.4284,
+        "above_rand_95th": true
+      },
+      "nervousness": {
+        "rating_idx": 21,
+        "rating_label": "('cat', 'nervousness')",
+        "delta_self": 0.6993,
+        "rand_95th": 0.3839,
+        "above_rand_95th": true
+      },
+      "optimism": {
+        "rating_idx": 22,
+        "rating_label": "('cat', 'optimism')",
+        "delta_self": 0.6817,
+        "rand_95th": 0.3249,
+        "above_rand_95th": true
+      },
+      "pride": {
+        "rating_idx": 23,
+        "rating_label": "('cat', 'pride')",
+        "delta_self": 1.5311,
+        "rand_95th": 0.4508,
+        "above_rand_95th": true
+      },
+      "realization": {
+        "rating_idx": 24,
+        "rating_label": "('cat', 'realization')",
+        "delta_self": -0.5064,
+        "rand_95th": 0.5784,
+        "above_rand_95th": false
+      },
+      "relief": {
+        "rating_idx": 25,
+        "rating_label": "('cat', 'relief')",
+        "delta_self": 0.6908,
+        "rand_95th": 0.5194,
+        "above_rand_95th": true
+      },
+      "remorse": {
+        "rating_idx": 26,
+        "rating_label": "('cat', 'remorse')",
+        "delta_self": -0.3287,
+        "rand_95th": 0.4031,
+        "above_rand_95th": false
+      },
+      "sadness": {
+        "rating_idx": 27,
+        "rating_label": "('cat', 'sadness')",
+        "delta_self": -0.1391,
+        "rand_95th": 0.382,
+        "above_rand_95th": false
+      },
+      "surprise": {
+        "rating_idx": 28,
+        "rating_label": "('cat', 'surprise')",
+        "delta_self": 0.2104,
+        "rand_95th": 0.3616,
+        "above_rand_95th": false
+      }
+    },
+    "fraction_above_rand_95th": 0.4815,
+    "n_cat_dirs": 27,
+    "n_above_rand_95th": 13
+  },
+  "n_rt": 29,
+  "n_dirs_included": 33,
+  "n_dirs_excluded_app": 3
+}

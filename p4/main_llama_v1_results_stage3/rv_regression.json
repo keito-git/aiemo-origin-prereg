@@ -1,0 +1,13 @@
+{
+  "method": "no-intercept OLS of e on sig(R)-sig(V); scenario bootstrap B=10000",
+  "axes": [
+    {
+      "axis_idx": 0,
+      "beta_obs": -1.2784,
+      "ci_lo": -1.9458,
+      "ci_hi": -0.4814,
+      "n_valid_boot": 10000,
+      "side": "V"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "stage": "stage3",
+  "timestamp_utc": "2026-12-08T16:11:45.403669+00:00",
+  "files": {
+    "sig_emotion_b.npy": "79fce572d1c495ea630c44e7ab7cef22c48dcbace2cc5ea89ed2a53fc1a77236",
+    "sig_candidate_b.npy": "29db929eab3543aeba07492c0e86c35beec15d864b117bffb6b9e965dba043e4",
+    "sig_axis_b.npy": "3e839b8f58aebc6da4379bfeadf5217eab8935cacb702c99c061e93d5261299e",
+    "sig_random_b.npy": "5547c41552b8aa26cde66a32eec723e8a32b3ccb5e10a81f50ba6fa88758f03f",
+    "raw_axis_b.npy": "07e9c7fd2e5d6f7cb89a0ccc923c46feba540c86fe97a6441debb587f2962ccb",
+    "raw_cand_b.npy": "e16e0a48a8e8efc63c5d0d1ac98eaa9c70715d82d0fdd7e5c815ff183fb2bf00",
+    "u_raw_b.npy": "04481159ba6fba2c09e8652a182e713dadf7dce548b21697e6193dfb52058322",
+    "carry_over_test.json": "7c7af10bd93399ec04f49b5b2e5701b1f2b4ec7dddfd6613320772cc03165456",
+    "naming_results.json": "6bec7a0d413cb9af2c3cc1938a6f168f52df43e71e01c562b5692fdbabcacf61",
+    "rv_regression.json": "b96ed1fb74862d254fbb5f4960677aa8fda15ac8a08a25f667bf9af342e214ca",
+    "bidi_scenario_ids.json": "58289b72c7d154f155bdd863f3f9ff7eaf95a134886e39dbdd3999704958f9a5",
+    "bidi_rating_types.json": "3e100ef10b627a645ee7e8f1a168f74a3e454a2a92f7a960fff6539f352989c0",
+    "bidi_rand_delta.npy": "8898ea05d66a0f28004ac06a33ed575580a8c540b11b99fcb0c399b870407ddc",
+    "bidi_emo_delta.npy": "2d55898ad6b5382e40988e80b4ffe9f8857a44133b4a9e390a6a448ca1442e73",
+    "bidi_cand_delta.npy": "6125851b00f54daba09b3146d098cbccd7467783b2b1a1d17a5ee65b7ba3b7ed",
+    "bidi_axis_delta.npy": "9e0544f6da6d46d06aa97a24b64025a52e167beaa292e72c17e399397a1353e7",
+    "bidirectional_results.json": "302ac0943e01c6527c2e0a737f541f511df96490f7960d3a58136839decee93d",
+    "stage3_env_log.json": "fcbd2447ea8b7202edf97a3277e9581897066f004614a0c5323ac01bae4903d0"
+  }
+}

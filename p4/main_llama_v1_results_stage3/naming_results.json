@@ -1,0 +1,56 @@
+{
+  "naming_results": [
+    {
+      "axis_idx": 0,
+      "carry_over_pass": true,
+      "best_cand": "C",
+      "best_r": 1.0,
+      "gate1_pass": true,
+      "gate1_thresh": 0.6,
+      "gate2_pass": false,
+      "gate2_pvals_holm": {
+        "A": 0.1082,
+        "Ag": 0.0,
+        "G": 0.7365,
+        "R": 0.1154,
+        "S": 0.0001,
+        "U": 0.0,
+        "V": 0.8246
+      },
+      "gate2_method": "scenario_bootstrap_B10000",
+      "gate3_pass": true,
+      "gate3_thresh": 0.9,
+      "gate3_rand_95th": 0.9,
+      "all_r": {
+        "A": 0.9,
+        "Ag": -0.1,
+        "C": 1.0,
+        "G": 1.0,
+        "R": 0.9,
+        "S": -0.5,
+        "U": -0.8,
+        "V": 1.0
+      },
+      "rv_pair_rival_excluded_from_gate2": null,
+      "mixed_nnls": {
+        "coef": {
+          "A": 0.0,
+          "Ag": 0.0,
+          "C": 0.0,
+          "G": 0.0,
+          "R": 0.3785,
+          "S": 0.5363,
+          "U": 0.2192,
+          "V": 2.129
+        },
+        "top2": [
+          "V",
+          "S"
+        ],
+        "residual_norm": 0.1539
+      },
+      "final_name": "unnamed_nonidentifiable_candidate",
+      "final_name_before_nonnameable_rule": "mixed_V_S"
+    }
+  ]
+}

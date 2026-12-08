@@ -1,0 +1,127 @@
+============================================================
+Stage 3 launch: 2026-12-08T09:32:54+00:00
+============================================================
+[GPU] CUDA_VISIBLE_DEVICES=0
+[Axes check]
+  axes_published.txt SHA-256: 88dbe07201ba6c7042f584bcc15792c82e7c512552a18d5f4623e749e52d852e
+  actual  axes.npz   SHA-256: 88dbe07201ba6c7042f584bcc15792c82e7c512552a18d5f4623e749e52d852e
+  [OK] SHA-256 match confirmed.
+[Stage 2 DONE] found.
+
+[GPU check] Waiting for >= 30000 MiB free ...
+23472
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 97247 MiB, 97887 MiB
+
+[Step] stage3_group_b.py ...
+[GATE] group B adopted=['U_B', 'G_B', 'A_B', 'C_B', 'Ag_B'] dropped={'S_B': ['medium baseline'], 'V_B': ['r_SB', 'medium baseline']} no-name candidates (<9/10)=['Ag', 'S']
+[GATE] stage2 marker verified OK.
+[GATE] stage2_dev1 marker verified OK.
+[GATE] stage0 marker verified OK.
+
+============================================================
+Stage 3: Llama-3.1 Group B signatures + naming
+FORMAT=chat  RESULTS_DIR=/root/aiemo/results/p4_main_llama_v1
+============================================================
+
+Loading tokenizer: meta-llama/Llama-3.1-8B-Instruct @ 0e9e39f2...
+Loading model (bfloat16, device_map=cuda)...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:08,  2.98s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:06<00:06,  3.19s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:09<00:03,  3.40s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.47s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.75s/it]
+Model loaded in 11.5s.  GPU alloc: 16.1 GB
+
+[Baseline] Computing Group B baseline ...
+  Baseline run 1: 150 prompts, noop @ L13, capture final @ L31 (batch=8)...
+  Baseline run 1 done in 2.1s
+
+[A] Carry-over test ...
+    12/36
+    24/36
+    36/36
+  Emotion B sigs done in 61.3s
+  Axis 0: R²=0.4424 null_95=0.0689 CARRY_OVER
+
+[B] Running axes on Group B ...
+  Axis 0: sig_b=[np.float64(1.002), np.float64(0.068), np.float64(0.547), np.float64(1.989), np.float64(1.413)]
+
+[B2] Running candidates on Group B ...
+  A: sig_b=[np.float64(1.058), np.float64(0.223), np.float64(1.38), np.float64(1.683), np.float64(1.56)]
+  Ag: sig_b=[np.float64(0.079), np.float64(-0.072), np.float64(-0.151), np.float64(-0.566), np.float64(0.19)]
+  C: sig_b=[np.float64(0.375), np.float64(-0.138), np.float64(0.042), np.float64(0.727), np.float64(0.503)]
+  G: sig_b=[np.float64(0.714), np.float64(-0.433), np.float64(0.27), np.float64(1.054), np.float64(0.797)]
+  R: sig_b=[np.float64(0.437), np.float64(-0.527), np.float64(0.895), np.float64(2.394), np.float64(1.498)]
+  S: sig_b=[np.float64(1.241), np.float64(0.687), np.float64(0.775), np.float64(0.648), np.float64(0.476)]
+  U: sig_b=[np.float64(0.11), np.float64(0.188), np.float64(-0.155), np.float64(-0.41), np.float64(-0.653)]
+  V: sig_b=[np.float64(0.95), np.float64(-0.369), np.float64(0.441), np.float64(2.385), np.float64(1.94)]
+
+[B3] Running 1000 random dirs on Group B ...
+    100/1000 (ETA: 25.6 min)
+    200/1000 (ETA: 22.8 min)
+    300/1000 (ETA: 20.0 min)
+    400/1000 (ETA: 17.1 min)
+    500/1000 (ETA: 14.3 min)
+    600/1000 (ETA: 11.4 min)
+    700/1000 (ETA: 8.6 min)
+    800/1000 (ETA: 5.7 min)
+    900/1000 (ETA: 2.9 min)
+    1000/1000 (ETA: 0.0 min)
+
+[C] Naming gates 1–3 ...
+  Gate 2 scenario bootstrap (B=10000) for 1 axes × 8 candidates ...
+  Axis 0: best=C r=1.000 G1=Y G2=N G3=Y → mixed_V_S
+
+[D] R-V difference regression ...
+
+[E] Bidirectional rating readout (§6.1 v2.4) ...
+  Rating types (29): [('valence', None), ('arousal', None), ('cat', 'admiration'), ('cat', 'amusement')] ...
+  Selected 60 scenarios (seed=20261205)
+  Rating prompts: 1740 (29 types × 60 scenarios)
+  Baseline (rating prompts) ...
+  Baseline run 2: 1740 prompts, noop @ L13, capture final @ L31 (batch=8)...
+  Baseline run 2 done in 16.3s
+
+  [E1] 1000 random dirs on 1740 rating prompts ...
+    100/1000 (ETA: 303.8 min)
+    200/1000 (ETA: 270.4 min)
+    300/1000 (ETA: 237.0 min)
+    400/1000 (ETA: 203.5 min)
+    500/1000 (ETA: 169.5 min)
+    600/1000 (ETA: 135.5 min)
+    700/1000 (ETA: 101.6 min)
+    800/1000 (ETA: 67.7 min)
+    900/1000 (ETA: 33.8 min)
+    1000/1000 (ETA: 0.0 min)
+  [E1] done in 20293.7s
+
+  [E2] 36 emotion dirs on rating prompts ...
+  [E2] done in 722.6s
+
+  [E3] 8 candidate dirs on rating prompts ...
+    A: Δvalence=0.877 Δarousal=1.568
+    Ag: Δvalence=0.054 Δarousal=0.060
+    C: Δvalence=0.341 Δarousal=-0.031
+    G: Δvalence=0.976 Δarousal=0.269
+    R: Δvalence=1.375 Δarousal=-0.790
+    S: Δvalence=-0.004 Δarousal=1.020
+    U: Δvalence=0.029 Δarousal=0.456
+    V: Δvalence=1.701 Δarousal=-0.965
+  [E3] done in 160.5s
+
+  [E4] 1 axis dirs on rating prompts ...
+  [E4] done in 20.1s
+
+[F] Bidirectional check v2.4 analysis ...
+  Axis 0 (C): score=24.758 rand_95th=24.629 → PASS
+  Cat descriptive: 48.15% (13/27) above random 95th pctile
+[DONE] Wrote marker: /root/aiemo/results/p4_main_llama_v1/stage3_DONE.json
+
+============================================================
+Stage 3 complete in 23029.9s
+Results: /root/aiemo/results/p4_main_llama_v1
+============================================================
+
+  Axis 0: unnamed_nonidentifiable_candidate
+
+============================================================
+Stage 3 finished: 2026-12-08T16:11:46+00:00
+97247
+============================================================
