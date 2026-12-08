@@ -1,0 +1,98 @@
+{
+ "olmo_nrc": {
+  "n": 44728,
+  "n_changed": 9,
+  "changed_texts": [
+   "do",
+   "end",
+   "ex",
+   "of",
+   "oft",
+   "text",
+   "us",
+   "use",
+   "user"
+  ],
+  "V": {
+   "lambda": 238.62762724773512,
+   "cos_oldrefit_published": 1.0,
+   "cos_new_old": 0.999981304602749,
+   "cos_new_published": 0.999981304602749
+  },
+  "A": {
+   "lambda": 754.6068147445001,
+   "cos_oldrefit_published": 1.0,
+   "cos_new_old": 0.9999871219232732,
+   "cos_new_published": 0.9999871219232732
+  }
+ },
+ "qwen_nrc": {
+  "n": 44728,
+  "n_changed": 32,
+  "changed_texts": [
+   "ant",
+   "are",
+   "art",
+   "as",
+   "assist",
+   "assistant",
+   "at",
+   "ate",
+   "by",
+   "create",
+   "created",
+   "eat",
+   "end",
+   "he",
+   "help",
+   "helpful",
+   "is",
+   "loud",
+   "sis",
+   "star",
+   "start",
+   "stem",
+   "system",
+   "tan",
+   "tar",
+   "tart",
+   "ted",
+   "us",
+   "use",
+   "user",
+   "we",
+   "wen"
+  ],
+  "V": {
+   "lambda": 5403.384153583024,
+   "cos_oldrefit_published": 1.0,
+   "cos_new_old": 0.9998606704147747,
+   "cos_new_published": 0.9998606704147748
+  },
+  "A": {
+   "lambda": 5403.384153583024,
+   "cos_oldrefit_published": 1.0,
+   "cos_new_old": 0.9994000034775048,
+   "cos_new_published": 0.9994000034775048
+  }
+ },
+ "qwen_emobank": {
+  "n": 10062,
+  "n_changed": 1,
+  "changed_texts": [
+   "."
+  ],
+  "V": {
+   "lambda": 524.5144161007491,
+   "cos_oldrefit_published": 1.0,
+   "cos_new_old": 0.9999026127527151,
+   "cos_new_published": 0.9999026127527151
+  },
+  "A": {
+   "lambda": 1658.6602204716608,
+   "cos_oldrefit_published": 1.0,
+   "cos_new_old": 0.999998468677172,
+   "cos_new_published": 0.999998468677172
+  }
+ }
+}
