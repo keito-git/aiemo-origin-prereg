@@ -1,0 +1,19 @@
+{
+  "stage": "ratings",
+  "timestamp_utc": "2026-12-09T10:16:34.701191+00:00",
+  "files": {
+    "ratings_meta.json": "0e4591c66cfdcd50eee1db9d2996d75f64192bc4c7d69046a71908ad6ac8599e",
+    "baseline_scores.npy": "ceaa01410d43916ec7882bbc80902ba988402dd8b1d9b71929fdf0c658146e7d",
+    "baseline_emass.npy": "41e1dc1f39515de08545523ff596079b5c8d574ad040046d1a6596be974cfb2b",
+    "named_names.json": "de74c30fc91eaa7b71af6befcbf1045932265fdd08bb71741428feb73c9af2c4",
+    "named_scores.npy": "cf2ef2e326f291473e9ba4b766d2242ab978b3a72575708bf3bf9bce59e96313",
+    "named_kl.npy": "1adee0c4692d89dd2294f826bb6e84274352843fc15d0cf6afb80dc856e436ef",
+    "named_fnorm.npy": "659f66c2d9cb0d0005d1c1a5aec3c406e7d6984476c682f94a8553b83ba39ca3",
+    "named_emass.npy": "71bf2d4c3581d377d722035c5ca7ee0cf8a94390e4d52187ce0e62737d36d6e0",
+    "random_scores.npy": "7058bfbf06868045358499e6c89655b2b9f86cdbdb07f615b08bccd8bf209f01",
+    "random_kl.npy": "6082bf9a680e630539a41ff94093af2cf3d707a09f4cc3acd808c5d83226d2b6",
+    "random_fnorm.npy": "d0051abbf171d799e0ea24693db1da538b6b5dbaec661728f40cf7e9d823abe5",
+    "random_emass.npy": "728b8a88b4a422de56cc93cebd41896ddd8d4cd3095fd658214b1555aae28dc0",
+    "axis_choice.json": "097c8bbdfd54a185fda8ad8df6e8a528e6e2683a4ad776f37c99362228746d69"
+  }
+}

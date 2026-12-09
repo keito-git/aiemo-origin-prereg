@@ -1,0 +1,42 @@
+{
+  "H-V": "not confirmed",
+  "decisions": {
+    "olmo": {
+      "model": "olmo",
+      "decision": "not_V_type",
+      "conditions": {
+        "1_raw": false,
+        "2_residual": false,
+        "3_groupB_gate1": true,
+        "4_bidirectional": true
+      },
+      "failed": [
+        "1_raw",
+        "2_residual"
+      ],
+      "qwen_dv_distinguishable": true
+    },
+    "llama": {
+      "model": "llama",
+      "decision": "not_V_type",
+      "conditions": {
+        "1_raw": false,
+        "2_residual": true,
+        "3_groupB_gate1": true,
+        "4_bidirectional": true
+      },
+      "failed": [
+        "1_raw"
+      ],
+      "qwen_dv_distinguishable": true
+    }
+  },
+  "qwen_dv_distinguishable": true,
+  "qwen_rv_pair": false,
+  "scenario_sha256": {
+    "qwen": "62fb805328e1fbad0297a12104c325bc8a44f4cd80deb6089c33a1e2276f0e96",
+    "olmo": "62fb805328e1fbad0297a12104c325bc8a44f4cd80deb6089c33a1e2276f0e96",
+    "llama": "62fb805328e1fbad0297a12104c325bc8a44f4cd80deb6089c33a1e2276f0e96"
+  },
+  "missing": []
+}

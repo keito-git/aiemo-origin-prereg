@@ -1,0 +1,36 @@
+{
+  "adopted": [
+    "U_B",
+    "G_B",
+    "A_B",
+    "C_B",
+    "Ag_B"
+  ],
+  "alpha": 1.5097636318206789,
+  "rows": [
+    "axis",
+    "A",
+    "Ag",
+    "C",
+    "G",
+    "R",
+    "S",
+    "U",
+    "V",
+    "D"
+  ],
+  "axis_choice": {
+    "axis_idx": 0,
+    "sign": 1,
+    "cos_with_sun_V": [
+      0.755
+    ],
+    "n_retained": 1,
+    "rule": "olmo: axis 0 (prereg v3 §1); llama: argmax |cos(axis, sun_V)|, sign -> cos > 0"
+  },
+  "checks_vs_v2": {
+    "baseline_max_abs_diff_vs_v2": 0.0,
+    "candidate_sig_max_abs_diff_vs_v2": 5.571082484223666e-08,
+    "axis_sig_max_abs_diff_vs_v2": 4.984271062546952e-08
+  }
+}

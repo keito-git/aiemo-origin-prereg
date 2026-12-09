@@ -1,0 +1,16 @@
+{
+  "stage": "analyze_v3",
+  "timestamp_utc": "2026-12-09T10:30:30.946605+00:00",
+  "hostname": "research10-67c57f8c58-t5qqf",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.35",
+  "python_version": "3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "steer_layer": 13,
+  "hidden_dim": 4096,
+  "git_commit_aiemo": "unavailable",
+  "gpu_uuid": "GPU-f7991f62-4f28-32e3-e455-20ab3a6a59cf",
+  "n_boot": 10000
+}

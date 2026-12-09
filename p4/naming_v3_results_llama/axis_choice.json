@@ -1,0 +1,9 @@
+{
+  "axis_idx": 0,
+  "sign": 1,
+  "cos_with_sun_V": [
+    0.755
+  ],
+  "n_retained": 1,
+  "rule": "olmo: axis 0 (prereg v3 §1); llama: argmax |cos(axis, sun_V)|, sign -> cos > 0"
+}

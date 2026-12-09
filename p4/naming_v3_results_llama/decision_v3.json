@@ -1,0 +1,14 @@
+{
+  "model": "llama",
+  "decision": "not_V_type",
+  "conditions": {
+    "1_raw": false,
+    "2_residual": true,
+    "3_groupB_gate1": true,
+    "4_bidirectional": true
+  },
+  "failed": [
+    "1_raw"
+  ],
+  "qwen_dv_distinguishable": true
+}

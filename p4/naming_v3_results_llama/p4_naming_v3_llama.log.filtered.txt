@@ -1,0 +1,109 @@
+=== launch_v3 llama Tue Dec  8 16:11:46 UTC 2026 ===
+--- select Tue Dec  8 16:11:46 UTC 2026
+[DONE] Wrote marker: /root/aiemo/results/p4_naming_v3_llama/scenarios_v3_DONE.json
+[scenarios] 152 selected: {'A': 19, 'Ag': 19, 'C': 19, 'G': 19, 'R': 19, 'S': 19, 'U': 19, 'V': 19}
+--- rc=0 Tue Dec  8 16:11:47 UTC 2026
+--- build_d Tue Dec  8 16:11:47 UTC 2026
+Loading tokenizer: meta-llama/Llama-3.1-8B-Instruct @ 0e9e39f2...
+Loading model (bfloat16, device_map=cuda)...
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Model loaded in 12.2s.  GPU alloc: 16.1 GB
+  D: encoding 200 training texts (use_chat=True) ...
+  D: AUC=1.000 PASS
+[D] AUC=1.000 (PASS)  cos(D,V)=0.6549
+[DONE] Wrote marker: /root/aiemo/results/p4_naming_v3_llama/d_direction_DONE.json
+--- rc=0 Tue Dec  8 16:12:08 UTC 2026
+--- ratings Tue Dec  8 16:12:08 UTC 2026
+[GATE] scenarios_v3 marker verified OK.
+[GATE] d_direction marker verified OK.
+Loading tokenizer: meta-llama/Llama-3.1-8B-Instruct @ 0e9e39f2...
+Loading model (bfloat16, device_map=cuda)...
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Model loaded in 3.7s.  GPU alloc: 16.1 GB
+  Baseline run 1: 4864 prompts, noop @ L13, capture final @ L31 (batch=8)...
+  Baseline run 1 done in 45.4s
+[baseline] 4864 prompts in 48s; alpha=1.5098
+  named 1/46 A: 45s
+  named 2/46 Ag: 45s
+  named 3/46 C: 45s
+  named 4/46 G: 45s
+  named 5/46 R: 45s
+  named 6/46 S: 45s
+  named 7/46 U: 45s
+  named 8/46 V: 45s
+  named 9/46 D: 45s
+  named 10/46 axis: 45s
+  named 11/46 emo:sun_V: 45s
+  named 12/46 emo:sun_A: 45s
+  named 13/46 emo:admiration: 45s
+  named 14/46 emo:amusement: 45s
+  named 15/46 emo:anger: 45s
+  named 16/46 emo:annoyance: 45s
+  named 17/46 emo:approval: 45s
+  named 18/46 emo:caring: 45s
+  named 19/46 emo:confusion: 45s
+  named 20/46 emo:curiosity: 45s
+  named 21/46 emo:desire: 45s
+  named 22/46 emo:disappointment: 45s
+  named 23/46 emo:disapproval: 45s
+  named 24/46 emo:disgust: 45s
+  named 25/46 emo:embarrassment: 45s
+  named 26/46 emo:excitement: 45s
+  named 27/46 emo:fear: 45s
+  named 28/46 emo:gratitude: 45s
+  named 29/46 emo:grief: 45s
+  named 30/46 emo:joy: 45s
+  named 31/46 emo:love: 45s
+  named 32/46 emo:nervousness: 45s
+  named 33/46 emo:optimism: 45s
+  named 34/46 emo:pride: 45s
+  named 35/46 emo:realization: 45s
+  named 36/46 emo:relief: 45s
+  named 37/46 emo:remorse: 45s
+  named 38/46 emo:sadness: 45s
+  named 39/46 emo:surprise: 45s
+  named 40/46 emo:emobank_V: 45s
+  named 41/46 emo:emobank_A: 45s
+  named 42/46 emo:nrc_V: 45s
+  named 43/46 emo:nrc_A: 45s
+  named 44/46 emo:app_goal_obstruction: 45s
+  named 45/46 emo:app_agency_other: 45s
+  named 46/46 emo:app_certainty: 45s
+[random] starting at 0/1000
+[DONE] Wrote marker: /root/aiemo/results/p4_naming_v3_llama/ratings_DONE.json
+--- rc=0 Wed Dec  9 10:16:36 UTC 2026
+--- group_b Wed Dec  9 10:16:36 UTC 2026
+[GATE] d_direction marker verified OK.
+[GATE] ratings marker verified OK.
+Loading tokenizer: meta-llama/Llama-3.1-8B-Instruct @ 0e9e39f2...
+Loading model (bfloat16, device_map=cuda)...
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Model loaded in 12.8s.  GPU alloc: 16.1 GB
+  Baseline run 1: 150 prompts, noop @ L13, capture final @ L31 (batch=8)...
+  Baseline run 1 done in 4.3s
+  axis: sig_b=[1.002, 0.068, 0.547, 1.989, 1.413]
+  A: sig_b=[1.058, 0.223, 1.38, 1.683, 1.56]
+  Ag: sig_b=[0.079, -0.072, -0.151, -0.566, 0.19]
+  C: sig_b=[0.375, -0.138, 0.042, 0.727, 0.503]
+  G: sig_b=[0.714, -0.433, 0.27, 1.054, 0.797]
+  R: sig_b=[0.437, -0.527, 0.895, 2.394, 1.498]
+  S: sig_b=[1.241, 0.687, 0.775, 0.648, 0.476]
+  U: sig_b=[0.11, 0.188, -0.155, -0.41, -0.653]
+  V: sig_b=[0.95, -0.369, 0.441, 2.385, 1.94]
+  D: sig_b=[0.386, -0.057, 0.243, 1.731, 1.13]
+[group B] checks vs v2: {'baseline_max_abs_diff_vs_v2': 0.0, 'candidate_sig_max_abs_diff_vs_v2': 5.571082484223666e-08, 'axis_sig_max_abs_diff_vs_v2': 4.984271062546952e-08}
+[DONE] Wrote marker: /root/aiemo/results/p4_naming_v3_llama/group_b_v3_DONE.json
+--- rc=0 Wed Dec  9 10:17:33 UTC 2026
+--- analyze Wed Dec  9 10:17:33 UTC 2026
+[GATE] ratings marker verified OK.
+[GATE] qwen_stage marker verified OK.
+[raw] best=V r=0.948 G1=True G2=False G3=True (thr 0.842) -> mixed_A_D
+[residual] best=V r=0.819 G1=True G2=True G3=True (thr 0.669) -> V_type
+[GATE] group_b_v3 marker verified OK.
+[DONE] Wrote marker: /root/aiemo/results/p4_naming_v3_llama/analyze_v3_DONE.json
+[decision] {'decision': 'not_V_type', 'conditions': {'1_raw': False, '2_residual': True, '3_groupB_gate1': True, '4_bidirectional': True}, 'failed': ['1_raw'], 'qwen_dv_distinguishable': True}
+--- rc=0 Wed Dec  9 10:30:31 UTC 2026
+V3_EXIT=0 Wed Dec  9 10:30:31 UTC 2026
