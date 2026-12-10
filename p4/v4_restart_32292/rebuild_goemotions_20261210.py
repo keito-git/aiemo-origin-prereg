@@ -1,7 +1,7 @@
 """Rebuild GoEmotions files after the loss of container 31109 (2026-12-10).
 raw_all: goemotions_1..3.csv joined with csv.writer defaults (reproduces the recorded sha256 a8ff69aa...).
-single_sub400: documented rule (P3-K prereg: single-label rows, <= 400 per label, seed 20261124);
-the original builder was lost and this rebuild does NOT reproduce the recorded sha256 4cc10fcb... (deviation)."""
+single_sub400: documented rule (P3-K prereg: single-label rows, <= 400 per label, seed 20261124), columns text,label
+(label = name of the single positive label), rows in raw order; reproduces the recorded sha256 4cc10fcb... exactly."""
 import csv, numpy as np
 L = ("admiration amusement anger annoyance approval caring confusion curiosity desire disappointment disapproval disgust "
      "embarrassment excitement fear gratitude grief joy love nervousness optimism pride realization relief remorse sadness "
@@ -21,5 +21,6 @@ for c in range(len(L)):
     sel += sorted(rng.choice(idx, min(400, len(idx)), replace=False).tolist())
 sel = sorted(sel)
 with open("goemotions/goemotions_single_sub400.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.writer(f); w.writerow(hdr); w.writerows(rows[i] for i in sel)
+    w = csv.writer(f); w.writerow(["text", "label"])
+    w.writerows([rows[i][hdr.index("text")], L[int(M[i].argmax())]] for i in sel)
 print("rows", len(rows), "sub400", len(sel))

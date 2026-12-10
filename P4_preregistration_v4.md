@@ -88,3 +88,6 @@
   - `wait_gpu_free.sh`：手元の写しを使った。
 - 連結の変更（`chain_gemma_v4_restart.sh`）：段階と順番は同じ。naming_v4 の単体テストは、Llama v2 の `emotion_names.json`（失われた）を読む。そこで、このテストを段階 0 の後ろに移した。Gemma の段階 0 で出た `emotion_names.json` の sha256 が、記録した Llama の値（b54b2ae3…、`p4/main_llama_v1_results_stage2/stage0_DONE.json`）と一致した場合だけ、それを Llama の場所に写す。一致しない場合は連結を止める。
 - 失われたもの：31109 にしかなかった v3 の生データ（OLMo・Llama・Qwen の評定、方向、ランダム方向の署名）。v3 の判定と探索の数値はこのリポジトリにある。
+- **訂正（2026-12-10 13:40 UTC、f3d6d31 の push のあと、段階 0 の途中）**：上の「GoEmotions 単一ラベル」の項は誤りだった。最初に作り直したファイルは列の形が違っていた（raw の全列）。そのため、段階 0 の cat の手順が `KeyError: 'label'` で落ち、このファイルからは何も計算されていない。
+  - 元のファイルは `text,label` の 2 列（label は唯一の正のラベルの名前、行は raw の順）だった。同じ規則（乱数種 20261124）でこの形に作り直すと、記録の sha256（4cc10fcb…）と**バイト単位で一致**した（`rebuild_goemotions_20261210.py` を更新）。
+  - したがって、データの面での逸脱はない。誤った形のファイルは消さずに、`goemotions_single_sub400.WRONGFORMAT_allcols_20261210.csv` という名前でサーバーに残した。
