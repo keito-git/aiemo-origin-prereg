@@ -1,0 +1,10 @@
+# source files (2026-12-10)
+acbe00c69d1ed3af032b45943b842a1d  llama_indicator_check_v1/p6v6_analysis.py
+ee05bd06aadc163e294d1823dcc9ccfe  llama_indicator_check_v1/p6v6_run_all.py
+0fa7cf2c6cb7f6badc56176f4b7d1a2e  llama_indicator_check_v1/run_llama_check.sh
+5acf3ad0751737394fa009934b970030  llama_indicator_check_v1/NOTE.md
+# new files
+adf83540df48fd83263aeae37da6b544  NOTE.md
+5dd98239a2bee03a84c5381b500557a4  p6v6_analysis.py
+1d0850bc23fdd81d47e1e8bfd7828f19  p6v6_run_all.py
+ca8336919f73b475090845f5aefd8630  run_gemma_check.sh
