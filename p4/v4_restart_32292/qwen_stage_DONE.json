@@ -1,0 +1,6 @@
+{
+  "stage": "qwen_stage",
+  "timestamp_utc": "2026-12-10T13:11:22+00:00",
+  "files": {"qwen_stage.json": "613587d6d37ca20d6afac028205bc1a57a3896e617d7694c3f948478df7831a3"},
+  "restored_note": "RESTORED 2026-12-10 on container 32292 after the loss of 31109: qwen_stage.json is the copy saved on 2026-12-07 (03_解析/naming_v3/qwen_stage_20261207.json); the original marker was lost. Content agrees with p4/p4_naming_v3_final.json (qwen_rv_pair false, qwen_dv_distinguishable true)."
+}

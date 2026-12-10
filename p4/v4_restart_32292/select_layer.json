@@ -1,0 +1,15 @@
+{
+ "layers": {
+  "37": {
+   "split_cos_mean": 0.603275322798756,
+   "split_cos_sd": 0.019547446792244905
+  },
+  "39": {
+   "split_cos_mean": 0.6144767505661882,
+   "split_cos_sd": 0.015744892654766356
+  }
+ },
+ "chosen": 39,
+ "data": "/root/aiemo/p3/data/goemotions/goemotions_single_sub400.csv",
+ "restored_note": "RESTORED 2026-12-10 after the loss of container 31109: values copied from the log line printed by the original run (2026-12-09T17:32:23 UTC, /root/aiemo/logs/p4_v4_layer_gemma.log, read in-session before the loss); recorded in prereg v4 section 2. Not a recomputation."
+}
