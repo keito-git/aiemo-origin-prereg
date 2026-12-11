@@ -1,0 +1,8 @@
+# P4 v4 Gemma-2-9B-it, stage 2 axes (32292). Logged by chain_gemma_v4_restart.sh before any rating is analyzed.
+# The v4 axis rule (argmax |cos(axis, sun_V)|, sign cos > 0) is fixed in the prereg; this records the axes for audit.
+stage2 finished 2026-12-11T11:20:58Z
+axes.npz            3a56c7db3e86ccf682d6553425de934e12b0b9bd6519cac4957fc5f3dd6dfc4f
+axes_dev1.npz       ca285799e2d7ecc1a6e8bfc85da33345787523b963acf2ce04c9504ad4c306e0
+axes_meta_dev1.json 2434a408ac34827832d2b13351f195740e387ef0dc92c1fc08dfd8cccfe42872
+stage0 rerun (restart chain) reproduced all stage-0 data files byte-identically (only stage0_DONE.json / stage0_env_log.json timestamps differ).
+naming_v3_explore/explore_vdg_unique.py restored on the server from p4/explore_vdg_unique_20261209/ (md5 08aff10a, lost with 31109) for the unchanged-code unit test.
