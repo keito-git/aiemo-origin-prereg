@@ -60,3 +60,24 @@ raise the G weight anywhere (marginal at Gemma L21). OLMo and Llama: no clear po
 The steps are much smaller than the instruction effect itself (Gemma beta_V 1.3 -> 9.4), so
 stage 2b (`pilot_decdir_raw.py`) steers with the raw mean-difference vector at its natural norm
 (x0.5, 1, 2) with norm-matched random directions.
+
+## Positive control stage 2b: raw mean-difference vectors (pilot_decdir_raw.py, exploratory)
+Same as stage 2 but the vector is the raw instruction difference (natural norm; it is .13-.34 x the
+mean state norm, i.e. about the stage-2 step size) at x0.5 / 1 / 2, with norm-matched random vectors.
+Residual theta (gain removed); random range = min..max over 3 norm-matched random vectors.
+
+| model L | "points" resid V (x0.5 / 1 / 2) | random resid V at x2 | "sooner" resid G (x0.5 / 1 / 2) | random resid G at x2 |
+|---|---|---|---|---|
+| Gemma 21 | **+1.13 / +1.73 / +1.58** | -.43..+.48 | +.21 / +.37 / +.37 | -.28..+.29 |
+| Gemma 28 | ~0 | -.03..+.08 | +.08 / +.11 / +.10 | -.08..+.02 |
+| Mistral 16 | **+.30 / +.55 / +.76** | -.18..+.18 | -.07 / -.13 / -.19 | -.16..+.14 |
+| Llama 16 | **+.52 / +.99 / +1.61** | -.15..+.23 | +.03 / +.06 / +.11 | -.15..+.14 |
+| Llama 13 | +.17 / +.32 / +.51 | -.52..+.22 | ~+.1 | - |
+| OLMo 6 / 10 / 16 | <= +.20 | up to +.26 | ~0 | - |
+| Gemma 14, Mistral 10 / 20, Llama 10 | no selective effect | | | |
+
+Reading: a V-specific positive control now exists in three models (Gemma L21, Mistral L16,
+Llama L16; dose-dependent, outside the random range; at Llama L16 the "sooner" vector does not raise V).
+Step size was not the bottleneck. No G-specific control yet (Gemma L21 / L28 marginal). OLMo: none.
+The "points" and "sooner" difference vectors share most of their direction (Gemma cos .66-.96), so
+stage 2c (`pilot_decdir_contrast.py`) uses the contrast points - sooner (prediction: V up, G down).
