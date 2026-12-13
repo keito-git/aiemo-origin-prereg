@@ -115,3 +115,29 @@ the norm of the "points" difference vector, x1 and x2. Results: `results/pilot_s
 - Caveat: the null of 6 isotropic random vectors is weak. Stage 3b (`pilot_stage3_null.py`) adds 24
   shuffled-label directions (random non-neutral text sets minus neutral) and 12 isotropic random vectors,
   so emotion-specific effects can be separated from "any emotional-text content" effects.
+
+## Stage 3b: shuffled-label null (pilot_stage3_null.py, exploratory)
+Null = 24 directions from random sets of non-neutral GoEmotions texts (size 400) minus neutral, i.e.
+"emotional text without a specific emotion"; plus 12 isotropic random vectors. Same layer, norm, items.
+
+| model L | generic-text null: resid V mean (sd), x1 | positive - null (V) | negative - null (V) | ambiguous - null (V) |
+|---|---|---|---|---|
+| Gemma 21 | +.47 (.19) | +.04 | **-.51** | **-.45** |
+| Mistral 16 | -.15 (.06) | -.04 | +.12 | **+.24** (x2 +.38) |
+| Llama 16 | +.08 (.04) | +.02 | **-.13** (x2 -.25) | -.02 |
+
+Positive / negative / ambiguous = GoEmotions sentiment grouping. Emotions outside the null 95% range on
+at least one residual: Gemma 22/27, Mistral 18/27, Llama 23/27. Largest |z| on V: Gemma realization -4.6,
+disapproval -4.5; Mistral optimism -5.8, confusion +5.6; Llama embarrassment -7.4, excitement +5.1.
+
+Reading:
+1. Emotional text in general already shifts the V weight at the control layer, with a model-specific sign
+   (Gemma +, Llama +, Mistral -). The stage-3 "positive emotions raise V" effect equals this generic shift.
+2. Specific emotions deviate from the generic shift, mostly on the V weight (D and G deviations are smaller):
+   negative emotions in Gemma and Llama remove the generic V increase; in Mistral, ambiguous / epistemic
+   states (confusion, curiosity, realization) raise V while optimism lowers it.
+3. So emotion directions act on a specific decision weight (the outcome-value weight V) beyond a
+   content-matched null, i.e. closer to T2 than to a pure gain change (T3), but which emotions move V,
+   and in which direction, differ between models.
+4. Principal axes (compared with isotropic random vectors): Gemma pc2 V +.64 / D -.61; Mistral pc1 V
+   +.23 (x2 +.40); Llama pc1 at the edge of the random range.
