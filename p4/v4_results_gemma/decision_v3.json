@@ -1,0 +1,16 @@
+{
+  "model": "gemma",
+  "decision": "not_V_type",
+  "conditions": {
+    "1_raw": false,
+    "2_residual": false,
+    "3_groupB_gate1": null,
+    "4_bidirectional": false
+  },
+  "failed": [
+    "1_raw",
+    "2_residual",
+    "4_bidirectional"
+  ],
+  "qwen_dv_distinguishable": true
+}

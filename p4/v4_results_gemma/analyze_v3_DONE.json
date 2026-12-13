@@ -1,0 +1,8 @@
+{
+  "stage": "analyze_v3",
+  "timestamp_utc": "2026-12-13T01:02:20.287126+00:00",
+  "files": {
+    "naming_v3.json": "93261197ed0a454201e1cd14aa9bb2f9875428ce3bb7899697c2af6dc7cf3e75",
+    "decision_v3.json": "c3fc4d32d506cd3b177ca375995ed180cd1d827f36a064d29e4188066a85432f"
+  }
+}

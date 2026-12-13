@@ -1,0 +1,614 @@
+{
+  "model": "gemma",
+  "cand_names": [
+    "A",
+    "Ag",
+    "C",
+    "G",
+    "R",
+    "S",
+    "U",
+    "V",
+    "D"
+  ],
+  "pairs_from_qwen": [],
+  "axis_choice": {
+    "axis_idx": 0,
+    "sign": -1,
+    "cos_with_sun_V": [
+      -0.0984
+    ],
+    "n_retained": 1,
+    "rule": "olmo: axis 0 (prereg v3 §1); llama: argmax |cos(axis, sun_V)|, sign -> cos > 0"
+  },
+  "d_direction": {
+    "model": "gemma",
+    "auc_val": 1.0,
+    "auc_gate": 0.7,
+    "pass": true,
+    "cos_with_candidates": {
+      "A": 0.0471,
+      "Ag": 0.0316,
+      "C": 0.0526,
+      "G": 0.0905,
+      "R": 0.1624,
+      "S": -0.3046,
+      "U": -0.298,
+      "V": 0.4039
+    },
+    "massive_dims": [
+      504,
+      1509
+    ],
+    "stimuli_path": "/root/aiemo/p4/naming_v4/D_desirability_stimuli_v1.json",
+    "stimuli_sha256": "50fb83793908712e0398c57647dbabfbdb3e0d07ebffda8f737bfd51e2dc8cdb"
+  },
+  "raw": {
+    "all_r": {
+      "A": -0.6857,
+      "Ag": 0.9635,
+      "C": 0.8571,
+      "G": -0.6163,
+      "R": -0.6281,
+      "S": -0.2985,
+      "U": 0.9369,
+      "V": -0.9542,
+      "D": -0.3788
+    },
+    "best_cand": "Ag",
+    "best_r": 0.9635467980295567,
+    "ties_with_best": [],
+    "gate1_pass": true,
+    "gate3_thresh_a_r_e_rand": 0.9138423645320197,
+    "gate3_thresh_b_r_rand_X": 0.9049261083743843,
+    "gate3_thresh": 0.9138423645320197,
+    "gate3_pass": true,
+    "gate2_pvals_raw": {
+      "A": 0.0,
+      "C": 0.0,
+      "G": 0.0,
+      "R": 0.0,
+      "S": 0.0,
+      "U": 0.0262,
+      "V": 0.0,
+      "D": 0.0
+    },
+    "gate2_pass_holm": true,
+    "pair_partner_excluded_from_gate2": null,
+    "rv_regression": {
+      "beta_obs": 1.6134,
+      "ci_lo": 1.4979,
+      "ci_hi": 1.6809,
+      "ci_width": 0.183,
+      "n_valid_boot": 10000,
+      "side": "R"
+    },
+    "name": "Ag_type"
+  },
+  "residual": {
+    "all_r": {
+      "A": -0.7729,
+      "Ag": 0.964,
+      "C": 0.6752,
+      "G": -0.6062,
+      "R": -0.8071,
+      "S": -0.5171,
+      "U": 0.9274,
+      "V": -0.9298,
+      "D": -0.2503
+    },
+    "best_cand": "Ag",
+    "best_r": 0.963980463980464,
+    "ties_with_best": [],
+    "gate1_pass": true,
+    "gate3_thresh_a_r_e_rand": 0.8937728937728938,
+    "gate3_thresh_b_r_rand_X": 0.869993894993895,
+    "gate3_thresh": 0.8937728937728938,
+    "gate3_pass": true,
+    "gate2_pvals_raw": {
+      "A": 0.0,
+      "C": 0.0,
+      "G": 0.0,
+      "R": 0.0,
+      "S": 0.0,
+      "U": 0.0398,
+      "V": 0.0,
+      "D": 0.0
+    },
+    "gate2_pass_holm": true,
+    "pair_partner_excluded_from_gate2": null,
+    "rv_regression": {
+      "beta_obs": 1.4244,
+      "ci_lo": 1.0224,
+      "ci_hi": 1.5804,
+      "ci_width": 0.558,
+      "n_valid_boot": 10000,
+      "side": "R"
+    },
+    "name": "Ag_type"
+  },
+  "group_b": {
+    "r_e_V": null,
+    "note": "v4: group B not measured (no stage 3)"
+  },
+  "bidirectional": {
+    "A": {
+      "score": 8.128969799077414,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "Ag": {
+      "score": -6.582800742076766,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "C": {
+      "score": -3.484699762858615,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "G": {
+      "score": 20.287955944516412,
+      "rand_95th": 13.931275767717255,
+      "pass": true
+    },
+    "R": {
+      "score": -1.8260081040291565,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "S": {
+      "score": -13.329114761186673,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "U": {
+      "score": 4.007335511011501,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "V": {
+      "score": 6.835863218788198,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "D": {
+      "score": -5.028535298969185,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    },
+    "axis_itself": {
+      "score": -14.38802847725293,
+      "rand_95th": 13.931275767717255,
+      "pass": false
+    }
+  },
+  "decision": {
+    "decision": "not_V_type",
+    "conditions": {
+      "1_raw": false,
+      "2_residual": false,
+      "3_groupB_gate1": null,
+      "4_bidirectional": false
+    },
+    "failed": [
+      "1_raw",
+      "2_residual",
+      "4_bidirectional"
+    ],
+    "qwen_dv_distinguishable": true
+  },
+  "robustness": {
+    "kl_and_norm": {
+      "all_r": {
+        "A": -0.2714,
+        "Ag": 0.8754,
+        "C": 0.5335,
+        "G": -0.53,
+        "R": -0.3921,
+        "S": 0.0719,
+        "U": 0.7764,
+        "V": -0.8601,
+        "D": -0.2478
+      },
+      "best_cand": "Ag",
+      "best_r": 0.8753694581280789,
+      "ties_with_best": [],
+      "gate1_pass": true,
+      "gate3_thresh_a_r_e_rand": 0.7497783251231527,
+      "gate3_thresh_b_r_rand_X": 0.7203694581280786,
+      "gate3_thresh": 0.7497783251231527,
+      "gate3_pass": true
+    },
+    "emotion_word_prob": {
+      "all_r": {
+        "A": -0.7709,
+        "Ag": 0.968,
+        "C": 0.8606,
+        "G": -0.6473,
+        "R": -0.6803,
+        "S": -0.2951,
+        "U": 0.9414,
+        "V": -0.7305,
+        "D": -0.3394
+      },
+      "best_cand": "Ag",
+      "best_r": 0.9679802955665024,
+      "ties_with_best": [],
+      "gate1_pass": true,
+      "gate3_thresh_a_r_e_rand": 0.9044827586206896,
+      "gate3_thresh_b_r_rand_X": 0.8960837438423644,
+      "gate3_thresh": 0.9044827586206896,
+      "gate3_pass": true
+    }
+  },
+  "nonemotional": {
+    "ratings": [
+      "people",
+      "duration",
+      "objects"
+    ],
+    "rand_abs_95th": [
+      1.9630825881360636,
+      1.9687642476595542,
+      2.0214787923405715
+    ],
+    "axis": {
+      "sig": [
+        -2.023086870935721,
+        -2.257447663047281,
+        -2.8823383512130376
+      ],
+      "above_95th": [
+        true,
+        true,
+        true
+      ]
+    },
+    "A": {
+      "sig": [
+        -0.7117814557596579,
+        -0.34157379988442677,
+        1.5877656969642093
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Ag": {
+      "sig": [
+        -0.7612760795321931,
+        -0.6159477343808989,
+        -0.930891646030211
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    },
+    "C": {
+      "sig": [
+        -0.2326844637708444,
+        -0.5225889175296232,
+        -0.8890988822835029
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    },
+    "G": {
+      "sig": [
+        1.5728664375222519,
+        2.415605177251699,
+        3.2697638213414106
+      ],
+      "above_95th": [
+        false,
+        true,
+        true
+      ]
+    },
+    "R": {
+      "sig": [
+        -0.3314153547418284,
+        -0.19163731656232155,
+        0.7954075353078406
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    },
+    "S": {
+      "sig": [
+        0.32992479970491023,
+        0.6239947623668965,
+        -0.4516023792574356
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    },
+    "U": {
+      "sig": [
+        0.5391599350176974,
+        -0.14817073001596742,
+        -1.5456840698029062
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    },
+    "V": {
+      "sig": [
+        0.5703892214257684,
+        0.8987043487162044,
+        2.247102625432765
+      ],
+      "above_95th": [
+        false,
+        false,
+        true
+      ]
+    },
+    "D": {
+      "sig": [
+        -0.7472699938848857,
+        -1.0519201931755984,
+        -0.8169160134643794
+      ],
+      "above_95th": [
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "selectivity_raw": {
+    "per_rating": {
+      "valence": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "arousal": {
+        "movers": [
+          "G",
+          "S"
+        ],
+        "n_movers": 2,
+        "V_only": false
+      },
+      "cat:admiration": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:amusement": {
+        "movers": [
+          "G",
+          "S"
+        ],
+        "n_movers": 2,
+        "V_only": false
+      },
+      "cat:anger": {
+        "movers": [
+          "U"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:annoyance": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:approval": {
+        "movers": [
+          "G",
+          "V"
+        ],
+        "n_movers": 2,
+        "V_only": false
+      },
+      "cat:caring": {
+        "movers": [],
+        "n_movers": 0,
+        "V_only": false
+      },
+      "cat:confusion": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:curiosity": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:desire": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:disappointment": {
+        "movers": [],
+        "n_movers": 0,
+        "V_only": false
+      },
+      "cat:disapproval": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:disgust": {
+        "movers": [
+          "U"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:embarrassment": {
+        "movers": [
+          "G",
+          "U"
+        ],
+        "n_movers": 2,
+        "V_only": false
+      },
+      "cat:excitement": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:fear": {
+        "movers": [
+          "U"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:gratitude": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:grief": {
+        "movers": [],
+        "n_movers": 0,
+        "V_only": false
+      },
+      "cat:joy": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:love": {
+        "movers": [],
+        "n_movers": 0,
+        "V_only": false
+      },
+      "cat:nervousness": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:optimism": {
+        "movers": [
+          "A",
+          "G",
+          "V"
+        ],
+        "n_movers": 3,
+        "V_only": false
+      },
+      "cat:pride": {
+        "movers": [
+          "G",
+          "V"
+        ],
+        "n_movers": 2,
+        "V_only": false
+      },
+      "cat:realization": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:relief": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:remorse": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:sadness": {
+        "movers": [
+          "U"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      },
+      "cat:surprise": {
+        "movers": [
+          "G"
+        ],
+        "n_movers": 1,
+        "V_only": false
+      }
+    },
+    "V_only_ratings": [],
+    "nonselective_ratings": []
+  },
+  "emotion_dirs_own_label_descriptive": {
+    "admiration": false,
+    "amusement": false,
+    "anger": false,
+    "annoyance": false,
+    "approval": false,
+    "caring": false,
+    "confusion": false,
+    "curiosity": false,
+    "desire": false,
+    "disappointment": false,
+    "disapproval": false,
+    "disgust": false,
+    "embarrassment": false,
+    "excitement": false,
+    "fear": false,
+    "gratitude": false,
+    "grief": false,
+    "joy": false,
+    "love": false,
+    "nervousness": false,
+    "optimism": false,
+    "pride": false,
+    "realization": false,
+    "relief": false,
+    "remorse": false,
+    "sadness": false,
+    "surprise": false
+  }
+}

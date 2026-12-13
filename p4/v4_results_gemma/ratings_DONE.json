@@ -1,0 +1,19 @@
+{
+  "stage": "ratings",
+  "timestamp_utc": "2026-12-13T00:48:26.886682+00:00",
+  "files": {
+    "ratings_meta.json": "6f81880f5cff1c2480c2ceac39bbb2cdbcc43ebe0075353afb17e58df74f34db",
+    "baseline_scores.npy": "8cdbd92d97e09b1f1e1d1af89cc9ef9764837c36505c58985daf05d7a2dd26d4",
+    "baseline_emass.npy": "691f333d53b90f7de2e338711ab80e5076b8b1706724b8630bf85721417d2cae",
+    "named_names.json": "de74c30fc91eaa7b71af6befcbf1045932265fdd08bb71741428feb73c9af2c4",
+    "named_scores.npy": "1c24f0ec0e677e192d73117a0953644d65be6eea8a2a1fbefae21cb8f4552bf7",
+    "named_kl.npy": "1068bbd478d5659216f18ef3f4b6f04a730ef68da179f406703f59d1e4c9c1f0",
+    "named_fnorm.npy": "933a145087e819d27cfeeab40da33802f36646c567b90424d9fde9e30d40db49",
+    "named_emass.npy": "65700a460673f22559da8dd28e4260059c20fc1041de21bf81d2292add43527e",
+    "random_scores.npy": "c5c5fb0386a0df28c96e274923fbb123b9f761fed5c702290dcd49fd607e43ee",
+    "random_kl.npy": "61f1da82b662c1ef7072e295f57063c427b04ca43cc2ed5e436149ff7a0f5364",
+    "random_fnorm.npy": "7072666f7bb9fd5e79eebf43e92c9eadf831b680ee58d96e5a5b27f46a246905",
+    "random_emass.npy": "c64a7840192fef59382079ac2ff1ff0430db03995aaedc401ab623781c87073f",
+    "axis_choice.json": "f8fac17d156c44d2ac6bebe7290648d8d3b4abf023d9ddcbdf6ec8ebe89c1d49"
+  }
+}
