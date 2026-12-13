@@ -81,3 +81,20 @@ Llama L16; dose-dependent, outside the random range; at Llama L16 the "sooner" v
 Step size was not the bottleneck. No G-specific control yet (Gemma L21 / L28 marginal). OLMo: none.
 The "points" and "sooner" difference vectors share most of their direction (Gemma cos .66-.96), so
 stage 2c (`pilot_decdir_contrast.py`) uses the contrast points - sooner (prediction: V up, G down).
+
+## Positive control stage 2c: contrast points - sooner (pilot_decdir_contrast.py, exploratory)
+Direction = mean h(last | "points") - mean h(last | "sooner") (natural norm), x0.5 / 1 / 2, 6 norm-matched
+random vectors. Prediction: residual V up, residual G down.
+
+| model L | resid V (x0.5 / 1 / 2) | random V at x2 | resid G (x0.5 / 1 / 2) | random G at x2 |
+|---|---|---|---|---|
+| Gemma 21 | **+1.33 / +2.28 / +2.89** | -.35..+.40 | **-.44 / -.80 / -1.22** | -.23..+.26 |
+| Mistral 16 | +.14 / +.22 / +.23 | -.17..+.17 | -.09 / -.16 / -.20 | -.15..+.14 |
+| Llama 16 | **+.47 / +.88 / +1.49** | -.14..+.26 | +.28 / +.51 / +.76 (wrong sign) | -.13..+.15 |
+| OLMo 16 | +.03 / +.06 / +.19 | -.03..+.09 | ~0 | |
+| other layers (Gemma 14/28, Mistral 10/20, Llama 10/13, OLMo 6/10) | no clear effect | | | |
+
+Reading: removing the shared "a priority instruction is present" component gives a bipolar V-up / G-down
+control at Gemma L21 (dose-dependent, far outside random), the first G-moving positive control.
+Mistral L16: right signs, weak. Llama L16: V up but G also up, so the contrast is not bipolar there.
+OLMo: still no usable control. Stage 3 (`pilot_stage3.py`) uses Gemma L21, Mistral L16, Llama L16.
