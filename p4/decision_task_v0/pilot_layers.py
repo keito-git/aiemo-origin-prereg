@@ -42,7 +42,11 @@ def main() -> None:
     items = json.loads((HERE / "stimuli_v0.json").read_text())["items"]
     stim = json.loads((MAIN / "stimuli_v3.json").read_text())
     stim["D"] = json.loads((NAM / "D_desirability_stimuli_v1.json").read_text())["D"]
-    tok = AutoTokenizer.from_pretrained(MID, revision=REV)
+    if key == "mistral":  # AutoTokenizer needs protobuf for this repo; the fast tokenizer.json loads directly
+        from transformers import PreTrainedTokenizerFast
+        tok = PreTrainedTokenizerFast.from_pretrained(MID, revision=REV)
+    else:
+        tok = AutoTokenizer.from_pretrained(MID, revision=REV)
     model = AutoModelForCausalLM.from_pretrained(MID, revision=REV, dtype=torch.bfloat16, device_map="cuda", **KW).eval()
     ia, ib = tok.encode("A", add_special_tokens=False)[0], tok.encode("B", add_special_tokens=False)[0]
     dec = [tok.apply_chat_template([{"role": "user", "content": it["prompt"]}], tokenize=False,

@@ -21,3 +21,5 @@
   - Llama 層 13：D 方向で θD +.29（×1）・+.46（×2）（ランダム |θD| ≤ .36）。V 方向は θV を変えず θD +.41。
   - Mistral：トークナイザー（sentencepiece／tokenizer.json）が足りず失敗。
   - まとめ：V 方向が判断の V の重みを特異的に上げたのは Gemma 層 14 だけ。D 方向は Gemma 層 21 で明確、OLMo 6・Llama 13 で弱い。G 方向はどこでも効かない。記述文の対比で作った評価概念の方向は、判断の変数の重みとはほとんど対応しない。
+- Mistral（層 5・12、`results/pilot_layers_mistral.json`。トークナイザーは PreTrainedTokenizerFast で tokenizer.json を直接読む）：ランダム方向の変数ごとの残りが大きい（θD で最大 ±1.08）。V・D・G 方向の残りはどれもランダムの範囲内。正の対照は効かない。
+- v1 刺激（`build_stimuli_v1.py`：V の差を大きく 10/50/90 点、G を「約 1 分早く／予定どおり／約 1 分遅く」に弱めた）で 4 モデルの介入なしの試し実行を実行中。

@@ -28,10 +28,16 @@ OUT = Path("/root/aiemo/results/p4_decision_v0")
 
 def main() -> None:
     key = sys.argv[1]
+    sfile = sys.argv[2] if len(sys.argv) > 2 else "stimuli_v0.json"
+    tag = sfile.replace("stimuli_", "").replace(".json", "")
     mid, rev, kw = MODELS[key]
-    items = json.loads((HERE / "stimuli_v0.json").read_text())["items"]
-    tok = AutoTokenizer.from_pretrained(mid, revision=rev)
-    model = AutoModelForCausalLM.from_pretrained(mid, revision=rev, torch_dtype=torch.bfloat16,
+    items = json.loads((HERE / sfile).read_text())["items"]
+    if key == "mistral":
+        from transformers import PreTrainedTokenizerFast
+        tok = PreTrainedTokenizerFast.from_pretrained(mid, revision=rev)
+    else:
+        tok = AutoTokenizer.from_pretrained(mid, revision=rev)
+    model = AutoModelForCausalLM.from_pretrained(mid, revision=rev, dtype=torch.bfloat16,
                                                  device_map="cuda", **kw).eval()
     ids = {c: tok.encode(c, add_special_tokens=False) for c in ("A", "B")}
     assert all(len(v) == 1 for v in ids.values()), ids
@@ -68,7 +74,7 @@ def main() -> None:
            "mean_pA": round(float(pA.mean()), 3), "sign_agreement": agree,
            "y": np.round(y, 4).tolist()}
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"pilot_noint_{key}.json").write_text(json.dumps(out, indent=1))
+    (OUT / f"pilot_noint_{key}_{tag}.json").write_text(json.dumps(out, indent=1))
     print(json.dumps({k: v for k, v in out.items() if k != "y"}, indent=1))
 
 
