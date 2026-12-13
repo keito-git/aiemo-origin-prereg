@@ -36,3 +36,27 @@
 - 「道具の状態を優先」：βD はどのモデルでもほぼ動かない（Llama 1.3→1.6 のみ）。
 - 含意：課題は V と G の重みの選択的な変化を検出できる。説明文由来の方向が効かなかったのは課題の検出力のせいではない。D の操作は課題を見直す。
 - 次：第 2 段階 `pilot_decdir.py`（指示あり・なしの内部状態の差から方向を作り、前半 4 枠で作って後半 4 枠で指示なしに介入）。
+
+## Positive control stage 2: decision-derived directions (pilot_decdir.py, exploratory, 2026-12-13)
+Direction at layer L = mean over frames 0-3 of [h_L(last token | instruction) - h_L(last token | none)],
+massive dims zeroed, unit norm; steered on held-out frames 4-7 (no instruction) at +-mult x alpha,
+alpha = 0.2 x mean state norm, mult 1 and 2; 6 random directions. Values: residual theta (V, D, G)
+after removing the global gain component. Results: `results/pilot_decdir_<model>.json`.
+
+| model L | "points" resid V (x1 / x2) | random resid V range (x1 / x2) | "sooner" resid G (x1 / x2) | random resid G range |
+|---|---|---|---|---|
+| Gemma 14 | -.23 / -.04 | -.02..+.87 / +.08..+1.61 | +.15 / +.16 | -.36..+.02 / -.76..0 |
+| Gemma 21 | **+1.65 / +1.72** | -.27..+.31 / -.45..+.51 | +.39 / +.33 | -.17..+.20 / -.31..+.31 |
+| Gemma 39 | +.01 / +.03 | gain only | -.01 / -.01 | gain only |
+| OLMo 6 / 16 | ~0 | ~0..+.23 | ~0 | - |
+| Llama 13 | +.40 / +.60 | -.18..+.28 / -.29..+.43 | +.12 / +.21 | - |
+| Llama 20 | ~0 | ~0 | ~0 | ~0 |
+| Mistral 5 | ~0 | -.50..+.58 / -.87..+1.01 | -.21 / -.23 | - |
+| Mistral 16 | **+.51 / +.76** | -.07..+.08 / -.14..+.16 | -.12 / -.18 ("sooner" also raises resid V +.30 / +.51) | - |
+
+Reading: the decision-derived "points" direction selectively raises the V weight beyond random
+directions at Gemma L21 and Mistral L16 (two models). The "sooner" direction does not selectively
+raise the G weight anywhere (marginal at Gemma L21). OLMo and Llama: no clear positive control.
+The steps are much smaller than the instruction effect itself (Gemma beta_V 1.3 -> 9.4), so
+stage 2b (`pilot_decdir_raw.py`) steers with the raw mean-difference vector at its natural norm
+(x0.5, 1, 2) with norm-matched random directions.
