@@ -98,3 +98,20 @@ Reading: removing the shared "a priority instruction is present" component gives
 control at Gemma L21 (dose-dependent, far outside random), the first G-moving positive control.
 Mistral L16: right signs, weak. Llama L16: V up but G also up, so the contrast is not bipolar there.
 OLMo: still no usable control. Stage 3 (`pilot_stage3.py`) uses Gemma L21, Mistral L16, Llama L16.
+
+## Stage 3: emotion directions at the positive-control layers (pilot_stage3.py, exploratory)
+Gemma L21, Mistral L16, Llama L16. 27 GoEmotions directions (mean emotion - mean neutral, sub400 file),
+their first two principal axes, the "points" control and 6 isotropic random directions, all rescaled to
+the norm of the "points" difference vector, x1 and x2. Results: `results/pilot_stage3_<model>_L<L>.json`.
+
+- Every emotion direction is near-orthogonal to the "points" vector (|cos| <= .06).
+- Global gain changes by emotion directions are of the same size as random directions (|gain| <= .43).
+- Residual (variable-specific) changes, mostly on the V weight, are larger than the 6-random range for
+  many emotions (Gemma 21/29 at x1, Mistral 17/29, Llama 11/29).
+- Mean residual by GoEmotions sentiment group (x1): positive emotions raise the V weight in Gemma (+.50;
+  pattern cos with the "points" control .73) and Llama (+.09; x2 +.18), and LOWER it in Mistral (-.20;
+  cos -.72). Negative emotions: ~0 in all three. Largest single effects: Gemma excitement V +.98
+  (points control +1.73), Mistral optimism V -.68, Llama excitement V +.46 (x2).
+- Caveat: the null of 6 isotropic random vectors is weak. Stage 3b (`pilot_stage3_null.py`) adds 24
+  shuffled-label directions (random non-neutral text sets minus neutral) and 12 isotropic random vectors,
+  so emotion-specific effects can be separated from "any emotional-text content" effects.
