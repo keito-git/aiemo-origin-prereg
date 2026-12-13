@@ -1,0 +1,26 @@
+{
+  "exploratory": true,
+  "B": 2000,
+  "seed": 20261213,
+  "reproduced_axis_abs_cos_with_saved": 1.0,
+  "cos_axis_sunV_unoriented_obs": 0.0984,
+  "row_bootstrap": {
+    "n_valid": 2000,
+    "ci95": [
+      0.0389,
+      0.1338
+    ],
+    "frac_positive": 0.998
+  },
+  "random_weight_reference": {
+    "abs_cos_median": 0.2539,
+    "abs_cos_95th": 0.6187
+  },
+  "pc1_loadings_original": {
+    "S_A": -0.0965,
+    "R_A": -0.4401,
+    "V_A": -0.4481,
+    "A_A": -0.5644,
+    "Ag_A": -0.527
+  }
+}
