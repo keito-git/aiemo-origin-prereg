@@ -7,13 +7,13 @@ dev = emotion value - mean over the 460 text-level label-permutation directions 
 Resampling: frames (16, swap pairs kept) via per-frame sufficient statistics; emotions (23) where stated.
   G1  baseline "both": beta_V > 0 and beta_C < 0 (frame bootstrap 95% CI excludes 0).
   G2  points: theta_V and r_V > 0 (frame bootstrap 95% CI lower bound > 0) and r_V > max r_V of the iso set.
-  H1  var_e(q) of the 23 emotions vs the K_PERM permutation sets: exact rank p = (1 + #{null >= obs}) / (K + 1),
-      alpha .05 on its own (min p 1/21). Iso sets reported.
-  H1v the same against the within-sentiment-group sets (descriptive); R^2 of q on the GoEmotions groups.
+  R1  (reported, not a hypothesis) var_e(q) of the 23 emotions vs the K_PERM permutation sets (rank) and the iso set.
+  R1v the same against the within-sentiment-group sets; R^2 of q on the GoEmotions groups.
   H2a mean_e ||dev of r|| vs the permutation sets (rank p, descriptive).
   H2b var_e(dev q) - var_e(dev v) > 0 (frame x emotion bootstrap).
   H3  r(pilot q profile, confirm q profile) over shared emotions: lower bound > .30 replicated, upper < .30 not
-      replicated, else undetermined; also with the old (pilot) directions on the new frames; sign agreement.
+      replicated, else undetermined; also with the old (pilot) directions on the new frames; sign agreement;
+      label control: r(pilot, each permutation set's q profile), and whether the emotion r exceeds all of them.
   H5a r(costword dev r_V, reward dev r_V) > 0.   H5b SD(code dev theta_V) / SD(reward dev theta_V) < .25.
   Holm over H3 (vs 0.30), H5a, H5b among gate-passing models via one-sided bootstrap bounds at the Holm levels.
   H4  (cross-model, needs all three) r(G,L) - r(G,M) of the q profiles > 0, emotion-paired x frame bootstrap.
@@ -129,16 +129,16 @@ def analyze_model(rdir: Path, pdir: Path, key: str, L: int, nb: int, rng) -> dic
     out["G2"] = {"pass": bool(g2), "points_th_V_CI": [lo(pts_th), hi(pts_th)], "points_r_V_CI": [lo(pts_r), hi(pts_r)],
                  "points_r_V": float(r[ix["points"], 0]), "iso_max_r_V": float(r[iI, 0].max()),
                  "points_th_all": full["th"][ix["points"]].round(4).tolist()}
-    # H1 / H1v / H2a (direction-set level, full-data fits)
+    # R1 / R1v / H2a (direction-set level, full-data fits)
     obs = float(np.var(q[iE], ddof=1))
     nullP = [float(np.var(q[iP[k * E:(k + 1) * E]], ddof=1)) for k in range(Kp)]
     nullW = [float(np.var(q[iW[k * E:(k + 1) * E]], ddof=1)) for k in range(Kw)]
-    out["H1"] = {"var_q_emo": obs, "null_perm": nullP, "p_rank": rank_p(obs, nullP), "pass": rank_p(obs, nullP) <= .05,
+    out["R1"] = {"var_q_emo": obs, "null_perm": nullP, "p_rank": rank_p(obs, nullP),
                  "var_q_iso": float(np.var(q[iI], ddof=1)), "ratio_to_perm_mean": obs / float(np.mean(nullP))}
     g = np.array([GROUP[e] for e in emos])
     qe = q[iE]
     fitted = np.array([qe[g == k].mean() for k in g])
-    out["H1v"] = {"null_wval": nullW, "p_rank": rank_p(obs, nullW),
+    out["R1v"] = {"null_wval": nullW, "p_rank": rank_p(obs, nullW),
                   "R2_groups": float(1 - np.sum((qe - fitted) ** 2) / np.sum((qe - qe.mean()) ** 2))}
     pm = r[iP].mean(0)
     nrm = lambda idx: float(np.mean(np.linalg.norm(r[idx] - pm, axis=1)))  # noqa: E731
@@ -176,6 +176,8 @@ def analyze_model(rdir: Path, pdir: Path, key: str, L: int, nb: int, rng) -> dic
                  "sign_agreement": float(np.mean(np.sign(pvec) == np.sign(dq_full[shared]))),
                  "r_old_dirs_new_frames": corr(pvec, (q[io] - q[iP].mean())),
                  "CI95_old": [lo(B["H3_old"]), hi(B["H3_old"])]}
+    perm_r = [corr(pvec, (q[iP[k * E:(k + 1) * E]] - q[iP].mean())[shared]) for k in range(Kp)]
+    out["H3"]["label_control"] = {"r_perm_sets": perm_r, "emotion_r_exceeds_all": bool(r3 > max(perm_r))}
     out["H3"]["verdict"] = ("replicated" if out["H3"]["CI95"][0] > SESOI_R else
                             "not replicated" if out["H3"]["CI95"][1] < SESOI_R else "undetermined")
     Fs = {c: side[c].fit() for c in side}
