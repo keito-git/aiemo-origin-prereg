@@ -186,3 +186,47 @@ Reading (exploratory):
 
 Batched forward pass check (`batch_y.py`, right padding, bs 16 vs 1, 64 v1 items): r = .97-.9996, max |diff|
 .13-1.31 (Mistral, no steering). Not exact in bf16; to be resolved before using batching in v6.
+Resolved: the differences are bf16 batch-shape noise, not padding (equal-length batches give the same
+differences; bs=1 repeats exactly). Rule from stage 5 on: batch (bs 16), with identical batches for every
+direction and condition. Stages 3-4 were run one item at a time, so stage 5 is compared with them only
+through per-emotion profiles (correlations), never item by item.
+
+## Stage 5: bonus and cost in the same item (pilot_stage5.py, exploratory, batched; `stimuli_v1q.json`)
+
+Conditions on the v1 frames: "both" (bonus points V and cost points C in the same item, 1296 items),
+"costword" (cost in words, no numbers) and "penalty" ("loses N bonus points"). Directions as in stage 4.
+Key question: does an emotion that raises the weight on bonus points also raise the weight on cost points
+(sign-blind "more", r(dev_V, dev_C) > 0) or lower it (value, r < 0)?
+
+Baseline beta in "both" (V, C, D, G): Gemma 2.96 / -3.15 / .56 / 2.37; Mistral 2.98 / -.84 / 2.91 / 3.63;
+Llama .65 / -1.34 / .99 / 1.98 (Llama's V weight is positive here, negative in stage 4 reward).
+
+| model | r(dev_V, dev_C) theta [resid] | sign agreement theta [resid] | resid profile r with stage-4 reward: both_V / both_C / costword / penalty |
+|---|---|---|---|
+| Gemma | -.35 [+.95] | .30 [.89] | .95 / .92 / .83 / .67 |
+| Mistral | -.36 [+.60] | .33 [.74] | .75 / .74 / .82 / .88 |
+| Llama | +.03 [+.86] | .44 [.93] | .92 / .77 / .80 / .52 |
+
+The same V-C correlation for the non-emotion directions (raw theta_V vs theta_C over directions; theta [resid]):
+
+| model | emotion (27) | shuffled null (24) | isotropic random (6) |
+|---|---|---|---|
+| Gemma | -.35 [+.95] | -.47 [+.87] | -.55 [+.88] |
+| Mistral | -.36 [+.60] | -.54 [+.41] | -.82 [-.05] |
+| Llama | +.02 [+.86] | -.38 [+.50] | +.68 [+.77] |
+
+SD of resid_V over directions (emotion / null / random): Gemma .22 / .11 / .22; Mistral .12 / .05 / .06;
+Llama .07 / .03 / .08.
+
+Reading (exploratory):
+- Two components. (1) Overall strength: on average emotion directions pull both weights toward zero
+  (theta r < 0 because beta_V and beta_C have opposite signs). (2) Beyond the overall strength, V and C move
+  together: the residual effect favours the option with more points, whether the points are a bonus or a cost.
+- Component (2) is NOT specific to emotions: shuffled-label and random directions show the same positive
+  V-C residual coupling (Gemma, Llama). What is emotion-specific is the size (residual SD about 2x the
+  shuffled null) and the per-emotion profile, which replicates across formats including the no-number
+  "costword" format (r = .80-.83).
+- Random directions in Gemma and Llama reach the emotion SD of resid_V (6 directions only); v6 must compare
+  emotions with a larger isotropic set, not only with the shuffled null.
+- Cross-model resid dev_V profiles ("both"): Gemma-Llama .73, Gemma-Mistral -.40, Mistral-Llama -.44
+  (theta: .38, -.23, -.58), the same pattern as stages 3b and 4.

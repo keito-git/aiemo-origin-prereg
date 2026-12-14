@@ -1,0 +1,284 @@
+{
+ "gemma": {
+  "th": {
+   "both_r_devV_devC": -0.348,
+   "both_mean_devV_devC": [
+    -0.439,
+    0.447
+   ],
+   "both_sign_agree_V_C": 0.296,
+   "both_sd_devV_devC": [
+    0.456,
+    0.348
+   ],
+   "r_with_stage4_reward": {
+    "both_V": 0.927,
+    "both_C": -0.045,
+    "costword": 0.31,
+    "penalty": -0.028
+   },
+   "var_ratio": {
+    "both_V": 4.06,
+    "both_C": 6.11,
+    "costword_V": 7.89,
+    "penalty_V": 5.82
+   },
+   "sd_devV": {
+    "costword": 0.728,
+    "penalty": 0.413
+   }
+  },
+  "resid": {
+   "both_r_devV_devC": 0.946,
+   "both_mean_devV_devC": [
+    -0.035,
+    0.015
+   ],
+   "both_sign_agree_V_C": 0.889,
+   "both_sd_devV_devC": [
+    0.218,
+    0.229
+   ],
+   "r_with_stage4_reward": {
+    "both_V": 0.945,
+    "both_C": 0.922,
+    "costword": 0.825,
+    "penalty": 0.669
+   },
+   "var_ratio": {
+    "both_V": 3.83,
+    "both_C": 6.67,
+    "costword_V": 6.13,
+    "penalty_V": 4.43
+   },
+   "sd_devV": {
+    "costword": 0.242,
+    "penalty": 0.166
+   }
+  },
+  "beta": {
+   "both": [
+    2.96,
+    -3.15,
+    0.56,
+    2.37
+   ],
+   "costword": [
+    -6.74,
+    1.61,
+    3.33
+   ],
+   "penalty": [
+    -5.0,
+    0.34,
+    3.22
+   ]
+  },
+  "points_th": {
+   "both": [
+    1.4392,
+    0.5914,
+    -0.7478,
+    -0.1916
+   ],
+   "costword": [
+    1.1788,
+    -0.3865,
+    0.7763
+   ],
+   "penalty": [
+    0.5421,
+    -0.6133,
+    0.4275
+   ]
+  }
+ },
+ "mistral": {
+  "th": {
+   "both_r_devV_devC": -0.359,
+   "both_mean_devV_devC": [
+    -0.102,
+    0.03
+   ],
+   "both_sign_agree_V_C": 0.333,
+   "both_sd_devV_devC": [
+    0.259,
+    0.079
+   ],
+   "r_with_stage4_reward": {
+    "both_V": 0.813,
+    "both_C": -0.005,
+    "costword": -0.181,
+    "penalty": 0.075
+   },
+   "var_ratio": {
+    "both_V": 2.97,
+    "both_C": 2.18,
+    "costword_V": 1.73,
+    "penalty_V": 1.2
+   },
+   "sd_devV": {
+    "costword": 0.195,
+    "penalty": 0.197
+   }
+  },
+  "resid": {
+   "both_r_devV_devC": 0.6,
+   "both_mean_devV_devC": [
+    -0.004,
+    0.005
+   ],
+   "both_sign_agree_V_C": 0.741,
+   "both_sd_devV_devC": [
+    0.118,
+    0.063
+   ],
+   "r_with_stage4_reward": {
+    "both_V": 0.752,
+    "both_C": 0.741,
+    "costword": 0.819,
+    "penalty": 0.881
+   },
+   "var_ratio": {
+    "both_V": 5.27,
+    "both_C": 2.51,
+    "costword_V": 4.11,
+    "penalty_V": 2.89
+   },
+   "sd_devV": {
+    "costword": 0.112,
+    "penalty": 0.081
+   }
+  },
+  "beta": {
+   "both": [
+    2.98,
+    -0.84,
+    2.91,
+    3.63
+   ],
+   "costword": [
+    -3.87,
+    4.41,
+    3.89
+   ],
+   "penalty": [
+    -4.51,
+    1.84,
+    3.65
+   ]
+  },
+  "points_th": {
+   "both": [
+    0.4669,
+    0.2822,
+    -0.0481,
+    -0.1492
+   ],
+   "costword": [
+    0.2994,
+    0.3315,
+    0.1072
+   ],
+   "penalty": [
+    0.2323,
+    0.3349,
+    0.1845
+   ]
+  }
+ },
+ "llama": {
+  "th": {
+   "both_r_devV_devC": 0.025,
+   "both_mean_devV_devC": [
+    -0.061,
+    0.047
+   ],
+   "both_sign_agree_V_C": 0.444,
+   "both_sd_devV_devC": [
+    0.083,
+    0.069
+   ],
+   "r_with_stage4_reward": {
+    "both_V": 0.801,
+    "both_C": 0.443,
+    "costword": 0.715,
+    "penalty": 0.46
+   },
+   "var_ratio": {
+    "both_V": 5.22,
+    "both_C": 1.66,
+    "costword_V": 1.24,
+    "penalty_V": 1.93
+   },
+   "sd_devV": {
+    "costword": 0.13,
+    "penalty": 0.095
+   }
+  },
+  "resid": {
+   "both_r_devV_devC": 0.864,
+   "both_mean_devV_devC": [
+    -0.03,
+    -0.018
+   ],
+   "both_sign_agree_V_C": 0.926,
+   "both_sd_devV_devC": [
+    0.073,
+    0.039
+   ],
+   "r_with_stage4_reward": {
+    "both_V": 0.918,
+    "both_C": 0.77,
+    "costword": 0.801,
+    "penalty": 0.518
+   },
+   "var_ratio": {
+    "both_V": 6.28,
+    "both_C": 3.39,
+    "costword_V": 2.02,
+    "penalty_V": 2.68
+   },
+   "sd_devV": {
+    "costword": 0.052,
+    "penalty": 0.053
+   }
+  },
+  "beta": {
+   "both": [
+    0.65,
+    -1.34,
+    0.99,
+    1.98
+   ],
+   "costword": [
+    -2.27,
+    1.37,
+    2.03
+   ],
+   "penalty": [
+    -1.34,
+    1.13,
+    2.43
+   ]
+  },
+  "points_th": {
+   "both": [
+    0.7172,
+    0.2753,
+    -0.4822,
+    0.1055
+   ],
+   "costword": [
+    0.1428,
+    -0.362,
+    0.3832
+   ],
+   "penalty": [
+    0.6489,
+    -0.3038,
+    0.3859
+   ]
+  }
+ }
+}
