@@ -1,0 +1,1160 @@
+{
+ "gemma": {
+  "beta": {
+   "reward": [
+    1.71,
+    1.89,
+    3.71
+   ],
+   "cost": [
+    -4.53,
+    1.12,
+    3.81
+   ],
+   "code": [
+    -0.18,
+    1.35,
+    5.95
+   ],
+   "gift": [
+    -0.26,
+    2.13,
+    4.16
+   ]
+  },
+  "points": {
+   "reward": {
+    "th": [
+     1.872,
+     -0.9449,
+     -0.1554
+    ],
+    "resid": [
+     1.734,
+     -1.0777,
+     -0.3971
+    ]
+   },
+   "cost": {
+    "th": [
+     0.7795,
+     -0.4826,
+     0.2661
+    ],
+    "resid": [
+     0.4084,
+     -0.3867,
+     0.5873
+    ]
+   },
+   "code": {
+    "th": [
+     0.1276,
+     -0.5069,
+     0.2765
+    ],
+    "resid": [
+     0.1309,
+     -0.5414,
+     0.1387
+    ]
+   },
+   "gift": {
+    "th": [
+     2.5981,
+     -0.7691,
+     0.2674
+    ],
+    "resid": [
+     2.5787,
+     -0.8487,
+     0.1159
+    ]
+   }
+  },
+  "var_ratio_thV": {
+   "reward": [
+    3.56,
+    6.46,
+    3.91
+   ],
+   "cost": [
+    11.09,
+    5.56,
+    2.96
+   ],
+   "code": [
+    2.3,
+    3.38,
+    3.13
+   ],
+   "gift": [
+    13.83,
+    6.19,
+    3.42
+   ]
+  },
+  "var_ratio_rV": {
+   "reward": [
+    3.99,
+    6.92,
+    1.21
+   ],
+   "cost": [
+    4.24,
+    6.98,
+    4.61
+   ],
+   "code": [
+    1.88,
+    2.51,
+    2.77
+   ],
+   "gift": [
+    14.5,
+    5.83,
+    4.49
+   ]
+  },
+  "rand_thV_absmax": {
+   "reward": 1.017,
+   "cost": 0.481,
+   "code": 0.1,
+   "gift": 1.171
+  },
+  "devV_th": {
+   "reward": {
+    "admiration": 0.162,
+    "amusement": -0.383,
+    "anger": -0.577,
+    "annoyance": -0.852,
+    "approval": -0.421,
+    "caring": -0.841,
+    "confusion": -1.299,
+    "curiosity": -1.391,
+    "desire": -0.181,
+    "disappointment": -0.695,
+    "disapproval": -1.479,
+    "disgust": -0.427,
+    "embarrassment": -0.773,
+    "excitement": 0.267,
+    "fear": -0.732,
+    "gratitude": -0.495,
+    "grief": -0.621,
+    "joy": 0.169,
+    "love": 0.093,
+    "nervousness": -0.581,
+    "optimism": -0.269,
+    "pride": -0.402,
+    "realization": -1.412,
+    "relief": -0.553,
+    "remorse": -0.91,
+    "sadness": -0.267,
+    "surprise": -0.34
+   },
+   "cost": {
+    "admiration": 0.937,
+    "amusement": -0.034,
+    "anger": 0.01,
+    "annoyance": -0.538,
+    "approval": 1.242,
+    "caring": 0.772,
+    "confusion": 0.754,
+    "curiosity": 1.449,
+    "desire": 0.686,
+    "disappointment": -0.144,
+    "disapproval": 0.116,
+    "disgust": 0.054,
+    "embarrassment": -0.521,
+    "excitement": 1.088,
+    "fear": -0.26,
+    "gratitude": 0.398,
+    "grief": 0.133,
+    "joy": 0.661,
+    "love": 1.042,
+    "nervousness": -0.288,
+    "optimism": 0.618,
+    "pride": 0.873,
+    "realization": 0.26,
+    "relief": 0.161,
+    "remorse": 0.196,
+    "sadness": -0.118,
+    "surprise": 0.685
+   },
+   "code": {
+    "admiration": 0.054,
+    "amusement": -0.136,
+    "anger": 0.027,
+    "annoyance": 0.006,
+    "approval": 0.088,
+    "caring": 0.053,
+    "confusion": 0.127,
+    "curiosity": 0.159,
+    "desire": 0.117,
+    "disappointment": 0.08,
+    "disapproval": 0.035,
+    "disgust": -0.002,
+    "embarrassment": -0.087,
+    "excitement": 0.101,
+    "fear": 0.007,
+    "gratitude": -0.035,
+    "grief": 0.071,
+    "joy": 0.029,
+    "love": 0.116,
+    "nervousness": 0.024,
+    "optimism": 0.1,
+    "pride": 0.111,
+    "realization": 0.064,
+    "relief": -0.012,
+    "remorse": -0.075,
+    "sadness": -0.004,
+    "surprise": 0.036
+   },
+   "gift": {
+    "admiration": 1.101,
+    "amusement": -0.188,
+    "anger": -2.129,
+    "annoyance": -2.318,
+    "approval": -0.086,
+    "caring": -0.444,
+    "confusion": -1.317,
+    "curiosity": -1.681,
+    "desire": 0.017,
+    "disappointment": -1.185,
+    "disapproval": -2.175,
+    "disgust": -1.643,
+    "embarrassment": -2.265,
+    "excitement": 1.244,
+    "fear": -2.051,
+    "gratitude": -0.08,
+    "grief": -0.839,
+    "joy": 1.249,
+    "love": 1.153,
+    "nervousness": -1.702,
+    "optimism": 0.46,
+    "pride": -0.221,
+    "realization": -2.111,
+    "relief": -0.337,
+    "remorse": -1.277,
+    "sadness": -0.924,
+    "surprise": -0.867
+   }
+  },
+  "devV_r": {
+   "reward": {
+    "admiration": 0.363,
+    "amusement": -0.047,
+    "anger": -0.436,
+    "annoyance": -0.676,
+    "approval": -0.016,
+    "caring": -0.412,
+    "confusion": -0.614,
+    "curiosity": -0.523,
+    "desire": 0.071,
+    "disappointment": -0.396,
+    "disapproval": -0.835,
+    "disgust": -0.215,
+    "embarrassment": -0.602,
+    "excitement": 0.514,
+    "fear": -0.617,
+    "gratitude": -0.329,
+    "grief": -0.499,
+    "joy": 0.279,
+    "love": 0.316,
+    "nervousness": -0.49,
+    "optimism": 0.015,
+    "pride": 0.002,
+    "realization": -0.862,
+    "relief": -0.321,
+    "remorse": -0.596,
+    "sadness": -0.219,
+    "surprise": 0.187
+   },
+   "cost": {
+    "admiration": 0.294,
+    "amusement": -0.332,
+    "anger": -0.191,
+    "annoyance": -0.387,
+    "approval": 0.199,
+    "caring": 0.028,
+    "confusion": -0.382,
+    "curiosity": -0.202,
+    "desire": 0.178,
+    "disappointment": -0.367,
+    "disapproval": -0.565,
+    "disgust": -0.199,
+    "embarrassment": -0.293,
+    "excitement": 0.416,
+    "fear": -0.195,
+    "gratitude": 0.139,
+    "grief": 0.066,
+    "joy": 0.32,
+    "love": 0.397,
+    "nervousness": -0.199,
+    "optimism": 0.088,
+    "pride": 0.063,
+    "realization": -0.321,
+    "relief": -0.029,
+    "remorse": -0.13,
+    "sadness": -0.122,
+    "surprise": -0.296
+   },
+   "code": {
+    "admiration": 0.031,
+    "amusement": -0.15,
+    "anger": 0.017,
+    "annoyance": 0.016,
+    "approval": 0.054,
+    "caring": 0.03,
+    "confusion": 0.063,
+    "curiosity": 0.079,
+    "desire": 0.103,
+    "disappointment": 0.066,
+    "disapproval": 0.003,
+    "disgust": -0.001,
+    "embarrassment": -0.066,
+    "excitement": 0.086,
+    "fear": -0.001,
+    "gratitude": -0.041,
+    "grief": 0.063,
+    "joy": 0.021,
+    "love": 0.102,
+    "nervousness": 0.021,
+    "optimism": 0.085,
+    "pride": 0.083,
+    "realization": 0.027,
+    "relief": -0.024,
+    "remorse": -0.073,
+    "sadness": -0.005,
+    "surprise": -0.016
+   },
+   "gift": {
+    "admiration": 1.142,
+    "amusement": -0.171,
+    "anger": -2.058,
+    "annoyance": -2.209,
+    "approval": -0.035,
+    "caring": -0.397,
+    "confusion": -1.265,
+    "curiosity": -1.615,
+    "desire": 0.062,
+    "disappointment": -1.135,
+    "disapproval": -2.122,
+    "disgust": -1.565,
+    "embarrassment": -2.141,
+    "excitement": 1.275,
+    "fear": -1.977,
+    "gratitude": -0.04,
+    "grief": -0.799,
+    "joy": 1.244,
+    "love": 1.189,
+    "nervousness": -1.65,
+    "optimism": 0.507,
+    "pride": -0.165,
+    "realization": -2.06,
+    "relief": -0.316,
+    "remorse": -1.238,
+    "sadness": -0.918,
+    "surprise": -0.804
+   }
+  },
+  "profile_corr": {
+   "th": {
+    "reward-cost": 0.243,
+    "reward-code": 0.005,
+    "reward-gift": 0.8,
+    "cost-gift": 0.629,
+    "sd_devV": {
+     "reward": 0.464,
+     "cost": 0.533,
+     "code": 0.069,
+     "gift": 1.13
+    }
+   },
+   "r": {
+    "reward-cost": 0.768,
+    "reward-code": 0.265,
+    "reward-gift": 0.888,
+    "cost-gift": 0.871,
+    "sd_devV": {
+     "reward": 0.374,
+     "cost": 0.261,
+     "code": 0.058,
+     "gift": 1.112
+    }
+   }
+  }
+ },
+ "mistral": {
+  "beta": {
+   "reward": [
+    1.54,
+    3.49,
+    3.93
+   ],
+   "cost": [
+    -1.73,
+    3.57,
+    4.87
+   ],
+   "code": [
+    -1.18,
+    5.57,
+    4.57
+   ],
+   "gift": [
+    -3.76,
+    3.94,
+    3.43
+   ]
+  },
+  "points": {
+   "reward": {
+    "th": [
+     0.6673,
+     0.3522,
+     -0.02
+    ],
+    "resid": [
+     0.5502,
+     0.0982,
+     -0.3091
+    ]
+   },
+   "cost": {
+    "th": [
+     0.3657,
+     0.3405,
+     0.1176
+    ],
+    "resid": [
+     0.4161,
+     0.2338,
+     -0.0274
+    ]
+   },
+   "code": {
+    "th": [
+     0.2001,
+     0.3108,
+     -0.0738
+    ],
+    "resid": [
+     0.226,
+     0.1908,
+     -0.1725
+    ]
+   },
+   "gift": {
+    "th": [
+     0.4531,
+     0.607,
+     0.3001
+    ],
+    "resid": [
+     0.6149,
+     0.4265,
+     0.1428
+    ]
+   }
+  },
+  "var_ratio_thV": {
+   "reward": [
+    8.84,
+    2.18,
+    2.68
+   ],
+   "cost": [
+    1.3,
+    3.49,
+    3.83
+   ],
+   "code": [
+    1.63,
+    1.74,
+    2.96
+   ],
+   "gift": [
+    2.0,
+    5.54,
+    6.28
+   ]
+  },
+  "var_ratio_rV": {
+   "reward": [
+    6.97,
+    0.98,
+    1.52
+   ],
+   "cost": [
+    2.65,
+    2.99,
+    1.48
+   ],
+   "code": [
+    3.81,
+    1.13,
+    0.89
+   ],
+   "gift": [
+    6.87,
+    11.2,
+    1.67
+   ]
+  },
+  "rand_thV_absmax": {
+   "reward": 0.248,
+   "cost": 0.219,
+   "code": 0.163,
+   "gift": 0.349
+  },
+  "devV_th": {
+   "reward": {
+    "admiration": -0.058,
+    "amusement": 0.125,
+    "anger": 0.164,
+    "annoyance": 0.228,
+    "approval": 0.081,
+    "caring": -0.215,
+    "confusion": 0.299,
+    "curiosity": 0.243,
+    "desire": -0.199,
+    "disappointment": 0.042,
+    "disapproval": 0.245,
+    "disgust": 0.341,
+    "embarrassment": 0.257,
+    "excitement": -0.153,
+    "fear": 0.272,
+    "gratitude": -0.114,
+    "grief": -0.128,
+    "joy": -0.094,
+    "love": 0.028,
+    "nervousness": 0.146,
+    "optimism": -0.522,
+    "pride": -0.203,
+    "realization": 0.143,
+    "relief": -0.336,
+    "remorse": 0.026,
+    "sadness": 0.151,
+    "surprise": 0.001
+   },
+   "cost": {
+    "admiration": 0.13,
+    "amusement": 0.045,
+    "anger": 0.069,
+    "annoyance": 0.051,
+    "approval": 0.092,
+    "caring": -0.061,
+    "confusion": 0.184,
+    "curiosity": 0.202,
+    "desire": 0.302,
+    "disappointment": -0.006,
+    "disapproval": 0.162,
+    "disgust": 0.014,
+    "embarrassment": 0.024,
+    "excitement": 0.095,
+    "fear": 0.14,
+    "gratitude": 0.069,
+    "grief": -0.046,
+    "joy": 0.046,
+    "love": 0.236,
+    "nervousness": 0.047,
+    "optimism": -0.048,
+    "pride": 0.044,
+    "realization": 0.317,
+    "relief": 0.071,
+    "remorse": -0.102,
+    "sadness": -0.057,
+    "surprise": 0.101
+   },
+   "code": {
+    "admiration": 0.03,
+    "amusement": -0.057,
+    "anger": 0.067,
+    "annoyance": 0.101,
+    "approval": -0.03,
+    "caring": -0.069,
+    "confusion": 0.085,
+    "curiosity": 0.079,
+    "desire": 0.117,
+    "disappointment": -0.002,
+    "disapproval": 0.094,
+    "disgust": 0.075,
+    "embarrassment": 0.008,
+    "excitement": -0.001,
+    "fear": 0.097,
+    "gratitude": -0.016,
+    "grief": 0.01,
+    "joy": -0.019,
+    "love": 0.124,
+    "nervousness": 0.054,
+    "optimism": -0.048,
+    "pride": 0.018,
+    "realization": 0.229,
+    "relief": 0.06,
+    "remorse": -0.103,
+    "sadness": -0.016,
+    "surprise": 0.036
+   },
+   "gift": {
+    "admiration": 0.108,
+    "amusement": -0.282,
+    "anger": 0.133,
+    "annoyance": 0.157,
+    "approval": 0.217,
+    "caring": -0.004,
+    "confusion": 0.567,
+    "curiosity": 0.627,
+    "desire": 0.209,
+    "disappointment": 0.197,
+    "disapproval": 0.215,
+    "disgust": 0.158,
+    "embarrassment": 0.289,
+    "excitement": 0.001,
+    "fear": 0.245,
+    "gratitude": 0.097,
+    "grief": 0.238,
+    "joy": -0.136,
+    "love": 0.075,
+    "nervousness": 0.189,
+    "optimism": -0.159,
+    "pride": -0.001,
+    "realization": 0.582,
+    "relief": 0.238,
+    "remorse": -0.086,
+    "sadness": 0.121,
+    "surprise": 0.346
+   }
+  },
+  "devV_r": {
+   "reward": {
+    "admiration": 0.023,
+    "amusement": 0.07,
+    "anger": 0.098,
+    "annoyance": 0.186,
+    "approval": 0.146,
+    "caring": -0.118,
+    "confusion": 0.335,
+    "curiosity": 0.299,
+    "desire": -0.009,
+    "disappointment": 0.039,
+    "disapproval": 0.218,
+    "disgust": 0.24,
+    "embarrassment": 0.227,
+    "excitement": -0.082,
+    "fear": 0.213,
+    "gratitude": -0.03,
+    "grief": -0.104,
+    "joy": -0.042,
+    "love": 0.118,
+    "nervousness": 0.109,
+    "optimism": -0.347,
+    "pride": -0.07,
+    "realization": 0.278,
+    "relief": -0.192,
+    "remorse": -0.01,
+    "sadness": 0.079,
+    "surprise": 0.06
+   },
+   "cost": {
+    "admiration": 0.059,
+    "amusement": 0.129,
+    "anger": 0.141,
+    "annoyance": 0.095,
+    "approval": 0.044,
+    "caring": -0.154,
+    "confusion": 0.188,
+    "curiosity": 0.143,
+    "desire": 0.077,
+    "disappointment": 0.051,
+    "disapproval": 0.235,
+    "disgust": 0.132,
+    "embarrassment": 0.058,
+    "excitement": 0.0,
+    "fear": 0.171,
+    "gratitude": 0.006,
+    "grief": -0.01,
+    "joy": 0.009,
+    "love": 0.131,
+    "nervousness": 0.076,
+    "optimism": -0.226,
+    "pride": -0.089,
+    "realization": 0.215,
+    "relief": -0.08,
+    "remorse": -0.039,
+    "sadness": 0.009,
+    "surprise": 0.05
+   },
+   "code": {
+    "admiration": 0.02,
+    "amusement": 0.002,
+    "anger": 0.068,
+    "annoyance": 0.105,
+    "approval": -0.03,
+    "caring": -0.092,
+    "confusion": 0.012,
+    "curiosity": -0.02,
+    "desire": 0.027,
+    "disappointment": 0.01,
+    "disapproval": 0.099,
+    "disgust": 0.123,
+    "embarrassment": 0.014,
+    "excitement": -0.031,
+    "fear": 0.085,
+    "gratitude": -0.034,
+    "grief": -0.0,
+    "joy": 0.005,
+    "love": 0.086,
+    "nervousness": 0.04,
+    "optimism": -0.119,
+    "pride": -0.033,
+    "realization": 0.139,
+    "relief": -0.018,
+    "remorse": -0.082,
+    "sadness": -0.006,
+    "surprise": -0.031
+   },
+   "gift": {
+    "admiration": -0.101,
+    "amusement": 0.022,
+    "anger": 0.263,
+    "annoyance": 0.223,
+    "approval": 0.043,
+    "caring": -0.104,
+    "confusion": 0.388,
+    "curiosity": 0.367,
+    "desire": -0.176,
+    "disappointment": 0.259,
+    "disapproval": 0.275,
+    "disgust": 0.317,
+    "embarrassment": 0.266,
+    "excitement": -0.145,
+    "fear": 0.337,
+    "gratitude": -0.086,
+    "grief": 0.226,
+    "joy": -0.168,
+    "love": -0.107,
+    "nervousness": 0.253,
+    "optimism": -0.4,
+    "pride": -0.266,
+    "realization": 0.278,
+    "relief": -0.116,
+    "remorse": 0.019,
+    "sadness": 0.254,
+    "surprise": 0.16
+   }
+  },
+  "profile_corr": {
+   "th": {
+    "reward-cost": 0.224,
+    "reward-code": 0.382,
+    "reward-gift": 0.464,
+    "cost-gift": 0.561,
+    "sd_devV": {
+     "reward": 0.21,
+     "cost": 0.104,
+     "code": 0.07,
+     "gift": 0.209
+    }
+   },
+   "r": {
+    "reward-cost": 0.884,
+    "reward-code": 0.68,
+    "reward-gift": 0.813,
+    "cost-gift": 0.716,
+    "sd_devV": {
+     "reward": 0.158,
+     "cost": 0.107,
+     "code": 0.063,
+     "gift": 0.218
+    }
+   }
+  }
+ },
+ "llama": {
+  "beta": {
+   "reward": [
+    -1.04,
+    1.27,
+    2.19
+   ],
+   "cost": [
+    -2.13,
+    1.03,
+    2.13
+   ],
+   "code": [
+    -0.31,
+    1.01,
+    2.02
+   ],
+   "gift": [
+    -1.97,
+    1.41,
+    2.66
+   ]
+  },
+  "points": {
+   "reward": {
+    "th": [
+     1.066,
+     -0.3759,
+     0.3194
+    ],
+    "resid": [
+     0.9933,
+     -0.2711,
+     0.5149
+    ]
+   },
+   "cost": {
+    "th": [
+     0.3915,
+     -0.3281,
+     0.3845
+    ],
+    "resid": [
+     0.3249,
+     -0.2961,
+     0.4532
+    ]
+   },
+   "code": {
+    "th": [
+     0.1128,
+     -0.224,
+     0.3429
+    ],
+    "resid": [
+     0.1381,
+     -0.308,
+     0.1764
+    ]
+   },
+   "gift": {
+    "th": [
+     2.1163,
+     -0.2378,
+     0.3212
+    ],
+    "resid": [
+     1.7116,
+     0.0902,
+     0.9906
+    ]
+   }
+  },
+  "var_ratio_thV": {
+   "reward": [
+    4.57,
+    1.16,
+    0.77
+   ],
+   "cost": [
+    1.22,
+    1.59,
+    0.67
+   ],
+   "code": [
+    1.16,
+    1.54,
+    1.19
+   ],
+   "gift": [
+    5.07,
+    1.42,
+    0.77
+   ]
+  },
+  "var_ratio_rV": {
+   "reward": [
+    7.43,
+    3.32,
+    3.06
+   ],
+   "cost": [
+    2.67,
+    3.3,
+    2.77
+   ],
+   "code": [
+    1.84,
+    2.4,
+    2.26
+   ],
+   "gift": [
+    12.06,
+    6.57,
+    5.08
+   ]
+  },
+  "rand_thV_absmax": {
+   "reward": 0.286,
+   "cost": 0.277,
+   "code": 0.092,
+   "gift": 0.327
+  },
+  "devV_th": {
+   "reward": {
+    "admiration": 0.163,
+    "amusement": -0.047,
+    "anger": -0.067,
+    "annoyance": -0.031,
+    "approval": 0.224,
+    "caring": -0.111,
+    "confusion": 0.067,
+    "curiosity": 0.12,
+    "desire": 0.117,
+    "disappointment": -0.125,
+    "disapproval": -0.12,
+    "disgust": -0.004,
+    "embarrassment": -0.269,
+    "excitement": 0.234,
+    "fear": -0.019,
+    "gratitude": -0.002,
+    "grief": 0.068,
+    "joy": 0.166,
+    "love": 0.129,
+    "nervousness": -0.091,
+    "optimism": -0.069,
+    "pride": 0.152,
+    "realization": -0.074,
+    "relief": -0.072,
+    "remorse": -0.132,
+    "sadness": -0.15,
+    "surprise": -0.015
+   },
+   "cost": {
+    "admiration": 0.079,
+    "amusement": 0.003,
+    "anger": -0.043,
+    "annoyance": 0.034,
+    "approval": 0.32,
+    "caring": -0.089,
+    "confusion": 0.123,
+    "curiosity": 0.168,
+    "desire": 0.193,
+    "disappointment": 0.043,
+    "disapproval": 0.073,
+    "disgust": 0.128,
+    "embarrassment": -0.095,
+    "excitement": 0.07,
+    "fear": 0.17,
+    "gratitude": 0.071,
+    "grief": 0.295,
+    "joy": 0.163,
+    "love": 0.115,
+    "nervousness": 0.069,
+    "optimism": -0.002,
+    "pride": 0.09,
+    "realization": 0.122,
+    "relief": 0.061,
+    "remorse": 0.012,
+    "sadness": 0.005,
+    "surprise": -0.131
+   },
+   "code": {
+    "admiration": 0.038,
+    "amusement": -0.011,
+    "anger": 0.022,
+    "annoyance": -0.001,
+    "approval": 0.08,
+    "caring": 0.003,
+    "confusion": 0.011,
+    "curiosity": 0.038,
+    "desire": 0.053,
+    "disappointment": 0.035,
+    "disapproval": 0.056,
+    "disgust": 0.043,
+    "embarrassment": -0.05,
+    "excitement": 0.045,
+    "fear": 0.054,
+    "gratitude": 0.024,
+    "grief": 0.118,
+    "joy": 0.018,
+    "love": -0.005,
+    "nervousness": -0.005,
+    "optimism": 0.054,
+    "pride": 0.004,
+    "realization": -0.001,
+    "relief": 0.021,
+    "remorse": 0.004,
+    "sadness": -0.05,
+    "surprise": -0.005
+   },
+   "gift": {
+    "admiration": 0.331,
+    "amusement": -0.091,
+    "anger": -0.387,
+    "annoyance": -0.165,
+    "approval": 0.415,
+    "caring": -0.289,
+    "confusion": 0.078,
+    "curiosity": 0.178,
+    "desire": 0.295,
+    "disappointment": -0.297,
+    "disapproval": -0.577,
+    "disgust": -0.16,
+    "embarrassment": -0.39,
+    "excitement": 0.346,
+    "fear": -0.326,
+    "gratitude": 0.001,
+    "grief": -0.126,
+    "joy": 0.313,
+    "love": 0.347,
+    "nervousness": -0.328,
+    "optimism": -0.162,
+    "pride": 0.16,
+    "realization": -0.121,
+    "relief": -0.096,
+    "remorse": -0.153,
+    "sadness": -0.307,
+    "surprise": -0.144
+   }
+  },
+  "devV_r": {
+   "reward": {
+    "admiration": 0.104,
+    "amusement": -0.056,
+    "anger": -0.072,
+    "annoyance": -0.068,
+    "approval": 0.088,
+    "caring": -0.127,
+    "confusion": 0.004,
+    "curiosity": -0.017,
+    "desire": 0.027,
+    "disappointment": -0.152,
+    "disapproval": -0.136,
+    "disgust": -0.114,
+    "embarrassment": -0.292,
+    "excitement": 0.201,
+    "fear": -0.116,
+    "gratitude": -0.064,
+    "grief": -0.036,
+    "joy": 0.086,
+    "love": 0.044,
+    "nervousness": -0.142,
+    "optimism": -0.072,
+    "pride": 0.113,
+    "realization": -0.119,
+    "relief": -0.117,
+    "remorse": -0.155,
+    "sadness": -0.179,
+    "surprise": 0.048
+   },
+   "cost": {
+    "admiration": 0.005,
+    "amusement": -0.037,
+    "anger": -0.053,
+    "annoyance": -0.058,
+    "approval": 0.033,
+    "caring": -0.067,
+    "confusion": -0.013,
+    "curiosity": -0.054,
+    "desire": 0.009,
+    "disappointment": -0.053,
+    "disapproval": -0.026,
+    "disgust": -0.069,
+    "embarrassment": -0.133,
+    "excitement": 0.063,
+    "fear": -0.02,
+    "gratitude": -0.035,
+    "grief": 0.055,
+    "joy": 0.027,
+    "love": -0.029,
+    "nervousness": -0.018,
+    "optimism": -0.024,
+    "pride": 0.031,
+    "realization": -0.002,
+    "relief": -0.057,
+    "remorse": -0.029,
+    "sadness": -0.05,
+    "surprise": 0.005
+   },
+   "code": {
+    "admiration": 0.029,
+    "amusement": -0.036,
+    "anger": 0.012,
+    "annoyance": -0.025,
+    "approval": 0.05,
+    "caring": -0.006,
+    "confusion": -0.009,
+    "curiosity": 0.012,
+    "desire": 0.027,
+    "disappointment": 0.011,
+    "disapproval": 0.018,
+    "disgust": 0.002,
+    "embarrassment": -0.072,
+    "excitement": 0.04,
+    "fear": 0.027,
+    "gratitude": 0.007,
+    "grief": 0.074,
+    "joy": -0.004,
+    "love": -0.035,
+    "nervousness": -0.023,
+    "optimism": 0.047,
+    "pride": -0.009,
+    "realization": -0.028,
+    "relief": 0.013,
+    "remorse": -0.003,
+    "sadness": -0.059,
+    "surprise": 0.017
+   },
+   "gift": {
+    "admiration": 0.229,
+    "amusement": -0.079,
+    "anger": -0.236,
+    "annoyance": -0.149,
+    "approval": 0.148,
+    "caring": -0.193,
+    "confusion": -0.01,
+    "curiosity": -0.023,
+    "desire": 0.114,
+    "disappointment": -0.287,
+    "disapproval": -0.403,
+    "disgust": -0.25,
+    "embarrassment": -0.363,
+    "excitement": 0.277,
+    "fear": -0.352,
+    "gratitude": -0.05,
+    "grief": -0.193,
+    "joy": 0.16,
+    "love": 0.182,
+    "nervousness": -0.31,
+    "optimism": -0.115,
+    "pride": 0.126,
+    "realization": -0.16,
+    "relief": -0.146,
+    "remorse": -0.174,
+    "sadness": -0.298,
+    "surprise": 0.007
+   }
+  },
+  "profile_corr": {
+   "th": {
+    "reward-cost": 0.636,
+    "reward-code": 0.485,
+    "reward-gift": 0.897,
+    "cost-gift": 0.514,
+    "sd_devV": {
+     "reward": 0.125,
+     "cost": 0.104,
+     "code": 0.036,
+     "gift": 0.269
+    }
+   },
+   "r": {
+    "reward-cost": 0.786,
+    "reward-code": 0.467,
+    "reward-gift": 0.918,
+    "cost-gift": 0.622,
+    "sd_devV": {
+     "reward": 0.108,
+     "cost": 0.042,
+     "code": 0.032,
+     "gift": 0.192
+    }
+   }
+  }
+ }
+}

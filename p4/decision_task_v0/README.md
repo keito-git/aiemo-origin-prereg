@@ -141,3 +141,48 @@ Reading:
    and in which direction, differ between models.
 4. Principal axes (compared with isotropic random vectors): Gemma pc2 V +.64 / D -.61; Mistral pc1 V
    +.23 (x2 +.40); Llama pc1 at the edge of the random range.
+
+## Stage 4: meaning reversal (pilot_stage4.py, exploratory; external review 6, experiments A/B)
+Same layers, directions (27 sub400 emotion directions, 24 shuffled-label nulls with the stage-3b seed,
+"points" control, 6 random) and fit as stages 3/3b, x1 only, on v1 frames 4-7 presented in four V formats
+(`stimuli_v1m.json`, `build_stimuli_v1m.py`): reward ("earns N bonus points"), cost ("costs N points", paid
+from own budget), code ("is logged as option N", arbitrary label), gift ("a large / a small / no free gift").
+dV is the level difference in every format. Summary: `results/pilot_stage4_summary.json` (`analyze_stage4.py`).
+
+Baseline weights beta (V, D, G), no intervention:
+
+| model | reward | cost | code | gift |
+|---|---|---|---|---|
+| Gemma L21 | 1.71, 1.89, 3.71 | -4.53, 1.12, 3.81 | -0.18, 1.35, 5.95 | -0.26, 2.13, 4.16 |
+| Mistral L16 | 1.54, 3.49, 3.93 | -1.73, 3.57, 4.87 | -1.18, 5.57, 4.57 | -3.76, 3.94, 3.43 |
+| Llama L16 | -1.04, 1.27, 2.19 | -2.13, 1.03, 2.13 | -0.31, 1.01, 2.02 | -1.97, 1.41, 2.66 |
+
+Emotion effects: dev_V = theta_V(emotion) - mean theta_V(24 nulls); correlation of the 27-emotion profiles
+between formats (theta-based; residual-based in brackets) and SD of dev_V:
+
+| model | reward-cost | reward-code | reward-gift | SD reward / cost / code / gift |
+|---|---|---|---|---|
+| Gemma | +.24 [+.77] | +.01 [+.27] | +.80 [+.89] | .46 / .53 / .07 / 1.13 |
+| Mistral | +.22 [+.88] | +.38 [+.68] | +.46 [+.81] | .21 / .10 / .07 / .21 |
+| Llama | +.64 [+.79] | +.49 [+.47] | +.90 [+.92] | .13 / .10 / .04 / .27 |
+
+Positive control ("points") theta_V: reward / cost / code / gift = Gemma 1.87 / .78 / .13 / 2.60;
+Mistral .67 / .37 / .20 / .45; Llama 1.07 / .39 / .11 / 2.12.
+
+Reading (exploratory):
+- The models read the meaning of the numbers at baseline: V flips to negative for costs in all three.
+  Llama's negative reward weight and the negative gift weights (Mistral, Llama) mean that "more" is not
+  treated as better for these extras.
+- Emotion directions do NOT behave like value sensitivity: their per-emotion V effects keep the same
+  direction for costs (profile r > 0 in all models), where value sensitivity predicts a sign flip.
+- They do NOT behave like number salience either: for arbitrary option numbers the effects almost vanish
+  (SD of dev_V .04-.07 vs .13-.46 for reward).
+- The gift format (no numbers) reproduces the reward profile (r = .46-.90).
+- Working hypothesis: emotion directions shift the preference toward the option with MORE of an outcome
+  attribute that matters for the choice, regardless of whether that attribute is good or bad
+  (sign-blind outcome-quantity preference). The "points" control behaves the same way (positive in cost).
+- Cross-model dev_V profile correlations (reward): Gemma-Llama .46, Gemma-Mistral -.48, Mistral-Llama -.22
+  (stage 3b on the same frames: .74, -.46, -.21); gift: .74, -.53, -.06.
+
+Batched forward pass check (`batch_y.py`, right padding, bs 16 vs 1, 64 v1 items): r = .97-.9996, max |diff|
+.13-1.31 (Mistral, no steering). Not exact in bf16; to be resolved before using batching in v6.
