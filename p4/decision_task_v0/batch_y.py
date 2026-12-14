@@ -30,13 +30,24 @@ def chat_ids(tok, prompts: list[str], prefix: str = "") -> list[list[int]]:
     return out
 
 
-def batched_y(model, ids: list[list[int]], ia: int, ib: int, pad_id: int, bs: int = 16) -> np.ndarray:
-    """y for each prompt; prompts sorted by length inside the call to limit padding."""
-    order = np.argsort([len(x) for x in ids])
+def _groups(ids, bs, same_len):
+    order = np.argsort([len(x) for x in ids], kind="stable")
+    if not same_len:
+        return [order[s:s + bs] for s in range(0, len(ids), bs)]
+    out, cur = [], []
+    for i in order:
+        if cur and (len(ids[i]) != len(ids[cur[0]]) or len(cur) == bs):
+            out.append(np.array(cur)); cur = []
+        cur.append(i)
+    return out + ([np.array(cur)] if cur else [])
+
+
+def batched_y(model, ids: list[list[int]], ia: int, ib: int, pad_id: int, bs: int = 16,
+              same_len: bool = False) -> np.ndarray:
+    """y for each prompt; prompts sorted by length; same_len=True batches only equal-length prompts (no padding)."""
     y = np.empty(len(ids))
     with torch.no_grad():
-        for s in range(0, len(ids), bs):
-            idx = order[s:s + bs]
+        for idx in _groups(ids, bs, same_len):
             n = max(len(ids[i]) for i in idx)
             inp = torch.full((len(idx), n), pad_id, dtype=torch.long)
             att = torch.zeros((len(idx), n), dtype=torch.long)
@@ -84,9 +95,13 @@ def main() -> None:
             v = torch.randn(model.config.hidden_size, generator=torch.Generator().manual_seed(0))
             state["vec"] = (v / v.norm() * 20.0).cuda()
         one = batched_y(model, ids, ia, ib, pad, bs=1)
-        bat = batched_y(model, ids, ia, ib, pad, bs=bs)
-        rep[tag] = {"max_abs_diff": float(np.abs(one - bat).max()), "mean_abs_y": float(np.abs(one).mean()),
-                    "r": float(np.corrcoef(one, bat)[0, 1])}
+        one2 = batched_y(model, ids, ia, ib, pad, bs=1)
+        rep[tag] = {"mean_abs_y": float(np.abs(one).mean()), "repeat_bs1_max_abs_diff": float(np.abs(one - one2).max())}
+        for mode, sl in (("padded", False), ("same_len", True)):
+            bat = batched_y(model, ids, ia, ib, pad, bs=bs, same_len=sl)
+            rep[tag][mode] = {"max_abs_diff": float(np.abs(one - bat).max()),
+                              "mean_abs_diff": float(np.abs(one - bat).mean()), "r": float(np.corrcoef(one, bat)[0, 1])}
+        rep["n_groups_same_len"] = len(_groups(ids, bs, True))
     hd.remove()
     print(json.dumps({"model": key, "layer": L, "n": n, "bs": bs, **rep}))
 
