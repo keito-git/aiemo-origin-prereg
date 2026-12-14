@@ -230,3 +230,21 @@ Reading (exploratory):
   emotions with a larger isotropic set, not only with the shuffled null.
 - Cross-model resid dev_V profiles ("both"): Gemma-Llama .73, Gemma-Mistral -.40, Mistral-Llama -.44
   (theta: .38, -.23, -.58), the same pattern as stages 3b and 4.
+
+### Stage 5 follow-up: 20 isotropic random directions (pilot_stage5_iso.py, "both" only, seed 20261223)
+
+SD over directions of the residual (q = (r_V + r_C)/2, the "more points" axis):
+
+| model | emotion (27) | shuffled null (24) | isotropic random (20) | emotions beyond the random max |q| |
+|---|---|---|---|---|
+| Gemma | .225 | .099 | .214 | 0 / 27 |
+| Mistral | .084 | .039 | .073 | 3 / 27 |
+| Llama | .055 | .022 | .058 | 0 / 27 |
+
+The positive control reproduces exactly (r_V identical to stage 5). Reading: emotion directions are no larger
+than random directions of the same norm; the shuffled-label null is small because each null direction
+averages many heterogeneous texts. The SIZE of the emotion effects is therefore not emotion-specific. What
+can be emotion-specific is the IDENTITY of the effect: the same emotion rebuilt from other texts gives the same
+effect (replication), and emotions line up across models (Gemma-Llama). Random directions have no identity,
+so these tests ask directly whether the emotion label carries the effect. Prereg v6 is revised accordingly
+(H1 demoted to a reported comparison; H3 and H4 carry the claim).
