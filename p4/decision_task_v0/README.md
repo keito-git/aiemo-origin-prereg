@@ -248,3 +248,23 @@ can be emotion-specific is the IDENTITY of the effect: the same emotion rebuilt 
 effect (replication), and emotions line up across models (Gemma-Llama). Random directions have no identity,
 so these tests ask directly whether the emotion label carries the effect. Prereg v6 is revised accordingly
 (H1 demoted to a reported comparison; H3 and H4 carry the claim).
+
+### Stage 5 follow-up: split-half replication (pilot_stage5_split.py, "both" only, seeds 20261224-26)
+
+Each sub400 emotion's texts are split at random into halves A and B; a direction is built from each half.
+Label control: pB0 / pB1 use the B texts with emotion labels permuted. Profile = the 27 per-emotion residuals
+(`analyze_stage5_split.py` -> `results/pilot_stage5_split_summary.json`). r over 27 emotions, A vs B
+(A vs pB0 / pB1 in brackets); permutation p < .001 for every r(A, B) of q and v:
+
+| model | q = (r_V + r_C)/2 | v = (r_V - r_C)/2 | r_D | r_G |
+|---|---|---|---|---|
+| Gemma L21 | .89 (-.22 / -.10) | .50 (-.04 / .28) | .87 (.23 / .13) | .61 (.01 / .22) |
+| Mistral L16 | .70 (-.12 / .48) | .76 (-.20 / .04) | .62 (-.14 / -.07) | .77 (-.34 / .28) |
+| Llama L16 | .77 (-.25 / -.34) | .73 (.24 / .04) | .42 (-.11 / .17) | .76 (-.16 / .11) |
+
+Reading: the per-emotion profile replicates when each emotion is rebuilt from disjoint texts, in all three
+models and on both the "more points" (q) and value (v) axes; permuting the labels destroys it. So, although
+the SIZE of the effects is generic (iso-20 follow-up), WHICH emotion pushes in which direction is carried by
+the emotion label. Each half uses only half the texts, so the full-set replication of v6 H3 should be at least
+this strong. The label-control r ranges from -.47 to .48 over 27 emotions, so a single permutation is a noisy
+reference; v6 keeps K_PERM = 20 label permutations as the reference distribution.
