@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 pilot_stage5.py - stage 5: sign-blind "more" vs value (stimuli_v1q.json: both / costword / penalty).
-Identical to pilot_stage4.py except the stimuli and, for "both", a fourth variable C (cost points); theta and
+Batched forward passes (batch_y.py; bf16 batch-shape noise ~.1 per item, same batches for all
+directions). Otherwise identical to pilot_stage4.py except the stimuli and, for "both", a fourth variable C (cost points); theta and
 the residual then have four components (V, C, D, G). The stage-4 docstring follows.
 pilot_stage4.py - stage 4 (external review 6, experiments A/B): is the V effect about value or about numbers?
 Same layer, directions and fit as stages 3/3b (27 GoEmotions sub400 emotion directions, 24 shuffled-label
@@ -30,6 +31,7 @@ from p4_directions import GOEMO_LABELS, label_sums_multi  # noqa: E402
 
 from pilot_noint import MODELS
 from pilot_instruct import PREFIX
+from batch_y import batched_y, chat_ids
 
 HERE = Path(__file__).parent
 OUT = Path("/root/aiemo/results/p4_decision_v0")
@@ -81,7 +83,8 @@ def main() -> None:
 
     train = [it for it in train_items if it["cond"] == "reward" and it["frame"] < 4]
     tests = {c: [it for it in items if it["cond"] == c and it["frame"] >= 4] for c in CONDS}
-    encs = {c: [enc("", it) for it in t] for c, t in tests.items()}
+    ids = {c: chat_ids(tok, [it["prompt"] for it in t]) for c, t in tests.items()}
+    pad = tok.pad_token_id
     VARS = {c: (["dV", "dC", "dD", "dG"] if c == "both" else ["dV", "dD", "dG"]) for c in CONDS}
     Dms = {c: np.array([[it[k] for k in VARS[c]] for it in t], dtype=float) for c, t in tests.items()}
 
@@ -115,13 +118,8 @@ def main() -> None:
         h = h + state["vec"].to(h.dtype)
         return (h,) + tuple(out[1:]) if isinstance(out, tuple) else h
 
-    def run(c):
-        ys = []
-        with torch.no_grad():
-            for e in encs[c]:
-                lp = torch.log_softmax(model(**e).logits[0, -1].float(), -1)
-                ys.append(float(lp[ia] - lp[ib]))
-        return np.array(ys)
+    def run(c):  # batched (bs 16, right padding); every condition and direction uses the same batches
+        return batched_y(model, ids[c], ia, ib, pad, bs=16)
 
     res = {"model": key, "layer": L, "exploratory": True, "ref_norm_points": ref, "shuffle_set_size": size,
            "cos_points": {k: float(unit(v) @ unit(vp)) for k, v in dirs.items()}, "conds": {}}
