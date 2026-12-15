@@ -298,7 +298,57 @@ within-group permutation p, 10,000):
 The sentiment groups explain about 5-54% of the variance of a profile, and within-group differences between
 emotions still replicate across disjoint texts (all variables in Gemma, most in Llama, V only in Mistral).
 
-Stage 6 (pilot_stage6.py; running) adds: 20 Newsgroups topic categories built and split the same way
+Stage 6 (pilot_stage6.py; results below) adds: 20 Newsgroups topic categories built and split the same way
 (build_topics_20ng.py; centroid baseline for both emotions and topics), a no-number "both" condition
 (stimuli_v1w.json, "earns a large bonus / costs a lot"), quantity and value positive controls, 20 isotropic
 directions, and the cosine matrix of all directions.
+
+## Stage 6: topic categories, no-number condition, positive controls (pilot_stage6.py, exploratory, 2026-12-15)
+
+v1 frames only; train frames 0-3 build the control directions, test frames 4-7 are scored. Emotions: 27 GoEmotions
+labels (sub400), topics: 20 Newsgroups categories (topics_20ng_sub400.csv, 400 texts each). Both are split into
+halves A/B and built against the centroid of their own half. Analysis: analyze_stage6.py ->
+results/pilot_stage6_summary.json.
+
+(1) Split-half replication r(A, B) in theta space, "both" condition (numbers):
+
+| model | family | V | C | D | G | gain k | NN identification (chance) |
+|---|---|---|---|---|---|---|---|
+| Gemma | emotion | .85 | .82 | .92 | .80 | .83 | .56 (.04) |
+| Gemma | topic | .76 | .92 | .61 | .79 | .82 | .40 (.05) |
+| Mistral | emotion | .63 | .35 | .39 | .36 | .45 | .11 (.04) |
+| Mistral | topic | .67 | .45 | .68 | .57 | .61 | .25 (.05) |
+| Llama | emotion | .83 | .64 | .65 | .62 | .67 | .15 (.04) |
+| Llama | topic | .82 | .86 | .88 | .86 | .84 | .55 (.05) |
+
+Subsampling emotions to 20 labels (2,000 random subsets) does not change the emotion values. In the no-number
+condition ("bothword") the pattern is the same: topics replicate as well as (Gemma) or better than (Mistral,
+Llama on C/D/G/k) emotions.
+
+(2) Replication follows direction similarity. Mean cosine between the A and B directions of the same label:
+emotion .74/.72/.71, topic .82/.84/.84 (Gemma/Mistral/Llama). Correlation of cosine with profile similarity over
+all direction pairs: .29/.18/.31. Same-label profile similarity minus the value predicted from cosine: emotion
++.05/-.26/-.11, topic +.13/+.04/+.02. Emotions show no replication beyond what their direction similarity
+predicts.
+
+(3) Numbers -> words transfer (correlation of the "both" profile with the "bothword" profile) is high for both
+families (emotion .66-.97, topic .47-.98); it is not specific to emotions.
+
+(4) Positive controls (theta_V, theta_C; "both"). Intended: quantity control moves V and C the same way, value
+control moves them in opposite directions (V up, C down).
+
+| model | points | ctl_quantity | ctl_value |
+|---|---|---|---|
+| Gemma | (+1.44, +.59) | (+.83, +.39) | (+.65, +.36) |
+| Mistral | (+.47, +.28) | (+.49, +.40) | (+.47, +.33) |
+| Llama | (+.72, +.28) | (+.29, +.18) | (+.43, -.13) |
+
+In "bothword", Llama ctl_value is (+.39, -.45) and ctl_quantity (+.28, +.02). The value control produces the
+intended opposite-sign change only in Llama; in Gemma and Mistral both controls move V and C the same way. So
+the method can register a value change (Llama), but the instruction-derived value direction does not reliably
+produce one.
+
+Summary for review 8: the emotion-specific functional-structure theory of review 7 is not supported in this pilot.
+Topic directions replicate at least as well as emotion directions in all three models, and replication is
+accounted for by the similarity of the half-sample directions.
+

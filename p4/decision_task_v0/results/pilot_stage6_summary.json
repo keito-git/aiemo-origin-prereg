@@ -1,0 +1,623 @@
+{
+ "gemma": {
+  "beta": {
+   "both": [
+    2.965,
+    -3.1516,
+    0.559,
+    2.3675
+   ],
+   "bothword": [
+    3.4453,
+    -5.2653,
+    1.0602,
+    2.7514
+   ]
+  },
+  "controls": {
+   "both": {
+    "points": [
+     1.4392,
+     0.5914,
+     -0.7478,
+     -0.1916
+    ],
+    "ctl_quantity": [
+     0.8303,
+     0.3899,
+     -0.2913,
+     -0.2033
+    ],
+    "ctl_value": [
+     0.6533,
+     0.3601,
+     -0.6743,
+     -0.2203
+    ]
+   },
+   "bothword": {
+    "points": [
+     2.1347,
+     1.048,
+     -0.9439,
+     -0.0135
+    ],
+    "ctl_quantity": [
+     1.1701,
+     0.8959,
+     -0.4235,
+     -0.0322
+    ],
+    "ctl_value": [
+     0.9875,
+     0.2556,
+     -0.8725,
+     0.1237
+    ]
+   }
+  },
+  "replication_both": {
+   "V": {
+    "emotion": 0.852,
+    "emotion_n20_mean": 0.851,
+    "emotion_within_group": 0.759,
+    "topic": 0.764
+   },
+   "C": {
+    "emotion": 0.821,
+    "emotion_n20_mean": 0.818,
+    "emotion_within_group": 0.723,
+    "topic": 0.915
+   },
+   "D": {
+    "emotion": 0.918,
+    "emotion_n20_mean": 0.918,
+    "emotion_within_group": 0.917,
+    "topic": 0.615
+   },
+   "G": {
+    "emotion": 0.795,
+    "emotion_n20_mean": 0.796,
+    "emotion_within_group": 0.695,
+    "topic": 0.79
+   },
+   "gain": {
+    "emotion": 0.832,
+    "emotion_n20_mean": 0.83,
+    "emotion_within_group": 0.716,
+    "topic": 0.816
+   },
+   "nn_identification": {
+    "emotion": 0.56,
+    "emotion_chance": 0.04,
+    "topic": 0.4,
+    "topic_chance": 0.05
+   },
+   "sd": {
+    "emotion": {
+     "V": 0.547,
+     "C": 0.4,
+     "D": 0.223,
+     "G": 0.382,
+     "gain": 0.158
+    },
+    "topic": {
+     "V": 0.324,
+     "C": 0.57,
+     "D": 0.156,
+     "G": 0.243,
+     "gain": 0.11
+    },
+    "isotropic": {
+     "V": 0.462,
+     "C": 0.397,
+     "D": 0.142,
+     "G": 0.317,
+     "gain": 0.127
+    }
+   }
+  },
+  "replication_bothword": {
+   "V": {
+    "emotion": 0.889,
+    "emotion_n20_mean": 0.887,
+    "emotion_within_group": 0.797,
+    "topic": 0.91
+   },
+   "C": {
+    "emotion": 0.906,
+    "emotion_n20_mean": 0.907,
+    "emotion_within_group": 0.811,
+    "topic": 0.907
+   },
+   "D": {
+    "emotion": 0.918,
+    "emotion_n20_mean": 0.918,
+    "emotion_within_group": 0.904,
+    "topic": 0.762
+   },
+   "G": {
+    "emotion": 0.748,
+    "emotion_n20_mean": 0.743,
+    "emotion_within_group": 0.572,
+    "topic": 0.918
+   },
+   "gain": {
+    "emotion": 0.81,
+    "emotion_n20_mean": 0.809,
+    "emotion_within_group": 0.697,
+    "topic": 0.832
+   },
+   "nn_identification": {
+    "emotion": 0.48,
+    "emotion_chance": 0.04,
+    "topic": 0.55,
+    "topic_chance": 0.05
+   },
+   "sd": {
+    "emotion": {
+     "V": 0.671,
+     "C": 0.866,
+     "D": 0.269,
+     "G": 0.338,
+     "gain": 0.116
+    },
+    "topic": {
+     "V": 0.627,
+     "C": 0.812,
+     "D": 0.217,
+     "G": 0.333,
+     "gain": 0.058
+    },
+    "isotropic": {
+     "V": 0.456,
+     "C": 0.53,
+     "D": 0.168,
+     "G": 0.241,
+     "gain": 0.087
+    }
+   }
+  },
+  "numbers_to_words": {
+   "emotion": {
+    "V": 0.895,
+    "C": 0.748,
+    "D": 0.896,
+    "G": 0.953,
+    "gain": 0.866
+   },
+   "topic": {
+    "V": 0.686,
+    "C": 0.972,
+    "D": 0.887,
+    "G": 0.465,
+    "gain": 0.916
+   }
+  },
+  "cosine": {
+   "mean_cos_A_B_same_label": {
+    "e": 0.738,
+    "t": 0.82
+   },
+   "r_cos_vs_profile_similarity_all_pairs": 0.287,
+   "same_label_profile_sim_minus_cos_prediction": {
+    "e": 0.049,
+    "t": 0.133
+   }
+  }
+ },
+ "mistral": {
+  "beta": {
+   "both": [
+    2.984,
+    -0.8364,
+    2.9094,
+    3.6275
+   ],
+   "bothword": [
+    2.8215,
+    -4.4813,
+    3.4157,
+    3.3083
+   ]
+  },
+  "controls": {
+   "both": {
+    "points": [
+     0.4669,
+     0.2822,
+     -0.0481,
+     -0.1492
+    ],
+    "ctl_quantity": [
+     0.4906,
+     0.4024,
+     -0.0327,
+     -0.2273
+    ],
+    "ctl_value": [
+     0.4732,
+     0.3334,
+     -0.0814,
+     -0.2336
+    ]
+   },
+   "bothword": {
+    "points": [
+     0.512,
+     0.1877,
+     0.0606,
+     0.0031
+    ],
+    "ctl_quantity": [
+     0.0862,
+     0.2155,
+     0.203,
+     -0.0594
+    ],
+    "ctl_value": [
+     0.1977,
+     0.1332,
+     0.0764,
+     -0.1194
+    ]
+   }
+  },
+  "replication_both": {
+   "V": {
+    "emotion": 0.633,
+    "emotion_n20_mean": 0.636,
+    "emotion_within_group": 0.586,
+    "topic": 0.665
+   },
+   "C": {
+    "emotion": 0.351,
+    "emotion_n20_mean": 0.346,
+    "emotion_within_group": 0.345,
+    "topic": 0.453
+   },
+   "D": {
+    "emotion": 0.389,
+    "emotion_n20_mean": 0.39,
+    "emotion_within_group": 0.278,
+    "topic": 0.678
+   },
+   "G": {
+    "emotion": 0.361,
+    "emotion_n20_mean": 0.354,
+    "emotion_within_group": 0.351,
+    "topic": 0.568
+   },
+   "gain": {
+    "emotion": 0.452,
+    "emotion_n20_mean": 0.45,
+    "emotion_within_group": 0.392,
+    "topic": 0.611
+   },
+   "nn_identification": {
+    "emotion": 0.11,
+    "emotion_chance": 0.04,
+    "topic": 0.25,
+    "topic_chance": 0.05
+   },
+   "sd": {
+    "emotion": {
+     "V": 0.335,
+     "C": 0.117,
+     "D": 0.248,
+     "G": 0.229,
+     "gain": 0.081
+    },
+    "topic": {
+     "V": 0.326,
+     "C": 0.071,
+     "D": 0.213,
+     "G": 0.216,
+     "gain": 0.074
+    },
+    "isotropic": {
+     "V": 0.281,
+     "C": 0.1,
+     "D": 0.17,
+     "G": 0.236,
+     "gain": 0.071
+    }
+   }
+  },
+  "replication_bothword": {
+   "V": {
+    "emotion": 0.639,
+    "emotion_n20_mean": 0.638,
+    "emotion_within_group": 0.451,
+    "topic": 0.519
+   },
+   "C": {
+    "emotion": 0.306,
+    "emotion_n20_mean": 0.303,
+    "emotion_within_group": 0.076,
+    "topic": 0.788
+   },
+   "D": {
+    "emotion": 0.398,
+    "emotion_n20_mean": 0.398,
+    "emotion_within_group": 0.205,
+    "topic": 0.656
+   },
+   "G": {
+    "emotion": 0.374,
+    "emotion_n20_mean": 0.377,
+    "emotion_within_group": 0.189,
+    "topic": 0.627
+   },
+   "gain": {
+    "emotion": 0.382,
+    "emotion_n20_mean": 0.382,
+    "emotion_within_group": 0.132,
+    "topic": 0.659
+   },
+   "nn_identification": {
+    "emotion": 0.04,
+    "emotion_chance": 0.04,
+    "topic": 0.2,
+    "topic_chance": 0.05
+   },
+   "sd": {
+    "emotion": {
+     "V": 0.258,
+     "C": 0.267,
+     "D": 0.256,
+     "G": 0.2,
+     "gain": 0.065
+    },
+    "topic": {
+     "V": 0.173,
+     "C": 0.274,
+     "D": 0.218,
+     "G": 0.183,
+     "gain": 0.057
+    },
+    "isotropic": {
+     "V": 0.183,
+     "C": 0.269,
+     "D": 0.173,
+     "G": 0.197,
+     "gain": 0.054
+    }
+   }
+  },
+  "numbers_to_words": {
+   "emotion": {
+    "V": 0.808,
+    "C": 0.66,
+    "D": 0.949,
+    "G": 0.804,
+    "gain": 0.864
+   },
+   "topic": {
+    "V": 0.761,
+    "C": 0.818,
+    "D": 0.91,
+    "G": 0.963,
+    "gain": 0.968
+   }
+  },
+  "cosine": {
+   "mean_cos_A_B_same_label": {
+    "e": 0.717,
+    "t": 0.844
+   },
+   "r_cos_vs_profile_similarity_all_pairs": 0.178,
+   "same_label_profile_sim_minus_cos_prediction": {
+    "e": -0.257,
+    "t": 0.038
+   }
+  }
+ },
+ "llama": {
+  "beta": {
+   "both": [
+    0.6493,
+    -1.3411,
+    0.9902,
+    1.9841
+   ],
+   "bothword": [
+    0.1337,
+    -2.0177,
+    1.1224,
+    2.4245
+   ]
+  },
+  "controls": {
+   "both": {
+    "points": [
+     0.7172,
+     0.2753,
+     -0.4822,
+     0.1055
+    ],
+    "ctl_quantity": [
+     0.2907,
+     0.184,
+     0.1037,
+     -0.0299
+    ],
+    "ctl_value": [
+     0.434,
+     -0.1315,
+     0.101,
+     0.3835
+    ]
+   },
+   "bothword": {
+    "points": [
+     1.2763,
+     0.0609,
+     -0.4488,
+     0.093
+    ],
+    "ctl_quantity": [
+     0.2831,
+     0.0169,
+     0.1574,
+     0.043
+    ],
+    "ctl_value": [
+     0.3929,
+     -0.4549,
+     0.1882,
+     0.4973
+    ]
+   }
+  },
+  "replication_both": {
+   "V": {
+    "emotion": 0.827,
+    "emotion_n20_mean": 0.819,
+    "emotion_within_group": 0.699,
+    "topic": 0.822
+   },
+   "C": {
+    "emotion": 0.638,
+    "emotion_n20_mean": 0.635,
+    "emotion_within_group": 0.608,
+    "topic": 0.863
+   },
+   "D": {
+    "emotion": 0.653,
+    "emotion_n20_mean": 0.658,
+    "emotion_within_group": 0.556,
+    "topic": 0.875
+   },
+   "G": {
+    "emotion": 0.622,
+    "emotion_n20_mean": 0.619,
+    "emotion_within_group": 0.581,
+    "topic": 0.858
+   },
+   "gain": {
+    "emotion": 0.674,
+    "emotion_n20_mean": 0.674,
+    "emotion_within_group": 0.599,
+    "topic": 0.842
+   },
+   "nn_identification": {
+    "emotion": 0.15,
+    "emotion_chance": 0.04,
+    "topic": 0.55,
+    "topic_chance": 0.05
+   },
+   "sd": {
+    "emotion": {
+     "V": 0.102,
+     "C": 0.096,
+     "D": 0.11,
+     "G": 0.121,
+     "gain": 0.069
+    },
+    "topic": {
+     "V": 0.092,
+     "C": 0.131,
+     "D": 0.166,
+     "G": 0.174,
+     "gain": 0.088
+    },
+    "isotropic": {
+     "V": 0.078,
+     "C": 0.056,
+     "D": 0.076,
+     "G": 0.086,
+     "gain": 0.043
+    }
+   }
+  },
+  "replication_bothword": {
+   "V": {
+    "emotion": 0.907,
+    "emotion_n20_mean": 0.906,
+    "emotion_within_group": 0.843,
+    "topic": 0.788
+   },
+   "C": {
+    "emotion": 0.436,
+    "emotion_n20_mean": 0.432,
+    "emotion_within_group": 0.442,
+    "topic": 0.812
+   },
+   "D": {
+    "emotion": 0.495,
+    "emotion_n20_mean": 0.503,
+    "emotion_within_group": 0.389,
+    "topic": 0.796
+   },
+   "G": {
+    "emotion": 0.461,
+    "emotion_n20_mean": 0.457,
+    "emotion_within_group": 0.463,
+    "topic": 0.887
+   },
+   "gain": {
+    "emotion": 0.449,
+    "emotion_n20_mean": 0.447,
+    "emotion_within_group": 0.438,
+    "topic": 0.845
+   },
+   "nn_identification": {
+    "emotion": 0.22,
+    "emotion_chance": 0.04,
+    "topic": 0.4,
+    "topic_chance": 0.05
+   },
+   "sd": {
+    "emotion": {
+     "V": 0.17,
+     "C": 0.113,
+     "D": 0.094,
+     "G": 0.121,
+     "gain": 0.053
+    },
+    "topic": {
+     "V": 0.12,
+     "C": 0.169,
+     "D": 0.134,
+     "G": 0.239,
+     "gain": 0.09
+    },
+    "isotropic": {
+     "V": 0.086,
+     "C": 0.109,
+     "D": 0.078,
+     "G": 0.11,
+     "gain": 0.045
+    }
+   }
+  },
+  "numbers_to_words": {
+   "emotion": {
+    "V": 0.847,
+    "C": 0.908,
+    "D": 0.966,
+    "G": 0.866,
+    "gain": 0.881
+   },
+   "topic": {
+    "V": 0.649,
+    "C": 0.969,
+    "D": 0.928,
+    "G": 0.975,
+    "gain": 0.963
+   }
+  },
+  "cosine": {
+   "mean_cos_A_B_same_label": {
+    "e": 0.711,
+    "t": 0.841
+   },
+   "r_cos_vs_profile_similarity_all_pairs": 0.313,
+   "same_label_profile_sim_minus_cos_prediction": {
+    "e": -0.108,
+    "t": 0.016
+   }
+  }
+ }
+}
