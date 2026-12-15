@@ -352,3 +352,20 @@ Summary for review 8: the emotion-specific functional-structure theory of review
 Topic directions replicate at least as well as emotion directions in all three models, and replication is
 accounted for by the similarity of the half-sample directions.
 
+
+### Stage 6 follow-up: emotion vs topic at matched cohesion (analyze_stage6_matched.py, offline)
+
+Topic directions are more cohesive across halves, which favours them in (1). Labels were paired one-to-one by
+nearest cos(A, B) (caliper .05; 14/11/11 pairs for Gemma/Mistral/Llama, mean cos about .80 in both families), and
+split-half replication was recomputed on the matched subsets ("both"; emotion vs topic, 95% bootstrap interval of
+the difference over pairs):
+
+| model | V | C | D | G | gain k |
+|---|---|---|---|---|---|
+| Gemma | .94 vs .76 [.01, .40] | .83 vs .93 [-.54, .14] | .95 vs .60 [.03, 1.10] | .90 vs .78 [-.11, .28] | .89 vs .82 [-.40, .36] |
+| Mistral | .65 vs .50 [-.47, .75] | .61 vs .10 [-.13, 1.27] | .43 vs .51 [-.56, .32] | .44 vs .41 [-1.00, .62] | .51 vs .42 [-.67, .63] |
+| Llama | .83 vs .69 [-.44, .43] | .39 vs .84 [-1.15, .08] | .69 vs .84 [-.31, .17] | .39 vs .80 [-.82, .11] | .47 vs .80 [-.66, .21] |
+
+At matched cohesion the topic advantage of Mistral and Llama is no longer reliable (all intervals include 0). Only
+Gemma V and D replicate better for emotions than for topics, in both "both" and "bothword" (bothword V [.03, .29],
+D [.04, .63]). With 11-14 pairs the intervals are wide; this is a pilot description, not a test.

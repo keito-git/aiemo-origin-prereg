@@ -1,0 +1,602 @@
+{
+ "gemma": {
+  "both": {
+   "n_pairs": 14,
+   "mean_cos": {
+    "emotion": 0.8,
+    "topic": 0.794
+   },
+   "pairs": [
+    [
+     "relief",
+     "rec.motorcycles"
+    ],
+    [
+     "embarrassment",
+     "sci.space"
+    ],
+    [
+     "disapproval",
+     "sci.crypt"
+    ],
+    [
+     "remorse",
+     "rec.autos"
+    ],
+    [
+     "fear",
+     "sci.electronics"
+    ],
+    [
+     "caring",
+     "rec.sport.baseball"
+    ],
+    [
+     "joy",
+     "talk.politics.guns"
+    ],
+    [
+     "excitement",
+     "sci.med"
+    ],
+    [
+     "anger",
+     "talk.politics.misc"
+    ],
+    [
+     "love",
+     "comp.os.ms-windows.misc"
+    ],
+    [
+     "admiration",
+     "talk.politics.mideast"
+    ],
+    [
+     "amusement",
+     "rec.sport.hockey"
+    ],
+    [
+     "curiosity",
+     "talk.religion.misc"
+    ],
+    [
+     "gratitude",
+     "misc.forsale"
+    ]
+   ],
+   "replication": {
+    "V": {
+     "emotion": 0.943,
+     "topic": 0.755,
+     "diff_ci95": [
+      0.012,
+      0.402
+     ]
+    },
+    "C": {
+     "emotion": 0.831,
+     "topic": 0.929,
+     "diff_ci95": [
+      -0.539,
+      0.137
+     ]
+    },
+    "D": {
+     "emotion": 0.946,
+     "topic": 0.603,
+     "diff_ci95": [
+      0.031,
+      1.096
+     ]
+    },
+    "G": {
+     "emotion": 0.897,
+     "topic": 0.776,
+     "diff_ci95": [
+      -0.113,
+      0.278
+     ]
+    },
+    "gain": {
+     "emotion": 0.888,
+     "topic": 0.824,
+     "diff_ci95": [
+      -0.402,
+      0.361
+     ]
+    }
+   }
+  },
+  "bothword": {
+   "n_pairs": 14,
+   "mean_cos": {
+    "emotion": 0.8,
+    "topic": 0.794
+   },
+   "pairs": [
+    [
+     "relief",
+     "rec.motorcycles"
+    ],
+    [
+     "embarrassment",
+     "sci.space"
+    ],
+    [
+     "disapproval",
+     "sci.crypt"
+    ],
+    [
+     "remorse",
+     "rec.autos"
+    ],
+    [
+     "fear",
+     "sci.electronics"
+    ],
+    [
+     "caring",
+     "rec.sport.baseball"
+    ],
+    [
+     "joy",
+     "talk.politics.guns"
+    ],
+    [
+     "excitement",
+     "sci.med"
+    ],
+    [
+     "anger",
+     "talk.politics.misc"
+    ],
+    [
+     "love",
+     "comp.os.ms-windows.misc"
+    ],
+    [
+     "admiration",
+     "talk.politics.mideast"
+    ],
+    [
+     "amusement",
+     "rec.sport.hockey"
+    ],
+    [
+     "curiosity",
+     "talk.religion.misc"
+    ],
+    [
+     "gratitude",
+     "misc.forsale"
+    ]
+   ],
+   "replication": {
+    "V": {
+     "emotion": 0.979,
+     "topic": 0.864,
+     "diff_ci95": [
+      0.03,
+      0.287
+     ]
+    },
+    "C": {
+     "emotion": 0.888,
+     "topic": 0.921,
+     "diff_ci95": [
+      -0.13,
+      0.07
+     ]
+    },
+    "D": {
+     "emotion": 0.953,
+     "topic": 0.745,
+     "diff_ci95": [
+      0.037,
+      0.633
+     ]
+    },
+    "G": {
+     "emotion": 0.884,
+     "topic": 0.889,
+     "diff_ci95": [
+      -0.211,
+      0.11
+     ]
+    },
+    "gain": {
+     "emotion": 0.811,
+     "topic": 0.904,
+     "diff_ci95": [
+      -0.515,
+      0.094
+     ]
+    }
+   }
+  }
+ },
+ "mistral": {
+  "both": {
+   "n_pairs": 11,
+   "mean_cos": {
+    "emotion": 0.813,
+    "topic": 0.804
+   },
+   "pairs": [
+    [
+     "desire",
+     "rec.motorcycles"
+    ],
+    [
+     "grief",
+     "sci.space"
+    ],
+    [
+     "fear",
+     "sci.crypt"
+    ],
+    [
+     "caring",
+     "rec.autos"
+    ],
+    [
+     "admiration",
+     "sci.electronics"
+    ],
+    [
+     "love",
+     "sci.med"
+    ],
+    [
+     "excitement",
+     "talk.politics.guns"
+    ],
+    [
+     "remorse",
+     "comp.os.ms-windows.misc"
+    ],
+    [
+     "amusement",
+     "talk.religion.misc"
+    ],
+    [
+     "curiosity",
+     "soc.religion.christian"
+    ],
+    [
+     "gratitude",
+     "comp.sys.ibm.pc.hardware"
+    ]
+   ],
+   "replication": {
+    "V": {
+     "emotion": 0.645,
+     "topic": 0.497,
+     "diff_ci95": [
+      -0.47,
+      0.746
+     ]
+    },
+    "C": {
+     "emotion": 0.61,
+     "topic": 0.102,
+     "diff_ci95": [
+      -0.127,
+      1.268
+     ]
+    },
+    "D": {
+     "emotion": 0.432,
+     "topic": 0.514,
+     "diff_ci95": [
+      -0.56,
+      0.316
+     ]
+    },
+    "G": {
+     "emotion": 0.439,
+     "topic": 0.406,
+     "diff_ci95": [
+      -0.996,
+      0.617
+     ]
+    },
+    "gain": {
+     "emotion": 0.509,
+     "topic": 0.42,
+     "diff_ci95": [
+      -0.674,
+      0.629
+     ]
+    }
+   }
+  },
+  "bothword": {
+   "n_pairs": 11,
+   "mean_cos": {
+    "emotion": 0.813,
+    "topic": 0.804
+   },
+   "pairs": [
+    [
+     "desire",
+     "rec.motorcycles"
+    ],
+    [
+     "grief",
+     "sci.space"
+    ],
+    [
+     "fear",
+     "sci.crypt"
+    ],
+    [
+     "caring",
+     "rec.autos"
+    ],
+    [
+     "admiration",
+     "sci.electronics"
+    ],
+    [
+     "love",
+     "sci.med"
+    ],
+    [
+     "excitement",
+     "talk.politics.guns"
+    ],
+    [
+     "remorse",
+     "comp.os.ms-windows.misc"
+    ],
+    [
+     "amusement",
+     "talk.religion.misc"
+    ],
+    [
+     "curiosity",
+     "soc.religion.christian"
+    ],
+    [
+     "gratitude",
+     "comp.sys.ibm.pc.hardware"
+    ]
+   ],
+   "replication": {
+    "V": {
+     "emotion": 0.398,
+     "topic": 0.408,
+     "diff_ci95": [
+      -0.596,
+      0.669
+     ]
+    },
+    "C": {
+     "emotion": 0.472,
+     "topic": 0.67,
+     "diff_ci95": [
+      -0.776,
+      0.175
+     ]
+    },
+    "D": {
+     "emotion": 0.371,
+     "topic": 0.63,
+     "diff_ci95": [
+      -0.754,
+      0.102
+     ]
+    },
+    "G": {
+     "emotion": 0.422,
+     "topic": 0.515,
+     "diff_ci95": [
+      -0.589,
+      0.365
+     ]
+    },
+    "gain": {
+     "emotion": 0.407,
+     "topic": 0.55,
+     "diff_ci95": [
+      -0.659,
+      0.261
+     ]
+    }
+   }
+  }
+ },
+ "llama": {
+  "both": {
+   "n_pairs": 11,
+   "mean_cos": {
+    "emotion": 0.807,
+    "topic": 0.807
+   },
+   "pairs": [
+    [
+     "confusion",
+     "sci.space"
+    ],
+    [
+     "disapproval",
+     "rec.motorcycles"
+    ],
+    [
+     "joy",
+     "sci.crypt"
+    ],
+    [
+     "admiration",
+     "sci.electronics"
+    ],
+    [
+     "love",
+     "rec.autos"
+    ],
+    [
+     "excitement",
+     "talk.politics.guns"
+    ],
+    [
+     "anger",
+     "sci.med"
+    ],
+    [
+     "caring",
+     "talk.politics.misc"
+    ],
+    [
+     "curiosity",
+     "talk.politics.mideast"
+    ],
+    [
+     "amusement",
+     "alt.atheism"
+    ],
+    [
+     "gratitude",
+     "misc.forsale"
+    ]
+   ],
+   "replication": {
+    "V": {
+     "emotion": 0.825,
+     "topic": 0.687,
+     "diff_ci95": [
+      -0.444,
+      0.432
+     ]
+    },
+    "C": {
+     "emotion": 0.39,
+     "topic": 0.836,
+     "diff_ci95": [
+      -1.151,
+      0.081
+     ]
+    },
+    "D": {
+     "emotion": 0.694,
+     "topic": 0.843,
+     "diff_ci95": [
+      -0.313,
+      0.174
+     ]
+    },
+    "G": {
+     "emotion": 0.394,
+     "topic": 0.795,
+     "diff_ci95": [
+      -0.821,
+      0.109
+     ]
+    },
+    "gain": {
+     "emotion": 0.469,
+     "topic": 0.798,
+     "diff_ci95": [
+      -0.662,
+      0.207
+     ]
+    }
+   }
+  },
+  "bothword": {
+   "n_pairs": 11,
+   "mean_cos": {
+    "emotion": 0.807,
+    "topic": 0.807
+   },
+   "pairs": [
+    [
+     "confusion",
+     "sci.space"
+    ],
+    [
+     "disapproval",
+     "rec.motorcycles"
+    ],
+    [
+     "joy",
+     "sci.crypt"
+    ],
+    [
+     "admiration",
+     "sci.electronics"
+    ],
+    [
+     "love",
+     "rec.autos"
+    ],
+    [
+     "excitement",
+     "talk.politics.guns"
+    ],
+    [
+     "anger",
+     "sci.med"
+    ],
+    [
+     "caring",
+     "talk.politics.misc"
+    ],
+    [
+     "curiosity",
+     "talk.politics.mideast"
+    ],
+    [
+     "amusement",
+     "alt.atheism"
+    ],
+    [
+     "gratitude",
+     "misc.forsale"
+    ]
+   ],
+   "replication": {
+    "V": {
+     "emotion": 0.924,
+     "topic": 0.74,
+     "diff_ci95": [
+      -0.011,
+      0.674
+     ]
+    },
+    "C": {
+     "emotion": 0.275,
+     "topic": 0.737,
+     "diff_ci95": [
+      -1.107,
+      0.227
+     ]
+    },
+    "D": {
+     "emotion": 0.619,
+     "topic": 0.797,
+     "diff_ci95": [
+      -0.732,
+      0.342
+     ]
+    },
+    "G": {
+     "emotion": 0.415,
+     "topic": 0.833,
+     "diff_ci95": [
+      -0.814,
+      0.002
+     ]
+    },
+    "gain": {
+     "emotion": 0.343,
+     "topic": 0.793,
+     "diff_ci95": [
+      -0.894,
+      0.137
+     ]
+    }
+   }
+  }
+ }
+}
