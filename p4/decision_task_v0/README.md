@@ -369,3 +369,16 @@ the difference over pairs):
 At matched cohesion the topic advantage of Mistral and Llama is no longer reliable (all intervals include 0). Only
 Gemma V and D replicate better for emotions than for topics, in both "both" and "bothword" (bothword V [.03, .29],
 D [.04, .63]). With 11-14 pairs the intervals are wide; this is a pilot description, not a test.
+
+## External review 8 (change the central hypothesis; develop A) and stage 7 (pilot_stage7.py; running)
+
+Review 8 recommends asking how far the decision effects of emotion directions are explained by a principle shared
+with non-emotion semantic directions, with three competing hypotheses (emotion-specific function, shared function,
+partial specificity), and making "predict emotion effects from non-emotion directions only" the central test.
+Stage 7 (v1 frames, "both" condition only) adds:
+- same-corpus topics: 68 GoEmotions subreddits, 150 comments each, disjoint from the emotion texts
+  (build_topics_subreddit.py; mean 12.5 words vs 12.7 for the emotion texts); emotions subsampled to 150 texts;
+  both split into halves of 75 with the same baseline rule;
+- the direction vectors and the per-item gradient g_i = sum_pos dy_i/dh_L are saved, so that the first-order
+  prediction a g_i . v and the non-emotion -> emotion prediction (analyze_stage7.py) can be computed offline;
+- the quantity / value instructions given directly as a prompt prefix (review 8 §10).
