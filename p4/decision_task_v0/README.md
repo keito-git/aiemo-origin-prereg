@@ -410,6 +410,8 @@ and measured theta over directions; baseline = held-out subreddit/20NG labels):
 - lincal (gradient prediction, per-variable linear calibration on the bank): held-out topics .96-.99; emotions
   Gemma V .98 C .87 D .91 G .99 k .97 (C [-.25, -.02], D [-.21, -.02] below held-out), Mistral .99-1.00,
   Llama .95-.98 (all CIs include 0 or are within .05).
+  In mean squared error (units of bank SD), emotion vs held-out topics: Gemma .128 vs .034 (3.8x),
+  Mistral .011 vs .020, Llama .057 vs .067; so Gemma's emotions carry clearly more error, the others do not.
 - ridge on direction coordinates (no gradient): emotions are predicted worse than held-out topics (Mistral all 5
   CIs below 0; Gemma C; Llama CIs touch 0); about 30% of an emotion direction's norm lies outside the span of the
   bank (in-span fraction .69-.71 vs .95 for bank directions in sample).
