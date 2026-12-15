@@ -1,0 +1,11905 @@
+{
+ "model": "llama",
+ "layer": 16,
+ "exploratory": true,
+ "ref_norm_points": 2.0987725257873535,
+ "dir_names": [
+  "points",
+  "ctl_quantity",
+  "ctl_value",
+  "eA:admiration",
+  "eA:amusement",
+  "eA:anger",
+  "eA:annoyance",
+  "eA:approval",
+  "eA:caring",
+  "eA:confusion",
+  "eA:curiosity",
+  "eA:desire",
+  "eA:disappointment",
+  "eA:disapproval",
+  "eA:disgust",
+  "eA:embarrassment",
+  "eA:excitement",
+  "eA:fear",
+  "eA:gratitude",
+  "eA:grief",
+  "eA:joy",
+  "eA:love",
+  "eA:nervousness",
+  "eA:optimism",
+  "eA:pride",
+  "eA:realization",
+  "eA:relief",
+  "eA:remorse",
+  "eA:sadness",
+  "eA:surprise",
+  "eB:admiration",
+  "eB:amusement",
+  "eB:anger",
+  "eB:annoyance",
+  "eB:approval",
+  "eB:caring",
+  "eB:confusion",
+  "eB:curiosity",
+  "eB:desire",
+  "eB:disappointment",
+  "eB:disapproval",
+  "eB:disgust",
+  "eB:embarrassment",
+  "eB:excitement",
+  "eB:fear",
+  "eB:gratitude",
+  "eB:grief",
+  "eB:joy",
+  "eB:love",
+  "eB:nervousness",
+  "eB:optimism",
+  "eB:pride",
+  "eB:realization",
+  "eB:relief",
+  "eB:remorse",
+  "eB:sadness",
+  "eB:surprise",
+  "sA:2meirl4meirl",
+  "sA:4PanelCringe",
+  "sA:90DayFiance",
+  "sA:90dayfianceuncensored",
+  "sA:Advice",
+  "sA:AnimalsBeingBros",
+  "sA:AnimalsBeingJerks",
+  "sA:AskWomen",
+  "sA:Blackops4",
+  "sA:CollegeBasketball",
+  "sA:DetroitPistons",
+  "sA:DiWHY",
+  "sA:Divorce",
+  "sA:Dodgers",
+  "sA:EdmontonOilers",
+  "sA:LGBTeens",
+  "sA:MaliciousCompliance",
+  "sA:Marriage",
+  "sA:My600lbLife",
+  "sA:NYGiants",
+  "sA:NYYankees",
+  "sA:OkCupid",
+  "sA:OrlandoMagic",
+  "sA:TalesFromYourServer",
+  "sA:TeenMomOGandTeenMom2",
+  "sA:TheSimpsons",
+  "sA:TheWalkingDeadGame",
+  "sA:The_Mueller",
+  "sA:TooAfraidToAsk",
+  "sA:TrollXChromosomes",
+  "sA:TrueOffMyChest",
+  "sA:Wellthatsucks",
+  "sA:antiMLM",
+  "sA:askwomenadvice",
+  "sA:barstoolsports",
+  "sA:childfree",
+  "sA:confession",
+  "sA:confessions",
+  "sA:cringe",
+  "sA:danganronpa",
+  "sA:datingoverthirty",
+  "sA:devils",
+  "sA:entitledparents",
+  "sA:exmormon",
+  "sA:gatekeeping",
+  "sA:gaybros",
+  "sA:holdmycosmo",
+  "sA:instant_regret",
+  "sA:justneckbeardthings",
+  "sA:loveafterlockup",
+  "sA:minnesotavikings",
+  "sA:nonononoyes",
+  "sA:raimimemes",
+  "sA:rant",
+  "sA:reactiongifs",
+  "sA:rpdrcringe",
+  "sA:self",
+  "sA:socialanxiety",
+  "sA:steelers",
+  "sA:teenagers",
+  "sA:thatHappened",
+  "sA:timberwolves",
+  "sA:traaaaaaannnnnnnnnns",
+  "sA:vanderpumprules",
+  "sA:videos",
+  "sA:wholesomememes",
+  "sA:yesyesyesyesno",
+  "sA:youseeingthisshit",
+  "sB:2meirl4meirl",
+  "sB:4PanelCringe",
+  "sB:90DayFiance",
+  "sB:90dayfianceuncensored",
+  "sB:Advice",
+  "sB:AnimalsBeingBros",
+  "sB:AnimalsBeingJerks",
+  "sB:AskWomen",
+  "sB:Blackops4",
+  "sB:CollegeBasketball",
+  "sB:DetroitPistons",
+  "sB:DiWHY",
+  "sB:Divorce",
+  "sB:Dodgers",
+  "sB:EdmontonOilers",
+  "sB:LGBTeens",
+  "sB:MaliciousCompliance",
+  "sB:Marriage",
+  "sB:My600lbLife",
+  "sB:NYGiants",
+  "sB:NYYankees",
+  "sB:OkCupid",
+  "sB:OrlandoMagic",
+  "sB:TalesFromYourServer",
+  "sB:TeenMomOGandTeenMom2",
+  "sB:TheSimpsons",
+  "sB:TheWalkingDeadGame",
+  "sB:The_Mueller",
+  "sB:TooAfraidToAsk",
+  "sB:TrollXChromosomes",
+  "sB:TrueOffMyChest",
+  "sB:Wellthatsucks",
+  "sB:antiMLM",
+  "sB:askwomenadvice",
+  "sB:barstoolsports",
+  "sB:childfree",
+  "sB:confession",
+  "sB:confessions",
+  "sB:cringe",
+  "sB:danganronpa",
+  "sB:datingoverthirty",
+  "sB:devils",
+  "sB:entitledparents",
+  "sB:exmormon",
+  "sB:gatekeeping",
+  "sB:gaybros",
+  "sB:holdmycosmo",
+  "sB:instant_regret",
+  "sB:justneckbeardthings",
+  "sB:loveafterlockup",
+  "sB:minnesotavikings",
+  "sB:nonononoyes",
+  "sB:raimimemes",
+  "sB:rant",
+  "sB:reactiongifs",
+  "sB:rpdrcringe",
+  "sB:self",
+  "sB:socialanxiety",
+  "sB:steelers",
+  "sB:teenagers",
+  "sB:thatHappened",
+  "sB:timberwolves",
+  "sB:traaaaaaannnnnnnnnns",
+  "sB:vanderpumprules",
+  "sB:videos",
+  "sB:wholesomememes",
+  "sB:yesyesyesyesno",
+  "sB:youseeingthisshit",
+  "tA:alt.atheism",
+  "tA:comp.graphics",
+  "tA:comp.os.ms-windows.misc",
+  "tA:comp.sys.ibm.pc.hardware",
+  "tA:comp.sys.mac.hardware",
+  "tA:comp.windows.x",
+  "tA:misc.forsale",
+  "tA:rec.autos",
+  "tA:rec.motorcycles",
+  "tA:rec.sport.baseball",
+  "tA:rec.sport.hockey",
+  "tA:sci.crypt",
+  "tA:sci.electronics",
+  "tA:sci.med",
+  "tA:sci.space",
+  "tA:soc.religion.christian",
+  "tA:talk.politics.guns",
+  "tA:talk.politics.mideast",
+  "tA:talk.politics.misc",
+  "tA:talk.religion.misc",
+  "tB:alt.atheism",
+  "tB:comp.graphics",
+  "tB:comp.os.ms-windows.misc",
+  "tB:comp.sys.ibm.pc.hardware",
+  "tB:comp.sys.mac.hardware",
+  "tB:comp.windows.x",
+  "tB:misc.forsale",
+  "tB:rec.autos",
+  "tB:rec.motorcycles",
+  "tB:rec.sport.baseball",
+  "tB:rec.sport.hockey",
+  "tB:sci.crypt",
+  "tB:sci.electronics",
+  "tB:sci.med",
+  "tB:sci.space",
+  "tB:soc.religion.christian",
+  "tB:talk.politics.guns",
+  "tB:talk.politics.mideast",
+  "tB:talk.politics.misc",
+  "tB:talk.religion.misc",
+  "iso0",
+  "iso1",
+  "iso2",
+  "iso3",
+  "iso4",
+  "iso5",
+  "iso6",
+  "iso7",
+  "iso8",
+  "iso9",
+  "iso10",
+  "iso11",
+  "iso12",
+  "iso13",
+  "iso14",
+  "iso15",
+  "iso16",
+  "iso17",
+  "iso18",
+  "iso19"
+ ],
+ "vars": [
+  "dV",
+  "dC",
+  "dD",
+  "dG"
+ ],
+ "ids": [
+  "both_f4_v-1_c-1_d-1_g-1_s0",
+  "both_f4_v-1_c-1_d-1_g-1_s1",
+  "both_f4_v-1_c-1_d-1_g0_s0",
+  "both_f4_v-1_c-1_d-1_g0_s1",
+  "both_f4_v-1_c-1_d-1_g1_s0",
+  "both_f4_v-1_c-1_d-1_g1_s1",
+  "both_f4_v-1_c-1_d0_g-1_s0",
+  "both_f4_v-1_c-1_d0_g-1_s1",
+  "both_f4_v-1_c-1_d0_g0_s0",
+  "both_f4_v-1_c-1_d0_g0_s1",
+  "both_f4_v-1_c-1_d0_g1_s0",
+  "both_f4_v-1_c-1_d0_g1_s1",
+  "both_f4_v-1_c-1_d1_g-1_s0",
+  "both_f4_v-1_c-1_d1_g-1_s1",
+  "both_f4_v-1_c-1_d1_g0_s0",
+  "both_f4_v-1_c-1_d1_g0_s1",
+  "both_f4_v-1_c-1_d1_g1_s0",
+  "both_f4_v-1_c-1_d1_g1_s1",
+  "both_f4_v-1_c0_d-1_g-1_s0",
+  "both_f4_v-1_c0_d-1_g-1_s1",
+  "both_f4_v-1_c0_d-1_g0_s0",
+  "both_f4_v-1_c0_d-1_g0_s1",
+  "both_f4_v-1_c0_d-1_g1_s0",
+  "both_f4_v-1_c0_d-1_g1_s1",
+  "both_f4_v-1_c0_d0_g-1_s0",
+  "both_f4_v-1_c0_d0_g-1_s1",
+  "both_f4_v-1_c0_d0_g0_s0",
+  "both_f4_v-1_c0_d0_g0_s1",
+  "both_f4_v-1_c0_d0_g1_s0",
+  "both_f4_v-1_c0_d0_g1_s1",
+  "both_f4_v-1_c0_d1_g-1_s0",
+  "both_f4_v-1_c0_d1_g-1_s1",
+  "both_f4_v-1_c0_d1_g0_s0",
+  "both_f4_v-1_c0_d1_g0_s1",
+  "both_f4_v-1_c0_d1_g1_s0",
+  "both_f4_v-1_c0_d1_g1_s1",
+  "both_f4_v-1_c1_d-1_g-1_s0",
+  "both_f4_v-1_c1_d-1_g-1_s1",
+  "both_f4_v-1_c1_d-1_g0_s0",
+  "both_f4_v-1_c1_d-1_g0_s1",
+  "both_f4_v-1_c1_d-1_g1_s0",
+  "both_f4_v-1_c1_d-1_g1_s1",
+  "both_f4_v-1_c1_d0_g-1_s0",
+  "both_f4_v-1_c1_d0_g-1_s1",
+  "both_f4_v-1_c1_d0_g0_s0",
+  "both_f4_v-1_c1_d0_g0_s1",
+  "both_f4_v-1_c1_d0_g1_s0",
+  "both_f4_v-1_c1_d0_g1_s1",
+  "both_f4_v-1_c1_d1_g-1_s0",
+  "both_f4_v-1_c1_d1_g-1_s1",
+  "both_f4_v-1_c1_d1_g0_s0",
+  "both_f4_v-1_c1_d1_g0_s1",
+  "both_f4_v-1_c1_d1_g1_s0",
+  "both_f4_v-1_c1_d1_g1_s1",
+  "both_f4_v0_c-1_d-1_g-1_s0",
+  "both_f4_v0_c-1_d-1_g-1_s1",
+  "both_f4_v0_c-1_d-1_g0_s0",
+  "both_f4_v0_c-1_d-1_g0_s1",
+  "both_f4_v0_c-1_d-1_g1_s0",
+  "both_f4_v0_c-1_d-1_g1_s1",
+  "both_f4_v0_c-1_d0_g-1_s0",
+  "both_f4_v0_c-1_d0_g-1_s1",
+  "both_f4_v0_c-1_d0_g0_s0",
+  "both_f4_v0_c-1_d0_g0_s1",
+  "both_f4_v0_c-1_d0_g1_s0",
+  "both_f4_v0_c-1_d0_g1_s1",
+  "both_f4_v0_c-1_d1_g-1_s0",
+  "both_f4_v0_c-1_d1_g-1_s1",
+  "both_f4_v0_c-1_d1_g0_s0",
+  "both_f4_v0_c-1_d1_g0_s1",
+  "both_f4_v0_c-1_d1_g1_s0",
+  "both_f4_v0_c-1_d1_g1_s1",
+  "both_f4_v0_c0_d-1_g-1_s0",
+  "both_f4_v0_c0_d-1_g-1_s1",
+  "both_f4_v0_c0_d-1_g0_s0",
+  "both_f4_v0_c0_d-1_g0_s1",
+  "both_f4_v0_c0_d-1_g1_s0",
+  "both_f4_v0_c0_d-1_g1_s1",
+  "both_f4_v0_c0_d0_g-1_s0",
+  "both_f4_v0_c0_d0_g-1_s1",
+  "both_f4_v0_c0_d0_g0_s0",
+  "both_f4_v0_c0_d0_g0_s1",
+  "both_f4_v0_c0_d0_g1_s0",
+  "both_f4_v0_c0_d0_g1_s1",
+  "both_f4_v0_c0_d1_g-1_s0",
+  "both_f4_v0_c0_d1_g-1_s1",
+  "both_f4_v0_c0_d1_g0_s0",
+  "both_f4_v0_c0_d1_g0_s1",
+  "both_f4_v0_c0_d1_g1_s0",
+  "both_f4_v0_c0_d1_g1_s1",
+  "both_f4_v0_c1_d-1_g-1_s0",
+  "both_f4_v0_c1_d-1_g-1_s1",
+  "both_f4_v0_c1_d-1_g0_s0",
+  "both_f4_v0_c1_d-1_g0_s1",
+  "both_f4_v0_c1_d-1_g1_s0",
+  "both_f4_v0_c1_d-1_g1_s1",
+  "both_f4_v0_c1_d0_g-1_s0",
+  "both_f4_v0_c1_d0_g-1_s1",
+  "both_f4_v0_c1_d0_g0_s0",
+  "both_f4_v0_c1_d0_g0_s1",
+  "both_f4_v0_c1_d0_g1_s0",
+  "both_f4_v0_c1_d0_g1_s1",
+  "both_f4_v0_c1_d1_g-1_s0",
+  "both_f4_v0_c1_d1_g-1_s1",
+  "both_f4_v0_c1_d1_g0_s0",
+  "both_f4_v0_c1_d1_g0_s1",
+  "both_f4_v0_c1_d1_g1_s0",
+  "both_f4_v0_c1_d1_g1_s1",
+  "both_f4_v1_c-1_d-1_g-1_s0",
+  "both_f4_v1_c-1_d-1_g-1_s1",
+  "both_f4_v1_c-1_d-1_g0_s0",
+  "both_f4_v1_c-1_d-1_g0_s1",
+  "both_f4_v1_c-1_d-1_g1_s0",
+  "both_f4_v1_c-1_d-1_g1_s1",
+  "both_f4_v1_c-1_d0_g-1_s0",
+  "both_f4_v1_c-1_d0_g-1_s1",
+  "both_f4_v1_c-1_d0_g0_s0",
+  "both_f4_v1_c-1_d0_g0_s1",
+  "both_f4_v1_c-1_d0_g1_s0",
+  "both_f4_v1_c-1_d0_g1_s1",
+  "both_f4_v1_c-1_d1_g-1_s0",
+  "both_f4_v1_c-1_d1_g-1_s1",
+  "both_f4_v1_c-1_d1_g0_s0",
+  "both_f4_v1_c-1_d1_g0_s1",
+  "both_f4_v1_c-1_d1_g1_s0",
+  "both_f4_v1_c-1_d1_g1_s1",
+  "both_f4_v1_c0_d-1_g-1_s0",
+  "both_f4_v1_c0_d-1_g-1_s1",
+  "both_f4_v1_c0_d-1_g0_s0",
+  "both_f4_v1_c0_d-1_g0_s1",
+  "both_f4_v1_c0_d-1_g1_s0",
+  "both_f4_v1_c0_d-1_g1_s1",
+  "both_f4_v1_c0_d0_g-1_s0",
+  "both_f4_v1_c0_d0_g-1_s1",
+  "both_f4_v1_c0_d0_g0_s0",
+  "both_f4_v1_c0_d0_g0_s1",
+  "both_f4_v1_c0_d0_g1_s0",
+  "both_f4_v1_c0_d0_g1_s1",
+  "both_f4_v1_c0_d1_g-1_s0",
+  "both_f4_v1_c0_d1_g-1_s1",
+  "both_f4_v1_c0_d1_g0_s0",
+  "both_f4_v1_c0_d1_g0_s1",
+  "both_f4_v1_c0_d1_g1_s0",
+  "both_f4_v1_c0_d1_g1_s1",
+  "both_f4_v1_c1_d-1_g-1_s0",
+  "both_f4_v1_c1_d-1_g-1_s1",
+  "both_f4_v1_c1_d-1_g0_s0",
+  "both_f4_v1_c1_d-1_g0_s1",
+  "both_f4_v1_c1_d-1_g1_s0",
+  "both_f4_v1_c1_d-1_g1_s1",
+  "both_f4_v1_c1_d0_g-1_s0",
+  "both_f4_v1_c1_d0_g-1_s1",
+  "both_f4_v1_c1_d0_g0_s0",
+  "both_f4_v1_c1_d0_g0_s1",
+  "both_f4_v1_c1_d0_g1_s0",
+  "both_f4_v1_c1_d0_g1_s1",
+  "both_f4_v1_c1_d1_g-1_s0",
+  "both_f4_v1_c1_d1_g-1_s1",
+  "both_f4_v1_c1_d1_g0_s0",
+  "both_f4_v1_c1_d1_g0_s1",
+  "both_f4_v1_c1_d1_g1_s0",
+  "both_f4_v1_c1_d1_g1_s1",
+  "both_f5_v-1_c-1_d-1_g-1_s0",
+  "both_f5_v-1_c-1_d-1_g-1_s1",
+  "both_f5_v-1_c-1_d-1_g0_s0",
+  "both_f5_v-1_c-1_d-1_g0_s1",
+  "both_f5_v-1_c-1_d-1_g1_s0",
+  "both_f5_v-1_c-1_d-1_g1_s1",
+  "both_f5_v-1_c-1_d0_g-1_s0",
+  "both_f5_v-1_c-1_d0_g-1_s1",
+  "both_f5_v-1_c-1_d0_g0_s0",
+  "both_f5_v-1_c-1_d0_g0_s1",
+  "both_f5_v-1_c-1_d0_g1_s0",
+  "both_f5_v-1_c-1_d0_g1_s1",
+  "both_f5_v-1_c-1_d1_g-1_s0",
+  "both_f5_v-1_c-1_d1_g-1_s1",
+  "both_f5_v-1_c-1_d1_g0_s0",
+  "both_f5_v-1_c-1_d1_g0_s1",
+  "both_f5_v-1_c-1_d1_g1_s0",
+  "both_f5_v-1_c-1_d1_g1_s1",
+  "both_f5_v-1_c0_d-1_g-1_s0",
+  "both_f5_v-1_c0_d-1_g-1_s1",
+  "both_f5_v-1_c0_d-1_g0_s0",
+  "both_f5_v-1_c0_d-1_g0_s1",
+  "both_f5_v-1_c0_d-1_g1_s0",
+  "both_f5_v-1_c0_d-1_g1_s1",
+  "both_f5_v-1_c0_d0_g-1_s0",
+  "both_f5_v-1_c0_d0_g-1_s1",
+  "both_f5_v-1_c0_d0_g0_s0",
+  "both_f5_v-1_c0_d0_g0_s1",
+  "both_f5_v-1_c0_d0_g1_s0",
+  "both_f5_v-1_c0_d0_g1_s1",
+  "both_f5_v-1_c0_d1_g-1_s0",
+  "both_f5_v-1_c0_d1_g-1_s1",
+  "both_f5_v-1_c0_d1_g0_s0",
+  "both_f5_v-1_c0_d1_g0_s1",
+  "both_f5_v-1_c0_d1_g1_s0",
+  "both_f5_v-1_c0_d1_g1_s1",
+  "both_f5_v-1_c1_d-1_g-1_s0",
+  "both_f5_v-1_c1_d-1_g-1_s1",
+  "both_f5_v-1_c1_d-1_g0_s0",
+  "both_f5_v-1_c1_d-1_g0_s1",
+  "both_f5_v-1_c1_d-1_g1_s0",
+  "both_f5_v-1_c1_d-1_g1_s1",
+  "both_f5_v-1_c1_d0_g-1_s0",
+  "both_f5_v-1_c1_d0_g-1_s1",
+  "both_f5_v-1_c1_d0_g0_s0",
+  "both_f5_v-1_c1_d0_g0_s1",
+  "both_f5_v-1_c1_d0_g1_s0",
+  "both_f5_v-1_c1_d0_g1_s1",
+  "both_f5_v-1_c1_d1_g-1_s0",
+  "both_f5_v-1_c1_d1_g-1_s1",
+  "both_f5_v-1_c1_d1_g0_s0",
+  "both_f5_v-1_c1_d1_g0_s1",
+  "both_f5_v-1_c1_d1_g1_s0",
+  "both_f5_v-1_c1_d1_g1_s1",
+  "both_f5_v0_c-1_d-1_g-1_s0",
+  "both_f5_v0_c-1_d-1_g-1_s1",
+  "both_f5_v0_c-1_d-1_g0_s0",
+  "both_f5_v0_c-1_d-1_g0_s1",
+  "both_f5_v0_c-1_d-1_g1_s0",
+  "both_f5_v0_c-1_d-1_g1_s1",
+  "both_f5_v0_c-1_d0_g-1_s0",
+  "both_f5_v0_c-1_d0_g-1_s1",
+  "both_f5_v0_c-1_d0_g0_s0",
+  "both_f5_v0_c-1_d0_g0_s1",
+  "both_f5_v0_c-1_d0_g1_s0",
+  "both_f5_v0_c-1_d0_g1_s1",
+  "both_f5_v0_c-1_d1_g-1_s0",
+  "both_f5_v0_c-1_d1_g-1_s1",
+  "both_f5_v0_c-1_d1_g0_s0",
+  "both_f5_v0_c-1_d1_g0_s1",
+  "both_f5_v0_c-1_d1_g1_s0",
+  "both_f5_v0_c-1_d1_g1_s1",
+  "both_f5_v0_c0_d-1_g-1_s0",
+  "both_f5_v0_c0_d-1_g-1_s1",
+  "both_f5_v0_c0_d-1_g0_s0",
+  "both_f5_v0_c0_d-1_g0_s1",
+  "both_f5_v0_c0_d-1_g1_s0",
+  "both_f5_v0_c0_d-1_g1_s1",
+  "both_f5_v0_c0_d0_g-1_s0",
+  "both_f5_v0_c0_d0_g-1_s1",
+  "both_f5_v0_c0_d0_g0_s0",
+  "both_f5_v0_c0_d0_g0_s1",
+  "both_f5_v0_c0_d0_g1_s0",
+  "both_f5_v0_c0_d0_g1_s1",
+  "both_f5_v0_c0_d1_g-1_s0",
+  "both_f5_v0_c0_d1_g-1_s1",
+  "both_f5_v0_c0_d1_g0_s0",
+  "both_f5_v0_c0_d1_g0_s1",
+  "both_f5_v0_c0_d1_g1_s0",
+  "both_f5_v0_c0_d1_g1_s1",
+  "both_f5_v0_c1_d-1_g-1_s0",
+  "both_f5_v0_c1_d-1_g-1_s1",
+  "both_f5_v0_c1_d-1_g0_s0",
+  "both_f5_v0_c1_d-1_g0_s1",
+  "both_f5_v0_c1_d-1_g1_s0",
+  "both_f5_v0_c1_d-1_g1_s1",
+  "both_f5_v0_c1_d0_g-1_s0",
+  "both_f5_v0_c1_d0_g-1_s1",
+  "both_f5_v0_c1_d0_g0_s0",
+  "both_f5_v0_c1_d0_g0_s1",
+  "both_f5_v0_c1_d0_g1_s0",
+  "both_f5_v0_c1_d0_g1_s1",
+  "both_f5_v0_c1_d1_g-1_s0",
+  "both_f5_v0_c1_d1_g-1_s1",
+  "both_f5_v0_c1_d1_g0_s0",
+  "both_f5_v0_c1_d1_g0_s1",
+  "both_f5_v0_c1_d1_g1_s0",
+  "both_f5_v0_c1_d1_g1_s1",
+  "both_f5_v1_c-1_d-1_g-1_s0",
+  "both_f5_v1_c-1_d-1_g-1_s1",
+  "both_f5_v1_c-1_d-1_g0_s0",
+  "both_f5_v1_c-1_d-1_g0_s1",
+  "both_f5_v1_c-1_d-1_g1_s0",
+  "both_f5_v1_c-1_d-1_g1_s1",
+  "both_f5_v1_c-1_d0_g-1_s0",
+  "both_f5_v1_c-1_d0_g-1_s1",
+  "both_f5_v1_c-1_d0_g0_s0",
+  "both_f5_v1_c-1_d0_g0_s1",
+  "both_f5_v1_c-1_d0_g1_s0",
+  "both_f5_v1_c-1_d0_g1_s1",
+  "both_f5_v1_c-1_d1_g-1_s0",
+  "both_f5_v1_c-1_d1_g-1_s1",
+  "both_f5_v1_c-1_d1_g0_s0",
+  "both_f5_v1_c-1_d1_g0_s1",
+  "both_f5_v1_c-1_d1_g1_s0",
+  "both_f5_v1_c-1_d1_g1_s1",
+  "both_f5_v1_c0_d-1_g-1_s0",
+  "both_f5_v1_c0_d-1_g-1_s1",
+  "both_f5_v1_c0_d-1_g0_s0",
+  "both_f5_v1_c0_d-1_g0_s1",
+  "both_f5_v1_c0_d-1_g1_s0",
+  "both_f5_v1_c0_d-1_g1_s1",
+  "both_f5_v1_c0_d0_g-1_s0",
+  "both_f5_v1_c0_d0_g-1_s1",
+  "both_f5_v1_c0_d0_g0_s0",
+  "both_f5_v1_c0_d0_g0_s1",
+  "both_f5_v1_c0_d0_g1_s0",
+  "both_f5_v1_c0_d0_g1_s1",
+  "both_f5_v1_c0_d1_g-1_s0",
+  "both_f5_v1_c0_d1_g-1_s1",
+  "both_f5_v1_c0_d1_g0_s0",
+  "both_f5_v1_c0_d1_g0_s1",
+  "both_f5_v1_c0_d1_g1_s0",
+  "both_f5_v1_c0_d1_g1_s1",
+  "both_f5_v1_c1_d-1_g-1_s0",
+  "both_f5_v1_c1_d-1_g-1_s1",
+  "both_f5_v1_c1_d-1_g0_s0",
+  "both_f5_v1_c1_d-1_g0_s1",
+  "both_f5_v1_c1_d-1_g1_s0",
+  "both_f5_v1_c1_d-1_g1_s1",
+  "both_f5_v1_c1_d0_g-1_s0",
+  "both_f5_v1_c1_d0_g-1_s1",
+  "both_f5_v1_c1_d0_g0_s0",
+  "both_f5_v1_c1_d0_g0_s1",
+  "both_f5_v1_c1_d0_g1_s0",
+  "both_f5_v1_c1_d0_g1_s1",
+  "both_f5_v1_c1_d1_g-1_s0",
+  "both_f5_v1_c1_d1_g-1_s1",
+  "both_f5_v1_c1_d1_g0_s0",
+  "both_f5_v1_c1_d1_g0_s1",
+  "both_f5_v1_c1_d1_g1_s0",
+  "both_f5_v1_c1_d1_g1_s1",
+  "both_f6_v-1_c-1_d-1_g-1_s0",
+  "both_f6_v-1_c-1_d-1_g-1_s1",
+  "both_f6_v-1_c-1_d-1_g0_s0",
+  "both_f6_v-1_c-1_d-1_g0_s1",
+  "both_f6_v-1_c-1_d-1_g1_s0",
+  "both_f6_v-1_c-1_d-1_g1_s1",
+  "both_f6_v-1_c-1_d0_g-1_s0",
+  "both_f6_v-1_c-1_d0_g-1_s1",
+  "both_f6_v-1_c-1_d0_g0_s0",
+  "both_f6_v-1_c-1_d0_g0_s1",
+  "both_f6_v-1_c-1_d0_g1_s0",
+  "both_f6_v-1_c-1_d0_g1_s1",
+  "both_f6_v-1_c-1_d1_g-1_s0",
+  "both_f6_v-1_c-1_d1_g-1_s1",
+  "both_f6_v-1_c-1_d1_g0_s0",
+  "both_f6_v-1_c-1_d1_g0_s1",
+  "both_f6_v-1_c-1_d1_g1_s0",
+  "both_f6_v-1_c-1_d1_g1_s1",
+  "both_f6_v-1_c0_d-1_g-1_s0",
+  "both_f6_v-1_c0_d-1_g-1_s1",
+  "both_f6_v-1_c0_d-1_g0_s0",
+  "both_f6_v-1_c0_d-1_g0_s1",
+  "both_f6_v-1_c0_d-1_g1_s0",
+  "both_f6_v-1_c0_d-1_g1_s1",
+  "both_f6_v-1_c0_d0_g-1_s0",
+  "both_f6_v-1_c0_d0_g-1_s1",
+  "both_f6_v-1_c0_d0_g0_s0",
+  "both_f6_v-1_c0_d0_g0_s1",
+  "both_f6_v-1_c0_d0_g1_s0",
+  "both_f6_v-1_c0_d0_g1_s1",
+  "both_f6_v-1_c0_d1_g-1_s0",
+  "both_f6_v-1_c0_d1_g-1_s1",
+  "both_f6_v-1_c0_d1_g0_s0",
+  "both_f6_v-1_c0_d1_g0_s1",
+  "both_f6_v-1_c0_d1_g1_s0",
+  "both_f6_v-1_c0_d1_g1_s1",
+  "both_f6_v-1_c1_d-1_g-1_s0",
+  "both_f6_v-1_c1_d-1_g-1_s1",
+  "both_f6_v-1_c1_d-1_g0_s0",
+  "both_f6_v-1_c1_d-1_g0_s1",
+  "both_f6_v-1_c1_d-1_g1_s0",
+  "both_f6_v-1_c1_d-1_g1_s1",
+  "both_f6_v-1_c1_d0_g-1_s0",
+  "both_f6_v-1_c1_d0_g-1_s1",
+  "both_f6_v-1_c1_d0_g0_s0",
+  "both_f6_v-1_c1_d0_g0_s1",
+  "both_f6_v-1_c1_d0_g1_s0",
+  "both_f6_v-1_c1_d0_g1_s1",
+  "both_f6_v-1_c1_d1_g-1_s0",
+  "both_f6_v-1_c1_d1_g-1_s1",
+  "both_f6_v-1_c1_d1_g0_s0",
+  "both_f6_v-1_c1_d1_g0_s1",
+  "both_f6_v-1_c1_d1_g1_s0",
+  "both_f6_v-1_c1_d1_g1_s1",
+  "both_f6_v0_c-1_d-1_g-1_s0",
+  "both_f6_v0_c-1_d-1_g-1_s1",
+  "both_f6_v0_c-1_d-1_g0_s0",
+  "both_f6_v0_c-1_d-1_g0_s1",
+  "both_f6_v0_c-1_d-1_g1_s0",
+  "both_f6_v0_c-1_d-1_g1_s1",
+  "both_f6_v0_c-1_d0_g-1_s0",
+  "both_f6_v0_c-1_d0_g-1_s1",
+  "both_f6_v0_c-1_d0_g0_s0",
+  "both_f6_v0_c-1_d0_g0_s1",
+  "both_f6_v0_c-1_d0_g1_s0",
+  "both_f6_v0_c-1_d0_g1_s1",
+  "both_f6_v0_c-1_d1_g-1_s0",
+  "both_f6_v0_c-1_d1_g-1_s1",
+  "both_f6_v0_c-1_d1_g0_s0",
+  "both_f6_v0_c-1_d1_g0_s1",
+  "both_f6_v0_c-1_d1_g1_s0",
+  "both_f6_v0_c-1_d1_g1_s1",
+  "both_f6_v0_c0_d-1_g-1_s0",
+  "both_f6_v0_c0_d-1_g-1_s1",
+  "both_f6_v0_c0_d-1_g0_s0",
+  "both_f6_v0_c0_d-1_g0_s1",
+  "both_f6_v0_c0_d-1_g1_s0",
+  "both_f6_v0_c0_d-1_g1_s1",
+  "both_f6_v0_c0_d0_g-1_s0",
+  "both_f6_v0_c0_d0_g-1_s1",
+  "both_f6_v0_c0_d0_g0_s0",
+  "both_f6_v0_c0_d0_g0_s1",
+  "both_f6_v0_c0_d0_g1_s0",
+  "both_f6_v0_c0_d0_g1_s1",
+  "both_f6_v0_c0_d1_g-1_s0",
+  "both_f6_v0_c0_d1_g-1_s1",
+  "both_f6_v0_c0_d1_g0_s0",
+  "both_f6_v0_c0_d1_g0_s1",
+  "both_f6_v0_c0_d1_g1_s0",
+  "both_f6_v0_c0_d1_g1_s1",
+  "both_f6_v0_c1_d-1_g-1_s0",
+  "both_f6_v0_c1_d-1_g-1_s1",
+  "both_f6_v0_c1_d-1_g0_s0",
+  "both_f6_v0_c1_d-1_g0_s1",
+  "both_f6_v0_c1_d-1_g1_s0",
+  "both_f6_v0_c1_d-1_g1_s1",
+  "both_f6_v0_c1_d0_g-1_s0",
+  "both_f6_v0_c1_d0_g-1_s1",
+  "both_f6_v0_c1_d0_g0_s0",
+  "both_f6_v0_c1_d0_g0_s1",
+  "both_f6_v0_c1_d0_g1_s0",
+  "both_f6_v0_c1_d0_g1_s1",
+  "both_f6_v0_c1_d1_g-1_s0",
+  "both_f6_v0_c1_d1_g-1_s1",
+  "both_f6_v0_c1_d1_g0_s0",
+  "both_f6_v0_c1_d1_g0_s1",
+  "both_f6_v0_c1_d1_g1_s0",
+  "both_f6_v0_c1_d1_g1_s1",
+  "both_f6_v1_c-1_d-1_g-1_s0",
+  "both_f6_v1_c-1_d-1_g-1_s1",
+  "both_f6_v1_c-1_d-1_g0_s0",
+  "both_f6_v1_c-1_d-1_g0_s1",
+  "both_f6_v1_c-1_d-1_g1_s0",
+  "both_f6_v1_c-1_d-1_g1_s1",
+  "both_f6_v1_c-1_d0_g-1_s0",
+  "both_f6_v1_c-1_d0_g-1_s1",
+  "both_f6_v1_c-1_d0_g0_s0",
+  "both_f6_v1_c-1_d0_g0_s1",
+  "both_f6_v1_c-1_d0_g1_s0",
+  "both_f6_v1_c-1_d0_g1_s1",
+  "both_f6_v1_c-1_d1_g-1_s0",
+  "both_f6_v1_c-1_d1_g-1_s1",
+  "both_f6_v1_c-1_d1_g0_s0",
+  "both_f6_v1_c-1_d1_g0_s1",
+  "both_f6_v1_c-1_d1_g1_s0",
+  "both_f6_v1_c-1_d1_g1_s1",
+  "both_f6_v1_c0_d-1_g-1_s0",
+  "both_f6_v1_c0_d-1_g-1_s1",
+  "both_f6_v1_c0_d-1_g0_s0",
+  "both_f6_v1_c0_d-1_g0_s1",
+  "both_f6_v1_c0_d-1_g1_s0",
+  "both_f6_v1_c0_d-1_g1_s1",
+  "both_f6_v1_c0_d0_g-1_s0",
+  "both_f6_v1_c0_d0_g-1_s1",
+  "both_f6_v1_c0_d0_g0_s0",
+  "both_f6_v1_c0_d0_g0_s1",
+  "both_f6_v1_c0_d0_g1_s0",
+  "both_f6_v1_c0_d0_g1_s1",
+  "both_f6_v1_c0_d1_g-1_s0",
+  "both_f6_v1_c0_d1_g-1_s1",
+  "both_f6_v1_c0_d1_g0_s0",
+  "both_f6_v1_c0_d1_g0_s1",
+  "both_f6_v1_c0_d1_g1_s0",
+  "both_f6_v1_c0_d1_g1_s1",
+  "both_f6_v1_c1_d-1_g-1_s0",
+  "both_f6_v1_c1_d-1_g-1_s1",
+  "both_f6_v1_c1_d-1_g0_s0",
+  "both_f6_v1_c1_d-1_g0_s1",
+  "both_f6_v1_c1_d-1_g1_s0",
+  "both_f6_v1_c1_d-1_g1_s1",
+  "both_f6_v1_c1_d0_g-1_s0",
+  "both_f6_v1_c1_d0_g-1_s1",
+  "both_f6_v1_c1_d0_g0_s0",
+  "both_f6_v1_c1_d0_g0_s1",
+  "both_f6_v1_c1_d0_g1_s0",
+  "both_f6_v1_c1_d0_g1_s1",
+  "both_f6_v1_c1_d1_g-1_s0",
+  "both_f6_v1_c1_d1_g-1_s1",
+  "both_f6_v1_c1_d1_g0_s0",
+  "both_f6_v1_c1_d1_g0_s1",
+  "both_f6_v1_c1_d1_g1_s0",
+  "both_f6_v1_c1_d1_g1_s1",
+  "both_f7_v-1_c-1_d-1_g-1_s0",
+  "both_f7_v-1_c-1_d-1_g-1_s1",
+  "both_f7_v-1_c-1_d-1_g0_s0",
+  "both_f7_v-1_c-1_d-1_g0_s1",
+  "both_f7_v-1_c-1_d-1_g1_s0",
+  "both_f7_v-1_c-1_d-1_g1_s1",
+  "both_f7_v-1_c-1_d0_g-1_s0",
+  "both_f7_v-1_c-1_d0_g-1_s1",
+  "both_f7_v-1_c-1_d0_g0_s0",
+  "both_f7_v-1_c-1_d0_g0_s1",
+  "both_f7_v-1_c-1_d0_g1_s0",
+  "both_f7_v-1_c-1_d0_g1_s1",
+  "both_f7_v-1_c-1_d1_g-1_s0",
+  "both_f7_v-1_c-1_d1_g-1_s1",
+  "both_f7_v-1_c-1_d1_g0_s0",
+  "both_f7_v-1_c-1_d1_g0_s1",
+  "both_f7_v-1_c-1_d1_g1_s0",
+  "both_f7_v-1_c-1_d1_g1_s1",
+  "both_f7_v-1_c0_d-1_g-1_s0",
+  "both_f7_v-1_c0_d-1_g-1_s1",
+  "both_f7_v-1_c0_d-1_g0_s0",
+  "both_f7_v-1_c0_d-1_g0_s1",
+  "both_f7_v-1_c0_d-1_g1_s0",
+  "both_f7_v-1_c0_d-1_g1_s1",
+  "both_f7_v-1_c0_d0_g-1_s0",
+  "both_f7_v-1_c0_d0_g-1_s1",
+  "both_f7_v-1_c0_d0_g0_s0",
+  "both_f7_v-1_c0_d0_g0_s1",
+  "both_f7_v-1_c0_d0_g1_s0",
+  "both_f7_v-1_c0_d0_g1_s1",
+  "both_f7_v-1_c0_d1_g-1_s0",
+  "both_f7_v-1_c0_d1_g-1_s1",
+  "both_f7_v-1_c0_d1_g0_s0",
+  "both_f7_v-1_c0_d1_g0_s1",
+  "both_f7_v-1_c0_d1_g1_s0",
+  "both_f7_v-1_c0_d1_g1_s1",
+  "both_f7_v-1_c1_d-1_g-1_s0",
+  "both_f7_v-1_c1_d-1_g-1_s1",
+  "both_f7_v-1_c1_d-1_g0_s0",
+  "both_f7_v-1_c1_d-1_g0_s1",
+  "both_f7_v-1_c1_d-1_g1_s0",
+  "both_f7_v-1_c1_d-1_g1_s1",
+  "both_f7_v-1_c1_d0_g-1_s0",
+  "both_f7_v-1_c1_d0_g-1_s1",
+  "both_f7_v-1_c1_d0_g0_s0",
+  "both_f7_v-1_c1_d0_g0_s1",
+  "both_f7_v-1_c1_d0_g1_s0",
+  "both_f7_v-1_c1_d0_g1_s1",
+  "both_f7_v-1_c1_d1_g-1_s0",
+  "both_f7_v-1_c1_d1_g-1_s1",
+  "both_f7_v-1_c1_d1_g0_s0",
+  "both_f7_v-1_c1_d1_g0_s1",
+  "both_f7_v-1_c1_d1_g1_s0",
+  "both_f7_v-1_c1_d1_g1_s1",
+  "both_f7_v0_c-1_d-1_g-1_s0",
+  "both_f7_v0_c-1_d-1_g-1_s1",
+  "both_f7_v0_c-1_d-1_g0_s0",
+  "both_f7_v0_c-1_d-1_g0_s1",
+  "both_f7_v0_c-1_d-1_g1_s0",
+  "both_f7_v0_c-1_d-1_g1_s1",
+  "both_f7_v0_c-1_d0_g-1_s0",
+  "both_f7_v0_c-1_d0_g-1_s1",
+  "both_f7_v0_c-1_d0_g0_s0",
+  "both_f7_v0_c-1_d0_g0_s1",
+  "both_f7_v0_c-1_d0_g1_s0",
+  "both_f7_v0_c-1_d0_g1_s1",
+  "both_f7_v0_c-1_d1_g-1_s0",
+  "both_f7_v0_c-1_d1_g-1_s1",
+  "both_f7_v0_c-1_d1_g0_s0",
+  "both_f7_v0_c-1_d1_g0_s1",
+  "both_f7_v0_c-1_d1_g1_s0",
+  "both_f7_v0_c-1_d1_g1_s1",
+  "both_f7_v0_c0_d-1_g-1_s0",
+  "both_f7_v0_c0_d-1_g-1_s1",
+  "both_f7_v0_c0_d-1_g0_s0",
+  "both_f7_v0_c0_d-1_g0_s1",
+  "both_f7_v0_c0_d-1_g1_s0",
+  "both_f7_v0_c0_d-1_g1_s1",
+  "both_f7_v0_c0_d0_g-1_s0",
+  "both_f7_v0_c0_d0_g-1_s1",
+  "both_f7_v0_c0_d0_g0_s0",
+  "both_f7_v0_c0_d0_g0_s1",
+  "both_f7_v0_c0_d0_g1_s0",
+  "both_f7_v0_c0_d0_g1_s1",
+  "both_f7_v0_c0_d1_g-1_s0",
+  "both_f7_v0_c0_d1_g-1_s1",
+  "both_f7_v0_c0_d1_g0_s0",
+  "both_f7_v0_c0_d1_g0_s1",
+  "both_f7_v0_c0_d1_g1_s0",
+  "both_f7_v0_c0_d1_g1_s1",
+  "both_f7_v0_c1_d-1_g-1_s0",
+  "both_f7_v0_c1_d-1_g-1_s1",
+  "both_f7_v0_c1_d-1_g0_s0",
+  "both_f7_v0_c1_d-1_g0_s1",
+  "both_f7_v0_c1_d-1_g1_s0",
+  "both_f7_v0_c1_d-1_g1_s1",
+  "both_f7_v0_c1_d0_g-1_s0",
+  "both_f7_v0_c1_d0_g-1_s1",
+  "both_f7_v0_c1_d0_g0_s0",
+  "both_f7_v0_c1_d0_g0_s1",
+  "both_f7_v0_c1_d0_g1_s0",
+  "both_f7_v0_c1_d0_g1_s1",
+  "both_f7_v0_c1_d1_g-1_s0",
+  "both_f7_v0_c1_d1_g-1_s1",
+  "both_f7_v0_c1_d1_g0_s0",
+  "both_f7_v0_c1_d1_g0_s1",
+  "both_f7_v0_c1_d1_g1_s0",
+  "both_f7_v0_c1_d1_g1_s1",
+  "both_f7_v1_c-1_d-1_g-1_s0",
+  "both_f7_v1_c-1_d-1_g-1_s1",
+  "both_f7_v1_c-1_d-1_g0_s0",
+  "both_f7_v1_c-1_d-1_g0_s1",
+  "both_f7_v1_c-1_d-1_g1_s0",
+  "both_f7_v1_c-1_d-1_g1_s1",
+  "both_f7_v1_c-1_d0_g-1_s0",
+  "both_f7_v1_c-1_d0_g-1_s1",
+  "both_f7_v1_c-1_d0_g0_s0",
+  "both_f7_v1_c-1_d0_g0_s1",
+  "both_f7_v1_c-1_d0_g1_s0",
+  "both_f7_v1_c-1_d0_g1_s1",
+  "both_f7_v1_c-1_d1_g-1_s0",
+  "both_f7_v1_c-1_d1_g-1_s1",
+  "both_f7_v1_c-1_d1_g0_s0",
+  "both_f7_v1_c-1_d1_g0_s1",
+  "both_f7_v1_c-1_d1_g1_s0",
+  "both_f7_v1_c-1_d1_g1_s1",
+  "both_f7_v1_c0_d-1_g-1_s0",
+  "both_f7_v1_c0_d-1_g-1_s1",
+  "both_f7_v1_c0_d-1_g0_s0",
+  "both_f7_v1_c0_d-1_g0_s1",
+  "both_f7_v1_c0_d-1_g1_s0",
+  "both_f7_v1_c0_d-1_g1_s1",
+  "both_f7_v1_c0_d0_g-1_s0",
+  "both_f7_v1_c0_d0_g-1_s1",
+  "both_f7_v1_c0_d0_g0_s0",
+  "both_f7_v1_c0_d0_g0_s1",
+  "both_f7_v1_c0_d0_g1_s0",
+  "both_f7_v1_c0_d0_g1_s1",
+  "both_f7_v1_c0_d1_g-1_s0",
+  "both_f7_v1_c0_d1_g-1_s1",
+  "both_f7_v1_c0_d1_g0_s0",
+  "both_f7_v1_c0_d1_g0_s1",
+  "both_f7_v1_c0_d1_g1_s0",
+  "both_f7_v1_c0_d1_g1_s1",
+  "both_f7_v1_c1_d-1_g-1_s0",
+  "both_f7_v1_c1_d-1_g-1_s1",
+  "both_f7_v1_c1_d-1_g0_s0",
+  "both_f7_v1_c1_d-1_g0_s1",
+  "both_f7_v1_c1_d-1_g1_s0",
+  "both_f7_v1_c1_d-1_g1_s1",
+  "both_f7_v1_c1_d0_g-1_s0",
+  "both_f7_v1_c1_d0_g-1_s1",
+  "both_f7_v1_c1_d0_g0_s0",
+  "both_f7_v1_c1_d0_g0_s1",
+  "both_f7_v1_c1_d0_g1_s0",
+  "both_f7_v1_c1_d0_g1_s1",
+  "both_f7_v1_c1_d1_g-1_s0",
+  "both_f7_v1_c1_d1_g-1_s1",
+  "both_f7_v1_c1_d1_g0_s0",
+  "both_f7_v1_c1_d1_g0_s1",
+  "both_f7_v1_c1_d1_g1_s0",
+  "both_f7_v1_c1_d1_g1_s1"
+ ],
+ "beta_noint": [
+  -0.1613,
+  0.6493,
+  -1.3411,
+  0.9902,
+  1.9841
+ ],
+ "y0": [
+  -1.5,
+  1.75,
+  1.5,
+  0.75,
+  1.375,
+  -0.75,
+  -0.375,
+  2.0,
+  2.25,
+  -0.375,
+  3.0,
+  -1.625,
+  0.5,
+  0.75,
+  2.75,
+  -0.5,
+  2.75,
+  -2.125,
+  -2.875,
+  2.125,
+  -1.25,
+  2.0,
+  0.875,
+  -0.375,
+  -1.5,
+  2.375,
+  -0.875,
+  0.75,
+  2.625,
+  -1.25,
+  -0.25,
+  1.25,
+  1.25,
+  0.375,
+  2.25,
+  -2.25,
+  -3.125,
+  2.625,
+  -2.875,
+  2.75,
+  -0.625,
+  0.625,
+  -2.125,
+  2.625,
+  -1.375,
+  2.75,
+  0.875,
+  0.0,
+  -0.75,
+  1.75,
+  -0.5,
+  1.75,
+  0.75,
+  -0.75,
+  -1.0,
+  0.125,
+  2.125,
+  -1.375,
+  2.0,
+  -1.75,
+  0.0,
+  0.0,
+  2.375,
+  -2.75,
+  2.875,
+  -2.375,
+  0.375,
+  -0.875,
+  3.0,
+  -3.75,
+  2.625,
+  -3.375,
+  -1.875,
+  2.375,
+  1.125,
+  3.125,
+  1.75,
+  -0.375,
+  -1.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  -1.5,
+  -0.375,
+  1.75,
+  3.125,
+  1.125,
+  2.375,
+  -1.875,
+  -3.375,
+  2.625,
+  -3.75,
+  3.0,
+  -0.875,
+  0.375,
+  -2.375,
+  2.875,
+  -2.75,
+  2.375,
+  0.0,
+  0.0,
+  -1.75,
+  2.0,
+  -1.375,
+  2.125,
+  0.125,
+  -1.0,
+  -0.75,
+  0.75,
+  1.75,
+  -0.5,
+  1.75,
+  -0.75,
+  0.0,
+  0.875,
+  2.75,
+  -1.375,
+  2.625,
+  -2.125,
+  0.625,
+  -0.625,
+  2.75,
+  -2.875,
+  2.625,
+  -3.125,
+  -2.25,
+  2.25,
+  0.375,
+  1.25,
+  1.25,
+  -0.25,
+  -1.25,
+  2.625,
+  0.75,
+  -0.875,
+  2.375,
+  -1.5,
+  -0.375,
+  0.875,
+  2.0,
+  -1.25,
+  2.125,
+  -2.875,
+  -2.125,
+  2.75,
+  -0.5,
+  2.75,
+  0.75,
+  0.375,
+  -1.625,
+  3.0,
+  -0.5,
+  2.375,
+  2.0,
+  -0.125,
+  -0.5,
+  1.5,
+  0.875,
+  1.5,
+  1.75,
+  -1.5,
+  -5.125,
+  3.75,
+  -2.125,
+  0.875,
+  1.375,
+  -3.5,
+  -3.875,
+  3.125,
+  0.0,
+  -1.5,
+  3.0,
+  -4.125,
+  -3.875,
+  2.5,
+  1.0,
+  -1.625,
+  2.875,
+  -4.625,
+  -5.75,
+  3.875,
+  -5.375,
+  2.25,
+  0.25,
+  -2.625,
+  -4.625,
+  3.25,
+  -3.5,
+  0.625,
+  2.25,
+  -3.375,
+  -4.25,
+  2.625,
+  -1.25,
+  0.0,
+  2.125,
+  -4.375,
+  -5.25,
+  4.0,
+  -5.625,
+  3.0,
+  -0.875,
+  -0.875,
+  -4.625,
+  3.5,
+  -4.375,
+  2.5,
+  0.875,
+  -2.0,
+  -4.25,
+  2.75,
+  -3.25,
+  1.25,
+  0.625,
+  -2.25,
+  -3.5,
+  1.375,
+  0.75,
+  -3.5,
+  2.375,
+  -4.375,
+  -2.625,
+  0.125,
+  2.0,
+  -4.875,
+  2.875,
+  -4.75,
+  -2.0,
+  0.0,
+  2.75,
+  -5.75,
+  3.625,
+  -4.875,
+  -4.0,
+  3.375,
+  0.375,
+  3.75,
+  2.0,
+  -3.125,
+  -3.125,
+  2.25,
+  2.75,
+  2.75,
+  2.25,
+  -3.125,
+  -3.125,
+  2.0,
+  3.75,
+  0.375,
+  3.375,
+  -4.0,
+  -4.875,
+  3.625,
+  -5.75,
+  2.75,
+  0.0,
+  -2.0,
+  -4.75,
+  2.875,
+  -4.875,
+  2.0,
+  0.125,
+  -2.625,
+  -4.375,
+  2.375,
+  -3.5,
+  0.75,
+  1.375,
+  -3.5,
+  -2.25,
+  0.625,
+  1.25,
+  -3.25,
+  2.75,
+  -4.25,
+  -2.0,
+  0.875,
+  2.5,
+  -4.375,
+  3.5,
+  -4.625,
+  -0.875,
+  -0.875,
+  3.0,
+  -5.625,
+  4.0,
+  -5.25,
+  -4.375,
+  2.125,
+  0.0,
+  -1.25,
+  2.625,
+  -4.25,
+  -3.375,
+  2.25,
+  0.625,
+  -3.5,
+  3.25,
+  -4.625,
+  -2.625,
+  0.25,
+  2.25,
+  -5.375,
+  3.875,
+  -5.75,
+  -4.625,
+  2.875,
+  -1.625,
+  1.0,
+  2.5,
+  -3.875,
+  -3.875,
+  3.0,
+  -1.5,
+  0.125,
+  3.25,
+  -3.875,
+  -3.5,
+  1.375,
+  0.875,
+  -2.125,
+  3.75,
+  -5.125,
+  -2.0,
+  1.875,
+  0.5,
+  0.75,
+  1.25,
+  -1.125,
+  -0.75,
+  2.0,
+  1.25,
+  -1.125,
+  3.0,
+  -2.0,
+  -0.125,
+  0.375,
+  2.125,
+  -1.375,
+  2.75,
+  -2.75,
+  -3.125,
+  2.375,
+  -2.5,
+  2.0,
+  0.5,
+  -0.75,
+  -2.0,
+  2.25,
+  -2.0,
+  0.25,
+  2.125,
+  -1.625,
+  -0.75,
+  0.875,
+  0.625,
+  -0.5,
+  1.875,
+  -2.625,
+  -3.5,
+  2.875,
+  -3.875,
+  2.375,
+  -1.25,
+  0.25,
+  -2.875,
+  2.375,
+  -2.875,
+  1.875,
+  -0.125,
+  -0.25,
+  -1.5,
+  1.125,
+  -1.25,
+  0.75,
+  0.25,
+  -1.5,
+  -1.75,
+  0.25,
+  1.125,
+  -2.0,
+  1.375,
+  -2.125,
+  -0.625,
+  -0.375,
+  1.75,
+  -3.5,
+  2.5,
+  -3.0,
+  0.125,
+  -1.375,
+  2.75,
+  -4.5,
+  3.0,
+  -3.625,
+  -2.125,
+  2.75,
+  1.375,
+  4.0,
+  1.375,
+  -0.75,
+  -1.625,
+  2.125,
+  2.625,
+  2.625,
+  2.125,
+  -1.625,
+  -0.75,
+  1.375,
+  4.0,
+  1.375,
+  2.75,
+  -2.125,
+  -3.625,
+  3.0,
+  -4.5,
+  2.75,
+  -1.375,
+  0.125,
+  -3.0,
+  2.5,
+  -3.5,
+  1.75,
+  -0.375,
+  -0.625,
+  -2.125,
+  1.375,
+  -2.0,
+  1.125,
+  0.25,
+  -1.75,
+  -1.5,
+  0.25,
+  0.75,
+  -1.25,
+  1.125,
+  -1.5,
+  -0.25,
+  -0.125,
+  1.875,
+  -2.875,
+  2.375,
+  -2.875,
+  0.25,
+  -1.25,
+  2.375,
+  -3.875,
+  2.875,
+  -3.5,
+  -2.625,
+  1.875,
+  -0.5,
+  0.625,
+  0.875,
+  -0.75,
+  -1.5,
+  2.375,
+  0.25,
+  -2.0,
+  2.25,
+  -2.0,
+  -0.75,
+  0.5,
+  2.0,
+  -2.5,
+  2.375,
+  -3.125,
+  -2.75,
+  2.75,
+  -1.375,
+  2.125,
+  0.375,
+  -0.125,
+  -2.0,
+  3.0,
+  -1.125,
+  1.25,
+  2.0,
+  -0.75,
+  -1.125,
+  1.25,
+  0.625,
+  0.625,
+  1.875,
+  -1.875,
+  -3.875,
+  2.375,
+  0.25,
+  1.0,
+  0.75,
+  -1.375,
+  -1.5,
+  2.25,
+  0.375,
+  -1.25,
+  3.125,
+  -2.875,
+  0.5,
+  0.25,
+  2.75,
+  -1.0,
+  3.875,
+  -4.125,
+  -4.875,
+  3.25,
+  -2.625,
+  3.25,
+  0.25,
+  -0.75,
+  -3.0,
+  2.625,
+  -3.875,
+  0.875,
+  2.125,
+  -1.75,
+  -0.625,
+  0.875,
+  0.875,
+  0.375,
+  2.875,
+  -3.375,
+  -5.125,
+  4.125,
+  -5.0,
+  4.0,
+  -1.25,
+  0.875,
+  -4.0,
+  3.25,
+  -4.375,
+  2.5,
+  -0.25,
+  -0.25,
+  -1.375,
+  1.25,
+  -1.0,
+  1.0,
+  1.25,
+  -2.375,
+  -3.125,
+  0.625,
+  1.25,
+  -2.625,
+  1.5,
+  -2.75,
+  -0.75,
+  -0.5,
+  2.0,
+  -4.75,
+  2.75,
+  -4.0,
+  0.0,
+  -1.5,
+  3.75,
+  -5.625,
+  4.0,
+  -5.125,
+  -2.75,
+  3.375,
+  0.75,
+  3.0,
+  1.5,
+  -1.0,
+  -1.5,
+  1.875,
+  2.375,
+  2.375,
+  1.875,
+  -1.5,
+  -1.0,
+  1.5,
+  3.0,
+  0.75,
+  3.375,
+  -2.75,
+  -5.125,
+  4.0,
+  -5.625,
+  3.75,
+  -1.5,
+  0.0,
+  -4.0,
+  2.75,
+  -4.75,
+  2.0,
+  -0.5,
+  -0.75,
+  -2.75,
+  1.5,
+  -2.625,
+  1.25,
+  0.625,
+  -3.125,
+  -2.375,
+  1.25,
+  1.0,
+  -1.0,
+  1.25,
+  -1.375,
+  -0.25,
+  -0.25,
+  2.5,
+  -4.375,
+  3.25,
+  -4.0,
+  0.875,
+  -1.25,
+  4.0,
+  -5.0,
+  4.125,
+  -5.125,
+  -3.375,
+  2.875,
+  0.375,
+  0.875,
+  0.875,
+  -0.625,
+  -1.75,
+  2.125,
+  0.875,
+  -3.875,
+  2.625,
+  -2.75,
+  -0.75,
+  0.25,
+  3.25,
+  -2.625,
+  3.25,
+  -4.875,
+  -4.125,
+  3.875,
+  -1.0,
+  2.75,
+  0.125,
+  0.375,
+  -2.875,
+  3.125,
+  -1.375,
+  0.375,
+  2.25,
+  -1.75,
+  -1.5,
+  0.875,
+  1.0,
+  0.25,
+  2.375,
+  -3.875
+ ],
+ "instruct": {
+  "points": {
+   "beta": [
+    -0.1522,
+    1.8695,
+    -1.1204,
+    0.5286,
+    1.3096
+   ],
+   "y": [
+    -1.375,
+    1.875,
+    -0.25,
+    1.625,
+    -0.5,
+    0.375,
+    -1.5,
+    2.125,
+    -0.875,
+    0.5,
+    0.5,
+    -0.125,
+    -0.875,
+    1.5,
+    -0.625,
+    1.75,
+    -0.125,
+    -0.25,
+    -2.0,
+    2.625,
+    -2.5,
+    2.75,
+    -1.0,
+    1.0,
+    -2.25,
+    2.5,
+    -2.75,
+    1.875,
+    -0.375,
+    0.25,
+    -1.125,
+    2.625,
+    -1.0,
+    2.75,
+    -0.25,
+    0.625,
+    -2.375,
+    3.0,
+    -2.875,
+    3.125,
+    -1.75,
+    1.75,
+    -3.0,
+    3.0,
+    -3.25,
+    3.25,
+    -1.75,
+    1.375,
+    -1.25,
+    2.625,
+    -2.125,
+    3.25,
+    -1.25,
+    1.125,
+    0.25,
+    0.125,
+    2.25,
+    -1.0,
+    1.875,
+    -0.75,
+    -0.125,
+    -0.875,
+    2.0,
+    -3.0,
+    2.125,
+    -2.5,
+    1.125,
+    -0.75,
+    2.625,
+    -2.75,
+    2.5,
+    -2.125,
+    -0.5,
+    1.875,
+    1.25,
+    2.375,
+    1.875,
+    0.125,
+    -1.25,
+    1.875,
+    2.375,
+    2.375,
+    1.875,
+    -1.25,
+    0.125,
+    1.875,
+    2.375,
+    1.25,
+    1.875,
+    -0.5,
+    -2.125,
+    2.5,
+    -2.75,
+    2.625,
+    -0.75,
+    1.125,
+    -2.5,
+    2.125,
+    -3.0,
+    2.0,
+    -0.875,
+    -0.125,
+    -0.75,
+    1.875,
+    -1.0,
+    2.25,
+    0.125,
+    0.25,
+    1.125,
+    -1.25,
+    3.25,
+    -2.125,
+    2.625,
+    -1.25,
+    1.375,
+    -1.75,
+    3.25,
+    -3.25,
+    3.0,
+    -3.0,
+    1.75,
+    -1.75,
+    3.125,
+    -2.875,
+    3.0,
+    -2.375,
+    0.625,
+    -0.25,
+    2.75,
+    -1.0,
+    2.625,
+    -1.125,
+    0.25,
+    -0.375,
+    1.875,
+    -2.75,
+    2.5,
+    -2.25,
+    1.0,
+    -1.0,
+    2.75,
+    -2.5,
+    2.625,
+    -2.0,
+    -0.25,
+    -0.125,
+    1.5,
+    -0.625,
+    1.375,
+    -1.0,
+    -0.25,
+    0.375,
+    0.75,
+    -0.875,
+    2.125,
+    -1.625,
+    0.25,
+    -0.625,
+    1.75,
+    -0.25,
+    1.75,
+    -1.5,
+    -5.25,
+    3.5,
+    -2.75,
+    2.0,
+    -0.875,
+    -1.375,
+    -4.375,
+    3.375,
+    -1.75,
+    0.625,
+    1.375,
+    -2.125,
+    -4.625,
+    3.25,
+    -1.25,
+    1.375,
+    -0.625,
+    -2.25,
+    -5.875,
+    3.875,
+    -5.5,
+    3.125,
+    -2.375,
+    -0.25,
+    -5.0,
+    3.5,
+    -3.625,
+    2.375,
+    -0.125,
+    -1.375,
+    -5.0,
+    3.5,
+    -2.625,
+    2.75,
+    -1.625,
+    -1.125,
+    -5.75,
+    4.125,
+    -5.625,
+    3.625,
+    -2.5,
+    1.0,
+    -5.25,
+    4.0,
+    -4.5,
+    3.875,
+    -0.625,
+    0.125,
+    -5.375,
+    3.875,
+    -3.75,
+    3.375,
+    -2.5,
+    0.25,
+    -1.75,
+    0.5,
+    1.375,
+    -2.5,
+    2.25,
+    -3.375,
+    -1.875,
+    -0.375,
+    2.125,
+    -4.625,
+    2.375,
+    -4.25,
+    -1.125,
+    -0.25,
+    2.5,
+    -4.5,
+    2.75,
+    -4.0,
+    -2.25,
+    2.5,
+    0.75,
+    2.5,
+    2.0,
+    -2.25,
+    -2.75,
+    2.125,
+    2.875,
+    2.875,
+    2.125,
+    -2.75,
+    -2.25,
+    2.0,
+    2.5,
+    0.75,
+    2.5,
+    -2.25,
+    -4.0,
+    2.75,
+    -4.5,
+    2.5,
+    -0.25,
+    -1.125,
+    -4.25,
+    2.375,
+    -4.625,
+    2.125,
+    -0.375,
+    -1.875,
+    -3.375,
+    2.25,
+    -2.5,
+    1.375,
+    0.5,
+    -1.75,
+    0.25,
+    -2.5,
+    3.375,
+    -3.75,
+    3.875,
+    -5.375,
+    0.125,
+    -0.625,
+    3.875,
+    -4.5,
+    4.0,
+    -5.25,
+    1.0,
+    -2.5,
+    3.625,
+    -5.625,
+    4.125,
+    -5.75,
+    -1.125,
+    -1.625,
+    2.75,
+    -2.625,
+    3.5,
+    -5.0,
+    -1.375,
+    -0.125,
+    2.375,
+    -3.625,
+    3.5,
+    -5.0,
+    -0.25,
+    -2.375,
+    3.125,
+    -5.5,
+    3.875,
+    -5.875,
+    -2.25,
+    -0.625,
+    1.375,
+    -1.25,
+    3.25,
+    -4.625,
+    -2.125,
+    1.375,
+    0.625,
+    -1.875,
+    3.25,
+    -4.125,
+    -1.375,
+    -0.875,
+    2.0,
+    -2.75,
+    3.5,
+    -5.25,
+    -2.125,
+    1.75,
+    -1.375,
+    1.125,
+    -0.5,
+    -0.25,
+    -1.75,
+    2.25,
+    -0.125,
+    -0.25,
+    1.125,
+    -0.75,
+    -1.25,
+    1.125,
+    -0.625,
+    0.625,
+    0.125,
+    -1.375,
+    -3.0,
+    2.625,
+    -3.5,
+    2.5,
+    -1.625,
+    0.375,
+    -2.5,
+    2.5,
+    -2.5,
+    1.375,
+    -0.25,
+    0.0,
+    -1.75,
+    1.875,
+    -1.875,
+    2.125,
+    -0.875,
+    -0.375,
+    -3.5,
+    2.75,
+    -4.0,
+    2.75,
+    -2.125,
+    1.125,
+    -3.5,
+    3.0,
+    -3.5,
+    2.875,
+    -1.5,
+    1.25,
+    -2.0,
+    2.125,
+    -2.75,
+    2.5,
+    -1.25,
+    0.125,
+    -0.5,
+    0.375,
+    1.625,
+    -1.5,
+    1.625,
+    -1.125,
+    -0.5,
+    -0.5,
+    1.625,
+    -3.75,
+    2.0,
+    -2.875,
+    0.75,
+    -0.875,
+    2.25,
+    -3.5,
+    2.25,
+    -2.75,
+    -1.5,
+    1.75,
+    1.375,
+    2.5,
+    1.5,
+    -0.875,
+    -1.75,
+    1.625,
+    2.125,
+    2.125,
+    1.625,
+    -1.75,
+    -0.875,
+    1.5,
+    2.5,
+    1.375,
+    1.75,
+    -1.5,
+    -2.75,
+    2.25,
+    -3.5,
+    2.25,
+    -0.875,
+    0.75,
+    -2.875,
+    2.0,
+    -3.75,
+    1.625,
+    -0.5,
+    -0.5,
+    -1.125,
+    1.625,
+    -1.5,
+    1.625,
+    0.375,
+    -0.5,
+    0.125,
+    -1.25,
+    2.5,
+    -2.75,
+    2.125,
+    -2.0,
+    1.25,
+    -1.5,
+    2.875,
+    -3.5,
+    3.0,
+    -3.5,
+    1.125,
+    -2.125,
+    2.75,
+    -4.0,
+    2.75,
+    -3.5,
+    -0.375,
+    -0.875,
+    2.125,
+    -1.875,
+    1.875,
+    -1.75,
+    0.125,
+    -0.375,
+    1.375,
+    -2.5,
+    2.5,
+    -2.5,
+    0.375,
+    -1.625,
+    2.5,
+    -3.5,
+    2.625,
+    -3.0,
+    -1.375,
+    0.125,
+    0.625,
+    -0.625,
+    1.0,
+    -1.0,
+    -0.75,
+    1.125,
+    -0.25,
+    -0.125,
+    2.25,
+    -1.75,
+    -0.25,
+    -0.5,
+    1.125,
+    -1.25,
+    1.625,
+    -2.375,
+    -3.0,
+    2.875,
+    -1.0,
+    1.875,
+    -0.625,
+    -0.125,
+    -3.0,
+    2.5,
+    -1.125,
+    0.0,
+    0.25,
+    -1.25,
+    -0.875,
+    1.375,
+    0.125,
+    0.25,
+    1.0,
+    -2.125,
+    -3.75,
+    3.25,
+    -3.875,
+    3.375,
+    -1.375,
+    0.75,
+    -3.375,
+    2.75,
+    -4.25,
+    1.75,
+    -0.75,
+    -0.125,
+    -1.375,
+    1.875,
+    -1.125,
+    1.375,
+    0.5,
+    -1.0,
+    -4.5,
+    4.125,
+    -4.75,
+    3.875,
+    -2.5,
+    1.875,
+    -4.375,
+    3.375,
+    -4.625,
+    3.25,
+    -2.25,
+    0.875,
+    -1.5,
+    2.375,
+    -2.125,
+    2.125,
+    0.0,
+    -0.25,
+    -1.375,
+    1.125,
+    1.625,
+    -1.125,
+    1.625,
+    -1.25,
+    -0.625,
+    -0.25,
+    1.875,
+    -4.25,
+    2.25,
+    -3.0,
+    0.75,
+    -0.75,
+    2.625,
+    -3.875,
+    3.25,
+    -3.375,
+    -2.125,
+    2.625,
+    1.0,
+    2.5,
+    1.375,
+    -0.625,
+    -1.75,
+    1.625,
+    2.5,
+    2.5,
+    1.625,
+    -1.75,
+    -0.625,
+    1.375,
+    2.5,
+    1.0,
+    2.625,
+    -2.125,
+    -3.375,
+    3.25,
+    -3.875,
+    2.625,
+    -0.75,
+    0.75,
+    -3.0,
+    2.25,
+    -4.25,
+    1.875,
+    -0.25,
+    -0.625,
+    -1.25,
+    1.625,
+    -1.125,
+    1.625,
+    1.125,
+    -1.375,
+    -0.25,
+    0.0,
+    2.125,
+    -2.125,
+    2.375,
+    -1.5,
+    0.875,
+    -2.25,
+    3.25,
+    -4.625,
+    3.375,
+    -4.375,
+    1.875,
+    -2.5,
+    3.875,
+    -4.75,
+    4.125,
+    -4.5,
+    -1.0,
+    0.5,
+    1.375,
+    -1.125,
+    1.875,
+    -1.375,
+    -0.125,
+    -0.75,
+    1.75,
+    -4.25,
+    3.0,
+    -3.5,
+    0.75,
+    -1.375,
+    3.375,
+    -3.875,
+    3.25,
+    -3.75,
+    -2.125,
+    1.0,
+    0.25,
+    0.125,
+    1.625,
+    -0.875,
+    -1.375,
+    0.25,
+    0.0,
+    -1.125,
+    2.375,
+    -3.0,
+    0.0,
+    -0.625,
+    1.875,
+    -1.0,
+    2.875,
+    -3.0
+   ]
+  },
+  "ctl_quantity": {
+   "beta": [
+    -0.5141,
+    1.1913,
+    -1.0266,
+    0.9832,
+    1.4552
+   ],
+   "y": [
+    -1.5,
+    1.375,
+    -0.75,
+    1.125,
+    0.25,
+    0.0,
+    -0.625,
+    1.75,
+    -1.0,
+    0.25,
+    1.375,
+    -0.625,
+    0.0,
+    0.625,
+    0.25,
+    0.125,
+    1.25,
+    -1.5,
+    -2.625,
+    1.875,
+    -2.625,
+    1.875,
+    -0.25,
+    0.25,
+    -1.375,
+    2.125,
+    -2.5,
+    1.125,
+    1.25,
+    -0.25,
+    -0.125,
+    1.0,
+    -0.25,
+    0.75,
+    1.125,
+    -1.125,
+    -3.25,
+    2.0,
+    -3.625,
+    2.25,
+    -2.125,
+    0.875,
+    -2.25,
+    2.25,
+    -2.25,
+    2.25,
+    -0.75,
+    0.25,
+    -0.875,
+    1.25,
+    -1.375,
+    1.625,
+    -0.375,
+    -0.375,
+    -0.75,
+    -0.5,
+    1.75,
+    -1.625,
+    1.375,
+    -1.5,
+    0.125,
+    -0.5,
+    2.125,
+    -2.75,
+    2.0,
+    -2.125,
+    0.75,
+    -1.375,
+    1.875,
+    -3.375,
+    1.875,
+    -3.0,
+    -1.625,
+    2.125,
+    1.75,
+    3.25,
+    1.625,
+    -0.125,
+    -1.125,
+    2.5,
+    2.125,
+    2.125,
+    2.5,
+    -1.125,
+    -0.125,
+    1.625,
+    3.25,
+    1.75,
+    2.125,
+    -1.625,
+    -3.0,
+    1.875,
+    -3.375,
+    1.875,
+    -1.375,
+    0.75,
+    -2.125,
+    2.0,
+    -2.75,
+    2.125,
+    -0.5,
+    0.125,
+    -1.5,
+    1.375,
+    -1.625,
+    1.75,
+    -0.5,
+    -0.75,
+    -0.375,
+    -0.375,
+    1.625,
+    -1.375,
+    1.25,
+    -0.875,
+    0.25,
+    -0.75,
+    2.25,
+    -2.25,
+    2.25,
+    -2.25,
+    0.875,
+    -2.125,
+    2.25,
+    -3.625,
+    2.0,
+    -3.25,
+    -1.125,
+    1.125,
+    0.75,
+    -0.25,
+    1.0,
+    -0.125,
+    -0.25,
+    1.25,
+    1.125,
+    -2.5,
+    2.125,
+    -1.375,
+    0.25,
+    -0.25,
+    1.875,
+    -2.625,
+    1.875,
+    -2.625,
+    -1.5,
+    1.25,
+    0.125,
+    0.375,
+    0.75,
+    0.0,
+    -0.625,
+    1.375,
+    0.25,
+    -1.0,
+    1.75,
+    -0.625,
+    0.125,
+    0.25,
+    1.0,
+    -0.75,
+    1.375,
+    -1.5,
+    -5.25,
+    3.125,
+    -3.5,
+    1.75,
+    -0.375,
+    -2.0,
+    -3.625,
+    2.875,
+    -2.625,
+    0.375,
+    1.75,
+    -2.625,
+    -3.875,
+    2.25,
+    -0.625,
+    -0.125,
+    1.0,
+    -3.75,
+    -5.875,
+    3.25,
+    -5.75,
+    2.875,
+    -1.25,
+    -1.625,
+    -4.75,
+    2.875,
+    -4.375,
+    2.0,
+    0.875,
+    -2.5,
+    -4.0,
+    2.125,
+    -2.25,
+    0.75,
+    0.375,
+    -3.625,
+    -5.75,
+    3.375,
+    -5.875,
+    2.75,
+    -2.375,
+    -0.375,
+    -5.0,
+    3.0,
+    -4.5,
+    2.75,
+    -0.25,
+    -1.625,
+    -4.5,
+    2.125,
+    -3.75,
+    1.375,
+    -1.0,
+    -2.75,
+    -3.5,
+    0.375,
+    0.75,
+    -2.75,
+    1.375,
+    -3.5,
+    -2.625,
+    0.0,
+    2.125,
+    -4.125,
+    2.25,
+    -4.375,
+    -1.75,
+    -0.75,
+    2.375,
+    -5.25,
+    2.375,
+    -4.875,
+    -3.875,
+    3.125,
+    1.25,
+    4.0,
+    2.0,
+    -2.75,
+    -3.0,
+    2.625,
+    2.75,
+    2.75,
+    2.625,
+    -3.0,
+    -2.75,
+    2.0,
+    4.0,
+    1.25,
+    3.125,
+    -3.875,
+    -4.875,
+    2.375,
+    -5.25,
+    2.375,
+    -0.75,
+    -1.75,
+    -4.375,
+    2.25,
+    -4.125,
+    2.125,
+    0.0,
+    -2.625,
+    -3.5,
+    1.375,
+    -2.75,
+    0.75,
+    0.375,
+    -3.5,
+    -2.75,
+    -1.0,
+    1.375,
+    -3.75,
+    2.125,
+    -4.5,
+    -1.625,
+    -0.25,
+    2.75,
+    -4.5,
+    3.0,
+    -5.0,
+    -0.375,
+    -2.375,
+    2.75,
+    -5.875,
+    3.375,
+    -5.75,
+    -3.625,
+    0.375,
+    0.75,
+    -2.25,
+    2.125,
+    -4.0,
+    -2.5,
+    0.875,
+    2.0,
+    -4.375,
+    2.875,
+    -4.75,
+    -1.625,
+    -1.25,
+    2.875,
+    -5.75,
+    3.25,
+    -5.875,
+    -3.75,
+    1.0,
+    -0.125,
+    -0.625,
+    2.25,
+    -3.875,
+    -2.625,
+    1.75,
+    0.625,
+    -2.875,
+    2.875,
+    -3.75,
+    -2.0,
+    -0.375,
+    1.75,
+    -3.5,
+    3.125,
+    -5.25,
+    -2.5,
+    1.25,
+    -1.875,
+    0.625,
+    -0.375,
+    -0.75,
+    -0.875,
+    1.5,
+    -1.125,
+    -0.25,
+    1.375,
+    -1.25,
+    -0.25,
+    0.125,
+    0.375,
+    -0.875,
+    1.125,
+    -2.375,
+    -3.25,
+    1.75,
+    -3.875,
+    1.75,
+    -1.125,
+    -0.375,
+    -1.875,
+    1.75,
+    -3.0,
+    0.875,
+    0.875,
+    -1.0,
+    -0.625,
+    0.375,
+    -0.5,
+    -0.125,
+    0.625,
+    -2.125,
+    -3.75,
+    1.875,
+    -4.375,
+    2.125,
+    -2.875,
+    0.25,
+    -3.0,
+    1.75,
+    -3.25,
+    1.75,
+    -1.375,
+    -0.125,
+    -1.625,
+    0.375,
+    -1.875,
+    0.375,
+    -1.125,
+    -1.5,
+    -1.5,
+    -0.375,
+    0.375,
+    -2.125,
+    0.5,
+    -1.875,
+    -0.625,
+    -0.875,
+    1.5,
+    -3.375,
+    1.75,
+    -2.875,
+    0.0,
+    -1.75,
+    1.625,
+    -4.25,
+    1.875,
+    -3.375,
+    -2.125,
+    1.875,
+    1.25,
+    3.125,
+    1.25,
+    -1.0,
+    -1.625,
+    2.125,
+    1.875,
+    1.875,
+    2.125,
+    -1.625,
+    -1.0,
+    1.25,
+    3.125,
+    1.25,
+    1.875,
+    -2.125,
+    -3.375,
+    1.875,
+    -4.25,
+    1.625,
+    -1.75,
+    0.0,
+    -2.875,
+    1.75,
+    -3.375,
+    1.5,
+    -0.875,
+    -0.625,
+    -1.875,
+    0.5,
+    -2.125,
+    0.375,
+    -0.375,
+    -1.5,
+    -1.5,
+    -1.125,
+    0.375,
+    -1.875,
+    0.375,
+    -1.625,
+    -0.125,
+    -1.375,
+    1.75,
+    -3.25,
+    1.75,
+    -3.0,
+    0.25,
+    -2.875,
+    2.125,
+    -4.375,
+    1.875,
+    -3.75,
+    -2.125,
+    0.625,
+    -0.125,
+    -0.5,
+    0.375,
+    -0.625,
+    -1.0,
+    0.625,
+    0.875,
+    -3.0,
+    1.75,
+    -1.875,
+    -0.375,
+    -1.125,
+    1.75,
+    -3.875,
+    1.75,
+    -3.25,
+    -2.375,
+    1.125,
+    -0.875,
+    0.375,
+    0.125,
+    -0.375,
+    -1.25,
+    1.375,
+    -0.25,
+    -1.125,
+    1.5,
+    -0.875,
+    -0.75,
+    -0.375,
+    0.625,
+    -2.0,
+    1.375,
+    -2.5,
+    -3.875,
+    2.25,
+    -2.375,
+    0.875,
+    -0.875,
+    -0.375,
+    -2.125,
+    2.25,
+    -2.875,
+    -0.375,
+    1.25,
+    -1.75,
+    0.125,
+    -0.125,
+    0.875,
+    -1.5,
+    1.875,
+    -3.375,
+    -4.625,
+    2.875,
+    -5.625,
+    2.125,
+    -1.5,
+    0.125,
+    -3.125,
+    2.625,
+    -5.25,
+    1.0,
+    0.5,
+    -1.0,
+    -0.25,
+    0.25,
+    -0.25,
+    -0.875,
+    1.625,
+    -3.125,
+    -5.125,
+    3.25,
+    -6.125,
+    2.625,
+    -3.125,
+    1.125,
+    -3.875,
+    2.625,
+    -4.75,
+    2.5,
+    -1.375,
+    0.125,
+    -1.0,
+    0.375,
+    -1.75,
+    0.0,
+    0.625,
+    -2.375,
+    -2.875,
+    0.125,
+    0.0,
+    -2.625,
+    0.25,
+    -1.75,
+    -0.875,
+    -0.625,
+    1.75,
+    -4.375,
+    2.25,
+    -3.25,
+    0.5,
+    -2.125,
+    2.0,
+    -5.5,
+    2.5,
+    -4.75,
+    -3.25,
+    2.75,
+    0.625,
+    3.375,
+    1.0,
+    -0.75,
+    -2.25,
+    2.375,
+    2.25,
+    2.25,
+    2.375,
+    -2.25,
+    -0.75,
+    1.0,
+    3.375,
+    0.625,
+    2.75,
+    -3.25,
+    -4.75,
+    2.5,
+    -5.5,
+    2.0,
+    -2.125,
+    0.5,
+    -3.25,
+    2.25,
+    -4.375,
+    1.75,
+    -0.625,
+    -0.875,
+    -1.75,
+    0.25,
+    -2.625,
+    0.0,
+    0.125,
+    -2.875,
+    -2.375,
+    0.625,
+    0.0,
+    -1.75,
+    0.375,
+    -1.0,
+    0.125,
+    -1.375,
+    2.5,
+    -4.75,
+    2.625,
+    -3.875,
+    1.125,
+    -3.125,
+    2.625,
+    -6.125,
+    3.25,
+    -5.125,
+    -3.125,
+    1.625,
+    -0.875,
+    -0.25,
+    0.25,
+    -0.25,
+    -1.0,
+    0.5,
+    1.0,
+    -5.25,
+    2.5,
+    -3.125,
+    0.125,
+    -1.5,
+    2.125,
+    -5.625,
+    2.875,
+    -4.625,
+    -3.375,
+    1.875,
+    -1.5,
+    0.875,
+    -0.125,
+    0.125,
+    -1.75,
+    1.25,
+    -0.5,
+    -2.625,
+    2.25,
+    -2.125,
+    -0.375,
+    -1.0,
+    0.875,
+    -2.375,
+    2.25,
+    -3.875
+   ]
+  },
+  "ctl_value": {
+   "beta": [
+    -0.7091,
+    1.6412,
+    -1.6427,
+    0.7772,
+    1.4002
+   ],
+   "y": [
+    -2.0,
+    1.0,
+    0.125,
+    -0.125,
+    -0.625,
+    -0.375,
+    -1.25,
+    1.625,
+    0.25,
+    -0.875,
+    0.875,
+    -0.875,
+    -0.5,
+    0.75,
+    0.375,
+    -0.25,
+    0.25,
+    -1.5,
+    -2.75,
+    2.25,
+    -2.75,
+    1.75,
+    -1.625,
+    0.375,
+    -2.5,
+    2.375,
+    -2.25,
+    1.0,
+    -0.5,
+    -0.125,
+    -1.0,
+    1.625,
+    -0.5,
+    1.375,
+    -0.25,
+    -0.5,
+    -3.375,
+    3.0,
+    -3.875,
+    3.0,
+    -2.875,
+    1.25,
+    -3.375,
+    2.875,
+    -3.625,
+    3.25,
+    -2.625,
+    0.875,
+    -1.875,
+    2.25,
+    -2.375,
+    2.625,
+    -1.75,
+    0.5,
+    -0.375,
+    -1.25,
+    2.625,
+    -3.0,
+    1.875,
+    -2.125,
+    -0.125,
+    -1.5,
+    2.625,
+    -4.0,
+    2.375,
+    -3.125,
+    0.625,
+    -2.0,
+    3.125,
+    -4.125,
+    2.375,
+    -3.375,
+    -1.25,
+    1.875,
+    1.0,
+    2.625,
+    1.375,
+    -0.375,
+    -1.375,
+    2.125,
+    2.25,
+    2.25,
+    2.125,
+    -1.375,
+    -0.375,
+    1.375,
+    2.625,
+    1.0,
+    1.875,
+    -1.25,
+    -3.375,
+    2.375,
+    -4.125,
+    3.125,
+    -2.0,
+    0.625,
+    -3.125,
+    2.375,
+    -4.0,
+    2.625,
+    -1.5,
+    -0.125,
+    -2.125,
+    1.875,
+    -3.0,
+    2.625,
+    -1.25,
+    -0.375,
+    0.5,
+    -1.75,
+    2.625,
+    -2.375,
+    2.25,
+    -1.875,
+    0.875,
+    -2.625,
+    3.25,
+    -3.625,
+    2.875,
+    -3.375,
+    1.25,
+    -2.875,
+    3.0,
+    -3.875,
+    3.0,
+    -3.375,
+    -0.5,
+    -0.25,
+    1.375,
+    -0.5,
+    1.625,
+    -1.0,
+    -0.125,
+    -0.5,
+    1.0,
+    -2.25,
+    2.375,
+    -2.5,
+    0.375,
+    -1.625,
+    1.75,
+    -2.75,
+    2.25,
+    -2.75,
+    -1.5,
+    0.25,
+    -0.25,
+    0.375,
+    0.875,
+    -0.75,
+    -0.875,
+    0.875,
+    -0.75,
+    0.0,
+    1.75,
+    -1.125,
+    -0.375,
+    -0.625,
+    -0.125,
+    0.0,
+    1.0,
+    -2.0,
+    -5.75,
+    2.625,
+    -2.625,
+    0.625,
+    -1.25,
+    -2.375,
+    -4.25,
+    3.25,
+    -0.875,
+    -0.75,
+    1.75,
+    -3.25,
+    -4.375,
+    2.0,
+    -0.625,
+    -0.875,
+    -0.125,
+    -3.875,
+    -6.125,
+    3.625,
+    -6.125,
+    2.625,
+    -3.25,
+    -1.0,
+    -5.125,
+    3.5,
+    -3.75,
+    1.75,
+    -0.125,
+    -2.125,
+    -5.0,
+    2.625,
+    -2.875,
+    1.0,
+    -1.75,
+    -3.0,
+    -6.5,
+    4.0,
+    -6.75,
+    3.75,
+    -4.25,
+    0.5,
+    -6.125,
+    4.0,
+    -5.75,
+    4.0,
+    -2.0,
+    -0.75,
+    -5.625,
+    3.25,
+    -5.0,
+    2.625,
+    -3.125,
+    -1.125,
+    -2.875,
+    -0.5,
+    1.875,
+    -4.375,
+    1.875,
+    -4.0,
+    -1.875,
+    -1.0,
+    3.125,
+    -5.75,
+    2.875,
+    -5.25,
+    -1.125,
+    -2.125,
+    3.125,
+    -6.25,
+    3.0,
+    -5.375,
+    -3.0,
+    2.875,
+    0.25,
+    3.0,
+    1.625,
+    -2.125,
+    -2.5,
+    2.375,
+    2.5,
+    2.5,
+    2.375,
+    -2.5,
+    -2.125,
+    1.625,
+    3.0,
+    0.25,
+    2.875,
+    -3.0,
+    -5.375,
+    3.0,
+    -6.25,
+    3.125,
+    -2.125,
+    -1.125,
+    -5.25,
+    2.875,
+    -5.75,
+    3.125,
+    -1.0,
+    -1.875,
+    -4.0,
+    1.875,
+    -4.375,
+    1.875,
+    -0.5,
+    -2.875,
+    -1.125,
+    -3.125,
+    2.625,
+    -5.0,
+    3.25,
+    -5.625,
+    -0.75,
+    -2.0,
+    4.0,
+    -5.75,
+    4.0,
+    -6.125,
+    0.5,
+    -4.25,
+    3.75,
+    -6.75,
+    4.0,
+    -6.5,
+    -3.0,
+    -1.75,
+    1.0,
+    -2.875,
+    2.625,
+    -5.0,
+    -2.125,
+    -0.125,
+    1.75,
+    -3.75,
+    3.5,
+    -5.125,
+    -1.0,
+    -3.25,
+    2.625,
+    -6.125,
+    3.625,
+    -6.125,
+    -3.875,
+    -0.125,
+    -0.875,
+    -0.625,
+    2.0,
+    -4.375,
+    -3.25,
+    1.75,
+    -0.75,
+    -0.75,
+    3.25,
+    -4.375,
+    -2.375,
+    -1.25,
+    0.625,
+    -2.625,
+    2.625,
+    -5.75,
+    -2.75,
+    1.375,
+    -1.0,
+    -0.125,
+    -1.0,
+    -1.0,
+    -1.5,
+    1.875,
+    0.75,
+    -1.125,
+    1.375,
+    -1.625,
+    -1.5,
+    0.125,
+    0.25,
+    -1.375,
+    0.25,
+    -2.5,
+    -3.75,
+    2.0,
+    -4.25,
+    1.5,
+    -2.375,
+    -0.25,
+    -2.75,
+    2.125,
+    -2.5,
+    0.5,
+    -0.5,
+    -0.75,
+    -2.0,
+    1.25,
+    -1.125,
+    0.25,
+    -1.125,
+    -1.625,
+    -4.5,
+    2.875,
+    -5.125,
+    2.75,
+    -3.75,
+    1.0,
+    -4.0,
+    2.75,
+    -3.875,
+    2.75,
+    -2.875,
+    0.625,
+    -2.625,
+    1.75,
+    -3.125,
+    1.75,
+    -2.125,
+    -0.625,
+    -1.25,
+    -1.0,
+    1.75,
+    -3.375,
+    1.25,
+    -2.375,
+    -0.75,
+    -1.5,
+    2.25,
+    -4.5,
+    2.125,
+    -3.5,
+    0.375,
+    -2.625,
+    2.625,
+    -5.0,
+    2.5,
+    -3.875,
+    -1.875,
+    1.625,
+    1.25,
+    3.25,
+    1.125,
+    -0.875,
+    -1.625,
+    1.875,
+    2.25,
+    2.25,
+    1.875,
+    -1.625,
+    -0.875,
+    1.125,
+    3.25,
+    1.25,
+    1.625,
+    -1.875,
+    -3.875,
+    2.5,
+    -5.0,
+    2.625,
+    -2.625,
+    0.375,
+    -3.5,
+    2.125,
+    -4.5,
+    2.25,
+    -1.5,
+    -0.75,
+    -2.375,
+    1.25,
+    -3.375,
+    1.75,
+    -1.0,
+    -1.25,
+    -0.625,
+    -2.125,
+    1.75,
+    -3.125,
+    1.75,
+    -2.625,
+    0.625,
+    -2.875,
+    2.75,
+    -3.875,
+    2.75,
+    -4.0,
+    1.0,
+    -3.75,
+    2.75,
+    -5.125,
+    2.875,
+    -4.5,
+    -1.625,
+    -1.125,
+    0.25,
+    -1.125,
+    1.25,
+    -2.0,
+    -0.75,
+    -0.5,
+    0.5,
+    -2.5,
+    2.125,
+    -2.75,
+    -0.25,
+    -2.375,
+    1.5,
+    -4.25,
+    2.0,
+    -3.75,
+    -2.5,
+    0.25,
+    -1.375,
+    0.25,
+    0.125,
+    -1.5,
+    -1.625,
+    1.375,
+    -1.125,
+    0.75,
+    1.875,
+    -1.5,
+    -1.0,
+    -1.0,
+    0.0,
+    -1.125,
+    1.25,
+    -2.75,
+    -4.125,
+    1.875,
+    -1.125,
+    0.375,
+    -0.875,
+    -1.25,
+    -3.5,
+    2.125,
+    -0.625,
+    -1.5,
+    0.5,
+    -2.625,
+    -1.25,
+    -0.125,
+    0.625,
+    -1.75,
+    0.75,
+    -3.75,
+    -4.75,
+    2.75,
+    -4.75,
+    2.25,
+    -2.125,
+    -0.375,
+    -4.0,
+    2.5,
+    -4.25,
+    0.375,
+    -1.125,
+    -1.25,
+    -1.625,
+    0.75,
+    -0.875,
+    -0.125,
+    -0.125,
+    -2.875,
+    -5.625,
+    3.75,
+    -6.0,
+    3.875,
+    -4.25,
+    1.25,
+    -5.5,
+    3.5,
+    -5.5,
+    3.0,
+    -3.75,
+    0.0,
+    -2.625,
+    1.375,
+    -2.875,
+    1.625,
+    -1.0,
+    -1.625,
+    -2.5,
+    -0.5,
+    1.5,
+    -3.625,
+    0.75,
+    -2.625,
+    -1.0,
+    -1.375,
+    2.125,
+    -5.75,
+    2.375,
+    -4.5,
+    0.25,
+    -2.75,
+    3.125,
+    -6.0,
+    2.75,
+    -5.0,
+    -2.75,
+    2.125,
+    0.875,
+    2.875,
+    1.0,
+    -0.875,
+    -2.0,
+    1.75,
+    2.375,
+    2.375,
+    1.75,
+    -2.0,
+    -0.875,
+    1.0,
+    2.875,
+    0.875,
+    2.125,
+    -2.75,
+    -5.0,
+    2.75,
+    -6.0,
+    3.125,
+    -2.75,
+    0.25,
+    -4.5,
+    2.375,
+    -5.75,
+    2.125,
+    -1.375,
+    -1.0,
+    -2.625,
+    0.75,
+    -3.625,
+    1.5,
+    -0.5,
+    -2.5,
+    -1.625,
+    -1.0,
+    1.625,
+    -2.875,
+    1.375,
+    -2.625,
+    0.0,
+    -3.75,
+    3.0,
+    -5.5,
+    3.5,
+    -5.5,
+    1.25,
+    -4.25,
+    3.875,
+    -6.0,
+    3.75,
+    -5.625,
+    -2.875,
+    -0.125,
+    -0.125,
+    -0.875,
+    0.75,
+    -1.625,
+    -1.25,
+    -1.125,
+    0.375,
+    -4.25,
+    2.625,
+    -4.0,
+    -0.375,
+    -2.125,
+    2.25,
+    -4.75,
+    2.75,
+    -4.75,
+    -3.75,
+    0.75,
+    -1.75,
+    0.625,
+    -0.125,
+    -1.25,
+    -2.625,
+    0.5,
+    -1.5,
+    -0.875,
+    2.0,
+    -3.375,
+    -1.125,
+    -1.125,
+    0.375,
+    -1.125,
+    1.875,
+    -4.125
+   ]
+  }
+ },
+ "dirs": {
+  "points": {
+   "th": [
+    0.7172,
+    0.2753,
+    -0.4822,
+    0.1055
+   ],
+   "gain": -0.01904,
+   "resid": [
+    0.7293,
+    0.2516,
+    -0.4653,
+    0.1409
+   ],
+   "shift": -0.5503,
+   "linear": {
+    "th": [
+     0.8004,
+     0.2959,
+     -0.5533,
+     0.127
+    ],
+    "gain": -0.02424,
+    "resid": [
+     0.8161,
+     0.2634,
+     -0.5293,
+     0.1751
+    ],
+    "shift": -0.4425
+   },
+   "r_dy_linear": 0.9939
+  },
+  "ctl_quantity": {
+   "th": [
+    0.2907,
+    0.184,
+    0.1037,
+    -0.0299
+   ],
+   "gain": -0.00244,
+   "resid": [
+    0.2921,
+    0.1809,
+    0.106,
+    -0.0253
+   ],
+   "shift": 0.2648,
+   "linear": {
+    "th": [
+     0.2872,
+     0.2305,
+     0.0851,
+     -0.0711
+    ],
+    "gain": -0.02515,
+    "resid": [
+     0.3035,
+     0.1968,
+     0.11,
+     -0.0212
+    ],
+    "shift": 0.5198
+   },
+   "r_dy_linear": 0.9651
+  },
+  "ctl_value": {
+   "th": [
+    0.434,
+    -0.1315,
+    0.101,
+    0.3835
+   ],
+   "gain": 0.19377,
+   "resid": [
+    0.3053,
+    0.1157,
+    -0.0825,
+    0.012
+   ],
+   "shift": 0.3775,
+   "linear": {
+    "th": [
+     0.4285,
+     -0.1171,
+     0.0565,
+     0.3664
+    ],
+    "gain": 0.17069,
+    "resid": [
+     0.3177,
+     0.1118,
+     -0.1125,
+     0.0278
+    ],
+    "shift": 0.5185
+   },
+   "r_dy_linear": 0.9843
+  },
+  "eA:admiration": {
+   "th": [
+    0.1541,
+    -0.0771,
+    0.1017,
+    0.0974
+   ],
+   "gain": 0.07364,
+   "resid": [
+    0.1084,
+    0.0156,
+    0.0314,
+    -0.0412
+   ],
+   "shift": -0.165,
+   "linear": {
+    "th": [
+     0.1893,
+     -0.1228,
+     0.1491,
+     0.1744
+    ],
+    "gain": 0.10946,
+    "resid": [
+     0.1183,
+     0.024,
+     0.0407,
+     -0.0428
+    ],
+    "shift": -0.2496
+   },
+   "r_dy_linear": 0.9353
+  },
+  "eA:amusement": {
+   "th": [
+    0.0259,
+    -0.1707,
+    0.1467,
+    0.2193
+   ],
+   "gain": 0.1177,
+   "resid": [
+    -0.0484,
+    -0.0156,
+    0.0325,
+    -0.011
+   ],
+   "shift": -0.7403,
+   "linear": {
+    "th": [
+     0.0538,
+     -0.1962,
+     0.1988,
+     0.273
+    ],
+    "gain": 0.14523,
+    "resid": [
+     -0.0405,
+     -0.0014,
+     0.055,
+     -0.0152
+    ],
+    "shift": -0.6594
+   },
+   "r_dy_linear": 0.9308
+  },
+  "eA:anger": {
+   "th": [
+    0.0422,
+    0.0152,
+    -0.025,
+    0.0143
+   ],
+   "gain": 0.00154,
+   "resid": [
+    0.0413,
+    0.0172,
+    -0.0265,
+    0.0113
+   ],
+   "shift": -0.0503,
+   "linear": {
+    "th": [
+     0.0412,
+     0.0052,
+     -0.0369,
+     0.0042
+    ],
+    "gain": -0.00117,
+    "resid": [
+     0.042,
+     0.0036,
+     -0.0358,
+     0.0065
+    ],
+    "shift": -0.1764
+   },
+   "r_dy_linear": 0.9182
+  },
+  "eA:annoyance": {
+   "th": [
+    -0.116,
+    0.0877,
+    -0.172,
+    -0.1769
+   ],
+   "gain": -0.10044,
+   "resid": [
+    -0.0511,
+    -0.046,
+    -0.0714,
+    0.0219
+   ],
+   "shift": -0.2853,
+   "linear": {
+    "th": [
+     -0.0914,
+     0.0349,
+     -0.1518,
+     -0.1011
+    ],
+    "gain": -0.06404,
+    "resid": [
+     -0.0499,
+     -0.0509,
+     -0.0884,
+     0.026
+    ],
+    "shift": -0.4685
+   },
+   "r_dy_linear": 0.905
+  },
+  "eA:approval": {
+   "th": [
+    0.0621,
+    -0.013,
+    -0.0347,
+    -0.0263
+   ],
+   "gain": -0.00404,
+   "resid": [
+    0.0647,
+    -0.0184,
+    -0.0307,
+    -0.0183
+   ],
+   "shift": 0.3587,
+   "linear": {
+    "th": [
+     0.0524,
+     0.0133,
+     -0.063,
+     -0.0663
+    ],
+    "gain": -0.02492,
+    "resid": [
+     0.0685,
+     -0.0201,
+     -0.0383,
+     -0.0169
+    ],
+    "shift": 0.5026
+   },
+   "r_dy_linear": 0.9137
+  },
+  "eA:caring": {
+   "th": [
+    0.055,
+    0.0363,
+    0.0132,
+    0.0317
+   ],
+   "gain": 0.00922,
+   "resid": [
+    0.049,
+    0.0483,
+    0.0043,
+    0.014
+   ],
+   "shift": 0.3764,
+   "linear": {
+    "th": [
+     0.0991,
+     -0.0106,
+     0.0759,
+     0.1101
+    ],
+    "gain": 0.05214,
+    "resid": [
+     0.0652,
+     0.0593,
+     0.0242,
+     0.0066
+    ],
+    "shift": 0.4156
+   },
+   "r_dy_linear": 0.9174
+  },
+  "eA:confusion": {
+   "th": [
+    -0.0281,
+    0.1225,
+    -0.0463,
+    -0.0495
+   ],
+   "gain": -0.04764,
+   "resid": [
+    0.002,
+    0.0614,
+    -0.0002,
+    0.041
+   ],
+   "shift": 0.7432,
+   "linear": {
+    "th": [
+     -0.0258,
+     0.1461,
+     -0.0434,
+     -0.0569
+    ],
+    "gain": -0.05165,
+    "resid": [
+     0.0078,
+     0.0768,
+     0.0077,
+     0.0455
+    ],
+    "shift": 0.6583
+   },
+   "r_dy_linear": 0.9543
+  },
+  "eA:curiosity": {
+   "th": [
+    -0.1238,
+    0.1049,
+    -0.1999,
+    -0.147
+   ],
+   "gain": -0.10151,
+   "resid": [
+    -0.058,
+    -0.0286,
+    -0.0997,
+    0.0506
+   ],
+   "shift": 0.0584,
+   "linear": {
+    "th": [
+     -0.1056,
+     0.127,
+     -0.1753,
+     -0.1747
+    ],
+    "gain": -0.10634,
+    "resid": [
+     -0.0365,
+     -0.0156,
+     -0.07,
+     0.0363
+    ],
+    "shift": -0.1047
+   },
+   "r_dy_linear": 0.9458
+  },
+  "eA:desire": {
+   "th": [
+    -0.0198,
+    0.0611,
+    -0.0995,
+    -0.1311
+   ],
+   "gain": -0.06392,
+   "resid": [
+    0.0215,
+    -0.0233,
+    -0.0352,
+    -0.0047
+   ],
+   "shift": 0.5248,
+   "linear": {
+    "th": [
+     -0.0346,
+     0.1105,
+     -0.111,
+     -0.1768
+    ],
+    "gain": -0.08848,
+    "resid": [
+     0.0229,
+     -0.0081,
+     -0.0234,
+     -0.0013
+    ],
+    "shift": 0.4015
+   },
+   "r_dy_linear": 0.9348
+  },
+  "eA:disappointment": {
+   "th": [
+    -0.0977,
+    -0.2154,
+    0.1152,
+    0.214
+   ],
+   "gain": 0.10977,
+   "resid": [
+    -0.1664,
+    -0.0722,
+    0.0078,
+    0.0012
+   ],
+   "shift": 0.0767,
+   "linear": {
+    "th": [
+     -0.137,
+     -0.1917,
+     0.05,
+     0.1583
+    ],
+    "gain": 0.07448,
+    "resid": [
+     -0.1854,
+     -0.0918,
+     -0.0238,
+     0.0105
+    ],
+    "shift": 0.0917
+   },
+   "r_dy_linear": 0.923
+  },
+  "eA:disapproval": {
+   "th": [
+    -0.0924,
+    0.1291,
+    -0.019,
+    -0.2008
+   ],
+   "gain": -0.09226,
+   "resid": [
+    -0.0317,
+    0.0079,
+    0.0728,
+    -0.0211
+   ],
+   "shift": 0.4008,
+   "linear": {
+    "th": [
+     -0.1012,
+     0.1393,
+     -0.0121,
+     -0.2062
+    ],
+    "gain": -0.09438,
+    "resid": [
+     -0.0399,
+     0.0127,
+     0.0814,
+     -0.0189
+    ],
+    "shift": 0.4907
+   },
+   "r_dy_linear": 0.9644
+  },
+  "eA:disgust": {
+   "th": [
+    -0.0664,
+    0.0774,
+    -0.206,
+    -0.0951
+   ],
+   "gain": -0.07745,
+   "resid": [
+    -0.0173,
+    -0.0235,
+    -0.1305,
+    0.0554
+   ],
+   "shift": 0.0846,
+   "linear": {
+    "th": [
+     -0.1027,
+     0.0914,
+     -0.2714,
+     -0.1532
+    ],
+    "gain": -0.10677,
+    "resid": [
+     -0.0334,
+     -0.0517,
+     -0.1656,
+     0.0586
+    ],
+    "shift": 0.0254
+   },
+   "r_dy_linear": 0.9411
+  },
+  "eA:embarrassment": {
+   "th": [
+    -0.2057,
+    -0.0644,
+    0.0378,
+    -0.0852
+   ],
+   "gain": -0.0257,
+   "resid": [
+    -0.1891,
+    -0.098,
+    0.0632,
+    -0.0353
+   ],
+   "shift": 0.3582,
+   "linear": {
+    "th": [
+     -0.2296,
+     -0.0264,
+     0.0109,
+     -0.1646
+    ],
+    "gain": -0.06016,
+    "resid": [
+     -0.1905,
+     -0.1071,
+     0.0704,
+     -0.0452
+    ],
+    "shift": 0.468
+   },
+   "r_dy_linear": 0.9412
+  },
+  "eA:excitement": {
+   "th": [
+    0.226,
+    0.1379,
+    0.0532,
+    -0.0041
+   ],
+   "gain": 0.00081,
+   "resid": [
+    0.2255,
+    0.1389,
+    0.0525,
+    -0.0056
+   ],
+   "shift": -0.327,
+   "linear": {
+    "th": [
+     0.2702,
+     0.1007,
+     0.1059,
+     0.076
+    ],
+    "gain": 0.04147,
+    "resid": [
+     0.2433,
+     0.1563,
+     0.0648,
+     -0.0063
+    ],
+    "shift": -0.4848
+   },
+   "r_dy_linear": 0.922
+  },
+  "eA:fear": {
+   "th": [
+    -0.0757,
+    0.1032,
+    -0.1727,
+    -0.1848
+   ],
+   "gain": -0.10633,
+   "resid": [
+    -0.0094,
+    -0.0322,
+    -0.07,
+    0.0171
+   ],
+   "shift": -0.4175,
+   "linear": {
+    "th": [
+     -0.1009,
+     0.1495,
+     -0.2529,
+     -0.2846
+    ],
+    "gain": -0.15148,
+    "resid": [
+     -0.0026,
+     -0.0536,
+     -0.1029,
+     0.0159
+    ],
+    "shift": -0.4981
+   },
+   "r_dy_linear": 0.9562
+  },
+  "eA:gratitude": {
+   "th": [
+    0.0748,
+    -0.1826,
+    0.1803,
+    0.182
+   ],
+   "gain": 0.12443,
+   "resid": [
+    -0.0024,
+    -0.0263,
+    0.0632,
+    -0.049
+   ],
+   "shift": -0.1237,
+   "linear": {
+    "th": [
+     0.0909,
+     -0.2501,
+     0.2278,
+     0.245
+    ],
+    "gain": 0.15496,
+    "resid": [
+     -0.0097,
+     -0.0423,
+     0.0744,
+     -0.0625
+    ],
+    "shift": -0.1569
+   },
+   "r_dy_linear": 0.9721
+  },
+  "eA:grief": {
+   "th": [
+    0.0035,
+    0.1011,
+    -0.1024,
+    -0.0399
+   ],
+   "gain": -0.04582,
+   "resid": [
+    0.0328,
+    0.0428,
+    -0.0589,
+    0.0471
+   ],
+   "shift": 0.3285,
+   "linear": {
+    "th": [
+     0.0086,
+     0.1207,
+     -0.0736,
+     -0.0286
+    ],
+    "gain": -0.04005,
+    "resid": [
+     0.0346,
+     0.067,
+     -0.0339,
+     0.0509
+    ],
+    "shift": 0.6043
+   },
+   "r_dy_linear": 0.9459
+  },
+  "eA:joy": {
+   "th": [
+    0.0802,
+    0.1296,
+    -0.0408,
+    -0.168
+   ],
+   "gain": -0.0725,
+   "resid": [
+    0.1248,
+    0.0362,
+    0.0285,
+    -0.0303
+   ],
+   "shift": -0.7186,
+   "linear": {
+    "th": [
+     0.1118,
+     0.1105,
+     -0.0001,
+     -0.1358
+    ],
+    "gain": -0.04836,
+    "resid": [
+     0.1432,
+     0.0457,
+     0.0478,
+     -0.0398
+    ],
+    "shift": -0.6713
+   },
+   "r_dy_linear": 0.8955
+  },
+  "eA:love": {
+   "th": [
+    0.0864,
+    -0.1198,
+    0.1372,
+    0.1538
+   ],
+   "gain": 0.09335,
+   "resid": [
+    0.0256,
+    0.0023,
+    0.0434,
+    -0.0292
+   ],
+   "shift": -0.0684,
+   "linear": {
+    "th": [
+     0.0763,
+     -0.0862,
+     0.1304,
+     0.1238
+    ],
+    "gain": 0.07565,
+    "resid": [
+     0.0272,
+     0.0153,
+     0.0555,
+     -0.0263
+    ],
+    "shift": -0.053
+   },
+   "r_dy_linear": 0.919
+  },
+  "eA:nervousness": {
+   "th": [
+    -0.0174,
+    0.0279,
+    -0.0726,
+    -0.0054
+   ],
+   "gain": -0.01967,
+   "resid": [
+    -0.0052,
+    0.0035,
+    -0.0544,
+    0.0312
+   ],
+   "shift": -0.4605,
+   "linear": {
+    "th": [
+     -0.0266,
+     0.0737,
+     -0.1073,
+     -0.0636
+    ],
+    "gain": -0.04885,
+    "resid": [
+     0.0051,
+     0.0082,
+     -0.0589,
+     0.0333
+    ],
+    "shift": -0.5839
+   },
+   "r_dy_linear": 0.9015
+  },
+  "eA:optimism": {
+   "th": [
+    0.0315,
+    -0.1399,
+    0.1285,
+    0.1317
+   ],
+   "gain": 0.08656,
+   "resid": [
+    -0.0235,
+    -0.0284,
+    0.0448,
+    -0.034
+   ],
+   "shift": -0.1096,
+   "linear": {
+    "th": [
+     0.0242,
+     -0.1659,
+     0.1289,
+     0.1515
+    ],
+    "gain": 0.09339,
+    "resid": [
+     -0.0364,
+     -0.0407,
+     0.0364,
+     -0.0338
+    ],
+    "shift": -0.1172
+   },
+   "r_dy_linear": 0.9518
+  },
+  "eA:pride": {
+   "th": [
+    0.0851,
+    -0.0379,
+    0.1196,
+    0.0543
+   ],
+   "gain": 0.04803,
+   "resid": [
+    0.0547,
+    0.0245,
+    0.0735,
+    -0.0382
+   ],
+   "shift": -0.186,
+   "linear": {
+    "th": [
+     0.0923,
+     -0.05,
+     0.1367,
+     0.0506
+    ],
+    "gain": 0.05084,
+    "resid": [
+     0.0593,
+     0.0182,
+     0.0864,
+     -0.0502
+    ],
+    "shift": -0.1248
+   },
+   "r_dy_linear": 0.9519
+  },
+  "eA:realization": {
+   "th": [
+    -0.202,
+    0.1262,
+    -0.09,
+    -0.1764
+   ],
+   "gain": -0.10923,
+   "resid": [
+    -0.1338,
+    -0.014,
+    0.0115,
+    0.0292
+   ],
+   "shift": 0.1238,
+   "linear": {
+    "th": [
+     -0.2276,
+     0.1427,
+     -0.1117,
+     -0.1821
+    ],
+    "gain": -0.11366,
+    "resid": [
+     -0.1538,
+     -0.0097,
+     0.0008,
+     0.0434
+    ],
+    "shift": -0.0488
+   },
+   "r_dy_linear": 0.9618
+  },
+  "eA:relief": {
+   "th": [
+    0.009,
+    0.1089,
+    -0.2024,
+    -0.0666
+   ],
+   "gain": -0.06663,
+   "resid": [
+    0.0525,
+    0.0211,
+    -0.136,
+    0.0653
+   ],
+   "shift": 0.4165,
+   "linear": {
+    "th": [
+     -0.0082,
+     0.1055,
+     -0.2452,
+     -0.0876
+    ],
+    "gain": -0.07895,
+    "resid": [
+     0.0431,
+     -0.0004,
+     -0.1671,
+     0.069
+    ],
+    "shift": 0.2323
+   },
+   "r_dy_linear": 0.9192
+  },
+  "eA:remorse": {
+   "th": [
+    -0.0823,
+    -0.055,
+    0.128,
+    0.0352
+   ],
+   "gain": 0.03019,
+   "resid": [
+    -0.1023,
+    -0.015,
+    0.0978,
+    -0.0251
+   ],
+   "shift": 0.7161,
+   "linear": {
+    "th": [
+     -0.1161,
+     -0.036,
+     0.0739,
+     0.0041
+    ],
+    "gain": 0.00761,
+    "resid": [
+     -0.121,
+     -0.0258,
+     0.0664,
+     -0.011
+    ],
+    "shift": 0.7532
+   },
+   "r_dy_linear": 0.9027
+  },
+  "eA:sadness": {
+   "th": [
+    -0.0148,
+    0.0343,
+    0.038,
+    0.0051
+   ],
+   "gain": -0.00108,
+   "resid": [
+    -0.0141,
+    0.0329,
+    0.0391,
+    0.0072
+   ],
+   "shift": 0.7436,
+   "linear": {
+    "th": [
+     -0.0417,
+     0.0573,
+     0.0062,
+     -0.0156
+    ],
+    "gain": -0.01805,
+    "resid": [
+     -0.03,
+     0.0331,
+     0.0241,
+     0.0202
+    ],
+    "shift": 0.992
+   },
+   "r_dy_linear": 0.8745
+  },
+  "eA:surprise": {
+   "th": [
+    0.0611,
+    -0.0615,
+    0.067,
+    0.1402
+   ],
+   "gain": 0.06916,
+   "resid": [
+    0.018,
+    0.0252,
+    0.0019,
+    0.0099
+   ],
+   "shift": -0.3034,
+   "linear": {
+    "th": [
+     0.0498,
+     -0.086,
+     0.0414,
+     0.1662
+    ],
+    "gain": 0.07264,
+    "resid": [
+     0.0026,
+     0.0114,
+     -0.0306,
+     0.0221
+    ],
+    "shift": -0.3897
+   },
+   "r_dy_linear": 0.9637
+  },
+  "eB:admiration": {
+   "th": [
+    0.0606,
+    0.0237,
+    0.0645,
+    -0.0558
+   ],
+   "gain": -0.00583,
+   "resid": [
+    0.0643,
+    0.0161,
+    0.0701,
+    -0.0445
+   ],
+   "shift": -0.3491,
+   "linear": {
+    "th": [
+     0.0696,
+     0.0383,
+     0.0846,
+     -0.0925
+    ],
+    "gain": -0.01484,
+    "resid": [
+     0.0793,
+     0.0184,
+     0.0993,
+     -0.0631
+    ],
+    "shift": -0.411
+   },
+   "r_dy_linear": 0.9127
+  },
+  "eB:amusement": {
+   "th": [
+    0.0357,
+    -0.14,
+    0.1409,
+    0.1668
+   ],
+   "gain": 0.09832,
+   "resid": [
+    -0.0265,
+    -0.0121,
+    0.0455,
+    -0.0224
+   ],
+   "shift": -0.5063,
+   "linear": {
+    "th": [
+     0.0308,
+     -0.1465,
+     0.1617,
+     0.1784
+    ],
+    "gain": 0.10236,
+    "resid": [
+     -0.0357,
+     -0.0092,
+     0.0603,
+     -0.0247
+    ],
+    "shift": -0.4663
+   },
+   "r_dy_linear": 0.9129
+  },
+  "eB:anger": {
+   "th": [
+    0.0324,
+    -0.0543,
+    -0.0418,
+    0.0271
+   ],
+   "gain": 0.01492,
+   "resid": [
+    0.0226,
+    -0.0346,
+    -0.0566,
+    -0.0022
+   ],
+   "shift": -0.8194,
+   "linear": {
+    "th": [
+     0.0409,
+     -0.0911,
+     -0.0385,
+     0.0499
+    ],
+    "gain": 0.02939,
+    "resid": [
+     0.0218,
+     -0.0517,
+     -0.0676,
+     -0.0084
+    ],
+    "shift": -1.0112
+   },
+   "r_dy_linear": 0.9301
+  },
+  "eB:annoyance": {
+   "th": [
+    -0.0336,
+    0.0813,
+    -0.1677,
+    -0.0554
+   ],
+   "gain": -0.05968,
+   "resid": [
+    0.005,
+    0.0049,
+    -0.1097,
+    0.0578
+   ],
+   "shift": 0.3709,
+   "linear": {
+    "th": [
+     -0.018,
+     0.0697,
+     -0.1503,
+     0.0011
+    ],
+    "gain": -0.03528,
+    "resid": [
+     0.0049,
+     0.0223,
+     -0.1154,
+     0.0711
+    ],
+    "shift": 0.3096
+   },
+   "r_dy_linear": 0.8694
+  },
+  "eB:approval": {
+   "th": [
+    -0.0146,
+    0.1638,
+    -0.1305,
+    -0.1729
+   ],
+   "gain": -0.10168,
+   "resid": [
+    0.0484,
+    0.0324,
+    -0.0325,
+    0.0225
+   ],
+   "shift": 0.2036,
+   "linear": {
+    "th": [
+     -0.0314,
+     0.2197,
+     -0.133,
+     -0.2421
+    ],
+    "gain": -0.12991,
+    "resid": [
+     0.053,
+     0.0455,
+     -0.0044,
+     0.0156
+    ],
+    "shift": 0.2095
+   },
+   "r_dy_linear": 0.9677
+  },
+  "eB:caring": {
+   "th": [
+    0.0205,
+    -0.0544,
+    -0.1182,
+    0.0816
+   ],
+   "gain": 0.01845,
+   "resid": [
+    0.0085,
+    -0.03,
+    -0.1364,
+    0.0454
+   ],
+   "shift": 0.4493,
+   "linear": {
+    "th": [
+     0.0223,
+     -0.053,
+     -0.1237,
+     0.0814
+    ],
+    "gain": 0.01746,
+    "resid": [
+     0.011,
+     -0.0295,
+     -0.141,
+     0.0468
+    ],
+    "shift": 0.5163
+   },
+   "r_dy_linear": 0.9475
+  },
+  "eB:confusion": {
+   "th": [
+    -0.103,
+    -0.0796,
+    0.0043,
+    0.0055
+   ],
+   "gain": 0.00775,
+   "resid": [
+    -0.108,
+    -0.0696,
+    -0.003,
+    -0.0093
+   ],
+   "shift": -0.1503,
+   "linear": {
+    "th": [
+     -0.0935,
+     -0.0829,
+     0.0213,
+     0.0277
+    ],
+    "gain": 0.01771,
+    "resid": [
+     -0.105,
+     -0.0591,
+     0.0037,
+     -0.0075
+    ],
+    "shift": -0.2386
+   },
+   "r_dy_linear": 0.8932
+  },
+  "eB:curiosity": {
+   "th": [
+    -0.0179,
+    -0.0095,
+    -0.0982,
+    -0.015
+   ],
+   "gain": -0.01861,
+   "resid": [
+    -0.0062,
+    -0.0333,
+    -0.0805,
+    0.0201
+   ],
+   "shift": 0.1721,
+   "linear": {
+    "th": [
+     0.0054,
+     -0.0239,
+     -0.0799,
+     0.0038
+    ],
+    "gain": -0.00504,
+    "resid": [
+     0.0087,
+     -0.0307,
+     -0.0749,
+     0.0138
+    ],
+    "shift": -0.0889
+   },
+   "r_dy_linear": 0.7761
+  },
+  "eB:desire": {
+   "th": [
+    0.171,
+    0.0981,
+    0.0269,
+    -0.0159
+   ],
+   "gain": -0.00292,
+   "resid": [
+    0.1729,
+    0.0942,
+    0.0299,
+    -0.0102
+   ],
+   "shift": 0.7485,
+   "linear": {
+    "th": [
+     0.2062,
+     0.1022,
+     0.0787,
+     0.0123
+    ],
+    "gain": 0.01388,
+    "resid": [
+     0.1972,
+     0.1208,
+     0.0649,
+     -0.0153
+    ],
+    "shift": 0.7919
+   },
+   "r_dy_linear": 0.9475
+  },
+  "eB:disappointment": {
+   "th": [
+    -0.0085,
+    0.1795,
+    -0.0017,
+    -0.149
+   ],
+   "gain": -0.07969,
+   "resid": [
+    0.0414,
+    0.0778,
+    0.0736,
+    0.002
+   ],
+   "shift": 0.171,
+   "linear": {
+    "th": [
+     -0.0433,
+     0.2675,
+     -0.0754,
+     -0.2417
+    ],
+    "gain": -0.13185,
+    "resid": [
+     0.0423,
+     0.0907,
+     0.0552,
+     0.0199
+    ],
+    "shift": 0.1935
+   },
+   "r_dy_linear": 0.931
+  },
+  "eB:disapproval": {
+   "th": [
+    -0.1202,
+    0.0045,
+    -0.0341,
+    -0.0514
+   ],
+   "gain": -0.03159,
+   "resid": [
+    -0.0999,
+    -0.0368,
+    -0.003,
+    0.0099
+   ],
+   "shift": -0.2308,
+   "linear": {
+    "th": [
+     -0.1276,
+     0.0225,
+     -0.0134,
+     -0.054
+    ],
+    "gain": -0.0327,
+    "resid": [
+     -0.1064,
+     -0.0214,
+     0.019,
+     0.0109
+    ],
+    "shift": -0.0362
+   },
+   "r_dy_linear": 0.9232
+  },
+  "eB:disgust": {
+   "th": [
+    -0.1231,
+    0.0519,
+    -0.0495,
+    -0.1427
+   ],
+   "gain": -0.06969,
+   "resid": [
+    -0.0793,
+    -0.0377,
+    0.0184,
+    -0.0086
+   ],
+   "shift": -0.2912,
+   "linear": {
+    "th": [
+     -0.1633,
+     0.1174,
+     -0.1212,
+     -0.2692
+    ],
+    "gain": -0.12856,
+    "resid": [
+     -0.0798,
+     -0.055,
+     0.0061,
+     -0.0141
+    ],
+    "shift": -0.0635
+   },
+   "r_dy_linear": 0.9357
+  },
+  "eB:embarrassment": {
+   "th": [
+    -0.2921,
+    -0.1039,
+    0.0055,
+    -0.0579
+   ],
+   "gain": -0.02343,
+   "resid": [
+    -0.2771,
+    -0.1343,
+    0.0282,
+    -0.0126
+   ],
+   "shift": 0.1201,
+   "linear": {
+    "th": [
+     -0.3051,
+     -0.125,
+     0.0092,
+     -0.0509
+    ],
+    "gain": -0.01712,
+    "resid": [
+     -0.294,
+     -0.148,
+     0.0262,
+     -0.0169
+    ],
+    "shift": 0.079
+   },
+   "r_dy_linear": 0.9785
+  },
+  "eB:excitement": {
+   "th": [
+    0.2248,
+    -0.0013,
+    0.1314,
+    0.0859
+   ],
+   "gain": 0.06517,
+   "resid": [
+    0.1831,
+    0.0829,
+    0.0681,
+    -0.0396
+   ],
+   "shift": -0.8914,
+   "linear": {
+    "th": [
+     0.2762,
+     -0.0504,
+     0.1788,
+     0.1488
+    ],
+    "gain": 0.10078,
+    "resid": [
+     0.2107,
+     0.0848,
+     0.079,
+     -0.0511
+    ],
+    "shift": -1.0576
+   },
+   "r_dy_linear": 0.9593
+  },
+  "eB:fear": {
+   "th": [
+    -0.0163,
+    0.008,
+    -0.0922,
+    0.0702
+   ],
+   "gain": 0.00332,
+   "resid": [
+    -0.0185,
+    0.0123,
+    -0.0955,
+    0.0636
+   ],
+   "shift": 0.3658,
+   "linear": {
+    "th": [
+     -0.0421,
+     0.0189,
+     -0.1517,
+     0.0151
+    ],
+    "gain": -0.02422,
+    "resid": [
+     -0.0264,
+     -0.0136,
+     -0.1277,
+     0.0631
+    ],
+    "shift": 0.2898
+   },
+   "r_dy_linear": 0.8966
+  },
+  "eB:gratitude": {
+   "th": [
+    0.0499,
+    -0.1418,
+    0.1217,
+    0.0856
+   ],
+   "gain": 0.07733,
+   "resid": [
+    0.0025,
+    -0.0458,
+    0.049,
+    -0.0567
+   ],
+   "shift": -0.0641,
+   "linear": {
+    "th": [
+     0.0553,
+     -0.2073,
+     0.1519,
+     0.1345
+    ],
+    "gain": 0.10244,
+    "resid": [
+     -0.0112,
+     -0.0699,
+     0.0504,
+     -0.0688
+    ],
+    "shift": -0.0819
+   },
+   "r_dy_linear": 0.9482
+  },
+  "eB:grief": {
+   "th": [
+    0.0835,
+    0.2212,
+    -0.196,
+    -0.0778
+   ],
+   "gain": -0.08383,
+   "resid": [
+    0.1387,
+    0.1113,
+    -0.1134,
+    0.0854
+   ],
+   "shift": 0.1843,
+   "linear": {
+    "th": [
+     0.0548,
+     0.319,
+     -0.2522,
+     -0.1916
+    ],
+    "gain": -0.14323,
+    "resid": [
+     0.1478,
+     0.1269,
+     -0.1104,
+     0.0925
+    ],
+    "shift": 0.4941
+   },
+   "r_dy_linear": 0.9531
+  },
+  "eB:joy": {
+   "th": [
+    0.1111,
+    -0.0417,
+    0.2396,
+    0.0527
+   ],
+   "gain": 0.06921,
+   "resid": [
+    0.0678,
+    0.0471,
+    0.1726,
+    -0.0786
+   ],
+   "shift": -0.284,
+   "linear": {
+    "th": [
+     0.0992,
+     -0.0752,
+     0.2226,
+     0.0704
+    ],
+    "gain": 0.0736,
+    "resid": [
+     0.0514,
+     0.0235,
+     0.1498,
+     -0.0757
+    ],
+    "shift": -0.4896
+   },
+   "r_dy_linear": 0.9316
+  },
+  "eB:love": {
+   "th": [
+    0.0554,
+    -0.0935,
+    0.1027,
+    0.0914
+   ],
+   "gain": 0.064,
+   "resid": [
+    0.0148,
+    -0.0107,
+    0.0403,
+    -0.0323
+   ],
+   "shift": 0.1253,
+   "linear": {
+    "th": [
+     0.0004,
+     -0.0099,
+     0.0353,
+     -0.0118
+    ],
+    "gain": 0.00351,
+    "resid": [
+     -0.0019,
+     -0.0052,
+     0.0318,
+     -0.0188
+    ],
+    "shift": 0.0051
+   },
+   "r_dy_linear": 0.8501
+  },
+  "eB:nervousness": {
+   "th": [
+    -0.0592,
+    0.11,
+    -0.1014,
+    -0.1233
+   ],
+   "gain": -0.07699,
+   "resid": [
+    -0.0104,
+    0.0108,
+    -0.0275,
+    0.0244
+   ],
+   "shift": 0.3344,
+   "linear": {
+    "th": [
+     -0.0645,
+     0.1632,
+     -0.1441,
+     -0.1953
+    ],
+    "gain": -0.11081,
+    "resid": [
+     0.0075,
+     0.0146,
+     -0.0344,
+     0.0246
+    ],
+    "shift": 0.4346
+   },
+   "r_dy_linear": 0.9544
+  },
+  "eB:optimism": {
+   "th": [
+    0.123,
+    -0.159,
+    0.0929,
+    0.2747
+   ],
+   "gain": 0.13205,
+   "resid": [
+    0.0368,
+    0.0157,
+    -0.0349,
+    0.0156
+   ],
+   "shift": -0.0733,
+   "linear": {
+    "th": [
+     0.1501,
+     -0.2068,
+     0.1297,
+     0.369
+    ],
+    "gain": 0.17309,
+    "resid": [
+     0.0377,
+     0.0253,
+     -0.0417,
+     0.0256
+    ],
+    "shift": -0.0698
+   },
+   "r_dy_linear": 0.984
+  },
+  "eB:pride": {
+   "th": [
+    0.0129,
+    0.0398,
+    0.0398,
+    -0.0825
+   ],
+   "gain": -0.02415,
+   "resid": [
+    0.0283,
+    0.0085,
+    0.0634,
+    -0.0358
+   ],
+   "shift": -0.0578,
+   "linear": {
+    "th": [
+     0.0254,
+     0.0017,
+     0.053,
+     -0.0415
+    ],
+    "gain": -0.00218,
+    "resid": [
+     0.0268,
+     -0.0012,
+     0.0552,
+     -0.0371
+    ],
+    "shift": -0.0337
+   },
+   "r_dy_linear": 0.8618
+  },
+  "eB:realization": {
+   "th": [
+    -0.1403,
+    0.1876,
+    -0.1875,
+    -0.3005
+   ],
+   "gain": -0.16279,
+   "resid": [
+    -0.0382,
+    -0.0233,
+    -0.0309,
+    0.0122
+   ],
+   "shift": 0.7658,
+   "linear": {
+    "th": [
+     -0.1823,
+     0.2184,
+     -0.2129,
+     -0.3191
+    ],
+    "gain": -0.17587,
+    "resid": [
+     -0.0681,
+     -0.0175,
+     -0.0388,
+     0.0298
+    ],
+    "shift": 0.9526
+   },
+   "r_dy_linear": 0.9794
+  },
+  "eB:relief": {
+   "th": [
+    0.0084,
+    -0.112,
+    0.1489,
+    0.2208
+   ],
+   "gain": 0.1062,
+   "resid": [
+    -0.059,
+    0.0268,
+    0.0458,
+    0.0144
+   ],
+   "shift": 0.5008,
+   "linear": {
+    "th": [
+     -0.0253,
+     -0.0972,
+     0.1249,
+     0.1964
+    ],
+    "gain": 0.08789,
+    "resid": [
+     -0.0824,
+     0.0206,
+     0.0379,
+     0.022
+    ],
+    "shift": 0.4033
+   },
+   "r_dy_linear": 0.9546
+  },
+  "eB:remorse": {
+   "th": [
+    -0.0679,
+    0.0398,
+    0.0357,
+    -0.0385
+   ],
+   "gain": -0.01971,
+   "resid": [
+    -0.0552,
+    0.0139,
+    0.0549,
+    0.0002
+   ],
+   "shift": 0.5962,
+   "linear": {
+    "th": [
+     -0.0705,
+     0.0201,
+     0.0467,
+     -0.0212
+    ],
+    "gain": -0.00959,
+    "resid": [
+     -0.0642,
+     0.0072,
+     0.0562,
+     -0.0022
+    ],
+    "shift": 0.658
+   },
+   "r_dy_linear": 0.882
+  },
+  "eB:sadness": {
+   "th": [
+    -0.071,
+    -0.1655,
+    -0.0273,
+    0.1675
+   ],
+   "gain": 0.06984,
+   "resid": [
+    -0.1145,
+    -0.0748,
+    -0.0942,
+    0.0335
+   ],
+   "shift": -0.0746,
+   "linear": {
+    "th": [
+     -0.0774,
+     -0.1892,
+     -0.047,
+     0.1873
+    ],
+    "gain": 0.07405,
+    "resid": [
+     -0.1255,
+     -0.0899,
+     -0.1203,
+     0.0404
+    ],
+    "shift": -0.0354
+   },
+   "r_dy_linear": 0.9514
+  },
+  "eB:surprise": {
+   "th": [
+    0.0366,
+    0.003,
+    0.0227,
+    0.0684
+   ],
+   "gain": 0.02585,
+   "resid": [
+    0.0201,
+    0.0362,
+    -0.0025,
+    0.0188
+   ],
+   "shift": -0.5165,
+   "linear": {
+    "th": [
+     0.0495,
+     0.0013,
+     0.0378,
+     0.0934
+    ],
+    "gain": 0.03548,
+    "resid": [
+     0.0264,
+     0.0489,
+     0.0027,
+     0.0231
+    ],
+    "shift": -0.5745
+   },
+   "r_dy_linear": 0.946
+  },
+  "sA:2meirl4meirl": {
+   "th": [
+    -0.2593,
+    -0.0161,
+    -0.1094,
+    -0.2117
+   ],
+   "gain": -0.09828,
+   "resid": [
+    -0.1947,
+    -0.1427,
+    -0.0123,
+    -0.0229
+   ],
+   "shift": -0.7456,
+   "linear": {
+    "th": [
+     -0.2631,
+     0.0034,
+     -0.1369,
+     -0.2543
+    ],
+    "gain": -0.11427,
+    "resid": [
+     -0.189,
+     -0.1498,
+     -0.0237,
+     -0.0276
+    ],
+    "shift": -0.8311
+   },
+   "r_dy_linear": 0.9832
+  },
+  "sA:4PanelCringe": {
+   "th": [
+    -0.1295,
+    0.024,
+    0.0114,
+    -0.1646
+   ],
+   "gain": -0.06118,
+   "resid": [
+    -0.0888,
+    -0.057,
+    0.0715,
+    -0.0439
+   ],
+   "shift": -0.545,
+   "linear": {
+    "th": [
+     -0.1324,
+     0.0528,
+     -0.0052,
+     -0.2167
+    ],
+    "gain": -0.08291,
+    "resid": [
+     -0.0786,
+     -0.0584,
+     0.0769,
+     -0.0522
+    ],
+    "shift": -0.5167
+   },
+   "r_dy_linear": 0.9525
+  },
+  "sA:90DayFiance": {
+   "th": [
+    0.0431,
+    -0.003,
+    0.0111,
+    -0.0786
+   ],
+   "gain": -0.01588,
+   "resid": [
+    0.0535,
+    -0.0237,
+    0.027,
+    -0.0479
+   ],
+   "shift": 0.174,
+   "linear": {
+    "th": [
+     0.0441,
+     -0.0076,
+     -0.0136,
+     -0.0923
+    ],
+    "gain": -0.02211,
+    "resid": [
+     0.0585,
+     -0.0372,
+     0.0083,
+     -0.0485
+    ],
+    "shift": 0.148
+   },
+   "r_dy_linear": 0.9261
+  },
+  "sA:90dayfianceuncensored": {
+   "th": [
+    -0.0298,
+    0.0846,
+    -0.0781,
+    -0.1128
+   ],
+   "gain": -0.06246,
+   "resid": [
+    0.0107,
+    0.0033,
+    -0.0166,
+    0.0071
+   ],
+   "shift": -0.2035,
+   "linear": {
+    "th": [
+     -0.0342,
+     0.1035,
+     -0.0751,
+     -0.1389
+    ],
+    "gain": -0.07159,
+    "resid": [
+     0.0123,
+     0.0075,
+     -0.0042,
+     0.0032
+    ],
+    "shift": -0.1872
+   },
+   "r_dy_linear": 0.956
+  },
+  "sA:Advice": {
+   "th": [
+    -0.0977,
+    0.1023,
+    0.0304,
+    -0.1529
+   ],
+   "gain": -0.06679,
+   "resid": [
+    -0.0537,
+    0.0127,
+    0.0967,
+    -0.0223
+   ],
+   "shift": 0.5557,
+   "linear": {
+    "th": [
+     -0.056,
+     0.0521,
+     0.0936,
+     -0.0777
+    ],
+    "gain": -0.0235,
+    "resid": [
+     -0.0408,
+     0.0206,
+     0.1168,
+     -0.0311
+    ],
+    "shift": 0.524
+   },
+   "r_dy_linear": 0.8579
+  },
+  "sA:AnimalsBeingBros": {
+   "th": [
+    0.0016,
+    -0.1832,
+    0.0375,
+    0.1661
+   ],
+   "gain": 0.0863,
+   "resid": [
+    -0.0553,
+    -0.069,
+    -0.048,
+    -0.0037
+   ],
+   "shift": -0.0381,
+   "linear": {
+    "th": [
+     -0.0067,
+     -0.1702,
+     0.0199,
+     0.136
+    ],
+    "gain": 0.07195,
+    "resid": [
+     -0.0534,
+     -0.0737,
+     -0.0513,
+     -0.0067
+    ],
+    "shift": -0.0943
+   },
+   "r_dy_linear": 0.9591
+  },
+  "sA:AnimalsBeingJerks": {
+   "th": [
+    -0.0988,
+    -0.1842,
+    -0.0149,
+    0.1286
+   ],
+   "gain": 0.0604,
+   "resid": [
+    -0.137,
+    -0.1051,
+    -0.0741,
+    0.0111
+   ],
+   "shift": -0.1795,
+   "linear": {
+    "th": [
+     -0.1345,
+     -0.1437,
+     -0.0717,
+     0.0596
+    ],
+    "gain": 0.02138,
+    "resid": [
+     -0.1484,
+     -0.115,
+     -0.0929,
+     0.0172
+    ],
+    "shift": -0.0598
+   },
+   "r_dy_linear": 0.9124
+  },
+  "sA:AskWomen": {
+   "th": [
+    -0.0637,
+    0.0252,
+    -0.0564,
+    -0.0786
+   ],
+   "gain": -0.04168,
+   "resid": [
+    -0.0374,
+    -0.0289,
+    -0.0167,
+    0.0011
+   ],
+   "shift": 0.8538,
+   "linear": {
+    "th": [
+     -0.0724,
+     0.0257,
+     -0.0665,
+     -0.092
+    ],
+    "gain": -0.04621,
+    "resid": [
+     -0.0424,
+     -0.0363,
+     -0.0207,
+     -0.0003
+    ],
+    "shift": 0.8936
+   },
+   "r_dy_linear": 0.9189
+  },
+  "sA:Blackops4": {
+   "th": [
+    0.0049,
+    0.002,
+    0.0421,
+    0.1008
+   ],
+   "gain": 0.03513,
+   "resid": [
+    -0.0171,
+    0.0475,
+    0.0085,
+    0.0335
+   ],
+   "shift": -0.2814,
+   "linear": {
+    "th": [
+     -0.0179,
+     0.0239,
+     -0.0161,
+     0.0845
+    ],
+    "gain": 0.01513,
+    "resid": [
+     -0.0277,
+     0.0442,
+     -0.0311,
+     0.0544
+    ],
+    "shift": -0.2894
+   },
+   "r_dy_linear": 0.8711
+  },
+  "sA:CollegeBasketball": {
+   "th": [
+    -0.0195,
+    0.1223,
+    0.0446,
+    -0.0715
+   ],
+   "gain": -0.03807,
+   "resid": [
+    0.006,
+    0.0715,
+    0.0831,
+    0.0037
+   ],
+   "shift": -0.1255,
+   "linear": {
+    "th": [
+     -0.0711,
+     0.2039,
+     -0.03,
+     -0.179
+    ],
+    "gain": -0.09869,
+    "resid": [
+     -0.007,
+     0.0715,
+     0.0678,
+     0.0168
+    ],
+    "shift": 0.0033
+   },
+   "r_dy_linear": 0.8669
+  },
+  "sA:DetroitPistons": {
+   "th": [
+    0.0098,
+    0.0166,
+    0.1395,
+    0.0758
+   ],
+   "gain": 0.03946,
+   "resid": [
+    -0.0154,
+    0.0678,
+    0.1013,
+    -0.0002
+   ],
+   "shift": 0.1489,
+   "linear": {
+    "th": [
+     -0.0171,
+     0.0514,
+     0.1221,
+     0.0342
+    ],
+    "gain": 0.01524,
+    "resid": [
+     -0.027,
+     0.0718,
+     0.107,
+     0.004
+    ],
+    "shift": 0.3998
+   },
+   "r_dy_linear": 0.9242
+  },
+  "sA:DiWHY": {
+   "th": [
+    -0.0788,
+    -0.0276,
+    -0.0723,
+    -0.1024
+   ],
+   "gain": -0.04182,
+   "resid": [
+    -0.0523,
+    -0.082,
+    -0.0323,
+    -0.022
+   ],
+   "shift": 0.1583,
+   "linear": {
+    "th": [
+     -0.0805,
+     -0.0607,
+     -0.0895,
+     -0.0872
+    ],
+    "gain": -0.03258,
+    "resid": [
+     -0.0593,
+     -0.1044,
+     -0.0573,
+     -0.0226
+    ],
+    "shift": -0.1391
+   },
+   "r_dy_linear": 0.9146
+  },
+  "sA:Divorce": {
+   "th": [
+    0.0229,
+    -0.0431,
+    0.0324,
+    0.0256
+   ],
+   "gain": 0.02259,
+   "resid": [
+    0.0087,
+    -0.0139,
+    0.0107,
+    -0.0176
+   ],
+   "shift": 0.1983,
+   "linear": {
+    "th": [
+     0.0269,
+     -0.0909,
+     0.069,
+     0.0849
+    ],
+    "gain": 0.0527,
+    "resid": [
+     -0.0073,
+     -0.0203,
+     0.0168,
+     -0.0197
+    ],
+    "shift": 0.1118
+   },
+   "r_dy_linear": 0.8925
+  },
+  "sA:Dodgers": {
+   "th": [
+    0.1908,
+    -0.065,
+    0.2195,
+    0.296
+   ],
+   "gain": 0.14558,
+   "resid": [
+    0.0988,
+    0.1246,
+    0.0797,
+    0.0119
+   ],
+   "shift": -0.8853,
+   "linear": {
+    "th": [
+     0.2248,
+     -0.0795,
+     0.2745,
+     0.3467
+    ],
+    "gain": 0.16984,
+    "resid": [
+     0.1145,
+     0.1483,
+     0.1063,
+     0.0097
+    ],
+    "shift": -0.5287
+   },
+   "r_dy_linear": 0.9609
+  },
+  "sA:EdmontonOilers": {
+   "th": [
+    0.1531,
+    0.1152,
+    -0.0231,
+    0.0686
+   ],
+   "gain": 0.00874,
+   "resid": [
+    0.1473,
+    0.1266,
+    -0.0319,
+    0.0515
+   ],
+   "shift": 0.159,
+   "linear": {
+    "th": [
+     0.1501,
+     0.0987,
+     -0.0295,
+     0.0984
+    ],
+    "gain": 0.01837,
+    "resid": [
+     0.1381,
+     0.1234,
+     -0.0477,
+     0.062
+    ],
+    "shift": 0.1909
+   },
+   "r_dy_linear": 0.9557
+  },
+  "sA:LGBTeens": {
+   "th": [
+    -0.0352,
+    -0.3137,
+    0.1872,
+    0.2684
+   ],
+   "gain": 0.15882,
+   "resid": [
+    -0.1363,
+    -0.1027,
+    0.0312,
+    -0.0412
+   ],
+   "shift": -0.443,
+   "linear": {
+    "th": [
+     -0.0112,
+     -0.366,
+     0.2152,
+     0.3303
+    ],
+    "gain": 0.18944,
+    "resid": [
+     -0.1342,
+     -0.1119,
+     0.0276,
+     -0.0456
+    ],
+    "shift": -0.5488
+   },
+   "r_dy_linear": 0.9869
+  },
+  "sA:MaliciousCompliance": {
+   "th": [
+    -0.0923,
+    0.0483,
+    0.0082,
+    -0.0694
+   ],
+   "gain": -0.03694,
+   "resid": [
+    -0.0689,
+    0.0004,
+    0.0431,
+    0.0018
+   ],
+   "shift": 0.5515,
+   "linear": {
+    "th": [
+     -0.0629,
+     -0.0148,
+     0.0579,
+     0.0141
+    ],
+    "gain": 0.009,
+    "resid": [
+     -0.0687,
+     -0.0027,
+     0.049,
+     -0.0038
+    ],
+    "shift": 0.4485
+   },
+   "r_dy_linear": 0.7951
+  },
+  "sA:Marriage": {
+   "th": [
+    0.0775,
+    -0.037,
+    0.0281,
+    0.0742
+   ],
+   "gain": 0.03889,
+   "resid": [
+    0.0525,
+    0.0146,
+    -0.0098,
+    -0.0025
+   ],
+   "shift": 0.6283,
+   "linear": {
+    "th": [
+     0.1065,
+     -0.0659,
+     0.0838,
+     0.1361
+    ],
+    "gain": 0.07154,
+    "resid": [
+     0.0601,
+     0.03,
+     0.0129,
+     -0.0058
+    ],
+    "shift": 0.6432
+   },
+   "r_dy_linear": 0.8737
+  },
+  "sA:My600lbLife": {
+   "th": [
+    -0.1157,
+    0.0289,
+    -0.0407,
+    -0.1751
+   ],
+   "gain": -0.07183,
+   "resid": [
+    -0.0691,
+    -0.0647,
+    0.0297,
+    -0.0353
+   ],
+   "shift": -0.0654,
+   "linear": {
+    "th": [
+     -0.1467,
+     0.1086,
+     -0.0837,
+     -0.2716
+    ],
+    "gain": -0.12085,
+    "resid": [
+     -0.0682,
+     -0.0535,
+     0.036,
+     -0.0318
+    ],
+    "shift": 0.1269
+   },
+   "r_dy_linear": 0.9222
+  },
+  "sA:NYGiants": {
+   "th": [
+    0.0883,
+    0.0611,
+    0.1723,
+    0.1136
+   ],
+   "gain": 0.05337,
+   "resid": [
+    0.0536,
+    0.1308,
+    0.1206,
+    0.01
+   ],
+   "shift": -0.4713,
+   "linear": {
+    "th": [
+     0.0542,
+     0.121,
+     0.1561,
+     0.0539
+    ],
+    "gain": 0.01884,
+    "resid": [
+     0.042,
+     0.1462,
+     0.1375,
+     0.0165
+    ],
+    "shift": -0.2021
+   },
+   "r_dy_linear": 0.8492
+  },
+  "sA:NYYankees": {
+   "th": [
+    0.1429,
+    0.0828,
+    0.0985,
+    0.1014
+   ],
+   "gain": 0.04075,
+   "resid": [
+    0.1157,
+    0.136,
+    0.0578,
+    0.0217
+   ],
+   "shift": -0.1545,
+   "linear": {
+    "th": [
+     0.1529,
+     0.0776,
+     0.1345,
+     0.1357
+    ],
+    "gain": 0.05573,
+    "resid": [
+     0.1167,
+     0.1523,
+     0.0793,
+     0.0252
+    ],
+    "shift": 0.1141
+   },
+   "r_dy_linear": 0.9547
+  },
+  "sA:OkCupid": {
+   "th": [
+    -0.0163,
+    0.0745,
+    -0.0783,
+    -0.1576
+   ],
+   "gain": -0.07262,
+   "resid": [
+    0.0293,
+    -0.0201,
+    -0.0092,
+    -0.0188
+   ],
+   "shift": -0.4117,
+   "linear": {
+    "th": [
+     0.002,
+     0.0738,
+     -0.0605,
+     -0.1438
+    ],
+    "gain": -0.06205,
+    "resid": [
+     0.0423,
+     -0.0094,
+     0.001,
+     -0.0207
+    ],
+    "shift": -0.4618
+   },
+   "r_dy_linear": 0.94
+  },
+  "sA:OrlandoMagic": {
+   "th": [
+    0.0579,
+    -0.01,
+    0.1076,
+    0.1291
+   ],
+   "gain": 0.05977,
+   "resid": [
+    0.0203,
+    0.0677,
+    0.0508,
+    0.0139
+   ],
+   "shift": -0.641,
+   "linear": {
+    "th": [
+     0.0795,
+     -0.0196,
+     0.172,
+     0.1862
+    ],
+    "gain": 0.08655,
+    "resid": [
+     0.0233,
+     0.0965,
+     0.0863,
+     0.0145
+    ],
+    "shift": -0.5298
+   },
+   "r_dy_linear": 0.9327
+  },
+  "sA:TalesFromYourServer": {
+   "th": [
+    0.0043,
+    0.1778,
+    -0.0567,
+    -0.2037
+   ],
+   "gain": -0.09582,
+   "resid": [
+    0.0682,
+    0.0479,
+    0.0405,
+    -0.0107
+   ],
+   "shift": 0.3167,
+   "linear": {
+    "th": [
+     0.0234,
+     0.1866,
+     0.0074,
+     -0.2072
+    ],
+    "gain": -0.0895,
+    "resid": [
+     0.0815,
+     0.0666,
+     0.096,
+     -0.0296
+    ],
+    "shift": 0.4595
+   },
+   "r_dy_linear": 0.9439
+  },
+  "sA:TeenMomOGandTeenMom2": {
+   "th": [
+    0.0754,
+    0.0224,
+    -0.0945,
+    0.0262
+   ],
+   "gain": -0.00297,
+   "resid": [
+    0.0773,
+    0.0186,
+    -0.0917,
+    0.0319
+   ],
+   "shift": 0.6384,
+   "linear": {
+    "th": [
+     0.0583,
+     0.0329,
+     -0.1145,
+     0.0082
+    ],
+    "gain": -0.01449,
+    "resid": [
+     0.0677,
+     0.0135,
+     -0.1001,
+     0.037
+    ],
+    "shift": 0.7385
+   },
+   "r_dy_linear": 0.9283
+  },
+  "sA:TheSimpsons": {
+   "th": [
+    -0.101,
+    0.1616,
+    -0.2357,
+    -0.2666
+   ],
+   "gain": -0.14682,
+   "resid": [
+    -0.0047,
+    -0.0343,
+    -0.0912,
+    0.0238
+   ],
+   "shift": 0.0419,
+   "linear": {
+    "th": [
+     -0.1197,
+     0.1749,
+     -0.2873,
+     -0.3245
+    ],
+    "gain": -0.1738,
+    "resid": [
+     -0.0069,
+     -0.0582,
+     -0.1152,
+     0.0204
+    ],
+    "shift": -0.0981
+   },
+   "r_dy_linear": 0.9833
+  },
+  "sA:TheWalkingDeadGame": {
+   "th": [
+    0.1179,
+    -0.0098,
+    0.0352,
+    0.1387
+   ],
+   "gain": 0.05624,
+   "resid": [
+    0.0817,
+    0.0652,
+    -0.0203,
+    0.0276
+   ],
+   "shift": 0.3132,
+   "linear": {
+    "th": [
+     0.0892,
+     0.0508,
+     -0.0169,
+     0.0753
+    ],
+    "gain": 0.01716,
+    "resid": [
+     0.0781,
+     0.0738,
+     -0.0339,
+     0.0412
+    ],
+    "shift": 0.3615
+   },
+   "r_dy_linear": 0.8636
+  },
+  "sA:The_Mueller": {
+   "th": [
+    0.0618,
+    0.0641,
+    -0.0749,
+    -0.0165
+   ],
+   "gain": -0.02191,
+   "resid": [
+    0.0759,
+    0.0358,
+    -0.0534,
+    0.0258
+   ],
+   "shift": -0.1249,
+   "linear": {
+    "th": [
+     0.0841,
+     0.0138,
+     -0.0204,
+     0.059
+    ],
+    "gain": 0.01863,
+    "resid": [
+     0.072,
+     0.0388,
+     -0.0388,
+     0.022
+    ],
+    "shift": -0.2523
+   },
+   "r_dy_linear": 0.8962
+  },
+  "sA:TooAfraidToAsk": {
+   "th": [
+    0.0431,
+    0.0067,
+    -0.0266,
+    -0.0174
+   ],
+   "gain": -0.00587,
+   "resid": [
+    0.0469,
+    -0.0012,
+    -0.0209,
+    -0.0058
+   ],
+   "shift": -0.6125,
+   "linear": {
+    "th": [
+     0.0824,
+     0.0099,
+     0.0034,
+     -0.0027
+    ],
+    "gain": 0.00537,
+    "resid": [
+     0.0789,
+     0.0171,
+     -0.0019,
+     -0.0133
+    ],
+    "shift": -0.588
+   },
+   "r_dy_linear": 0.9161
+  },
+  "sA:TrollXChromosomes": {
+   "th": [
+    0.1819,
+    -0.2931,
+    0.0615,
+    0.4524
+   ],
+   "gain": 0.21863,
+   "resid": [
+    0.0465,
+    -0.0165,
+    -0.1376,
+    0.0401
+   ],
+   "shift": -0.5539,
+   "linear": {
+    "th": [
+     0.2014,
+     -0.3555,
+     0.0701,
+     0.5457
+    ],
+    "gain": 0.24655,
+    "resid": [
+     0.0413,
+     -0.0248,
+     -0.174,
+     0.0566
+    ],
+    "shift": -0.5736
+   },
+   "r_dy_linear": 0.9895
+  },
+  "sA:TrueOffMyChest": {
+   "th": [
+    -0.0846,
+    0.0451,
+    -0.1806,
+    -0.1156
+   ],
+   "gain": -0.0734,
+   "resid": [
+    -0.0357,
+    -0.0532,
+    -0.1074,
+    0.03
+   ],
+   "shift": 0.3406,
+   "linear": {
+    "th": [
+     -0.0595,
+     0.0374,
+     -0.1379,
+     -0.0829
+    ],
+    "gain": -0.0546,
+    "resid": [
+     -0.024,
+     -0.0359,
+     -0.0838,
+     0.0255
+    ],
+    "shift": 0.3492
+   },
+   "r_dy_linear": 0.9423
+  },
+  "sA:Wellthatsucks": {
+   "th": [
+    -0.1017,
+    0.0945,
+    -0.1939,
+    -0.1694
+   ],
+   "gain": -0.1032,
+   "resid": [
+    -0.0357,
+    -0.0411,
+    -0.0947,
+    0.0309
+   ],
+   "shift": 0.1297,
+   "linear": {
+    "th": [
+     -0.1353,
+     0.1465,
+     -0.2752,
+     -0.2506
+    ],
+    "gain": -0.14768,
+    "resid": [
+     -0.0394,
+     -0.0515,
+     -0.129,
+     0.0425
+    ],
+    "shift": 0.114
+   },
+   "r_dy_linear": 0.9605
+  },
+  "sA:antiMLM": {
+   "th": [
+    -0.0593,
+    0.2562,
+    -0.3219,
+    -0.3594
+   ],
+   "gain": -0.19702,
+   "resid": [
+    0.0682,
+    -0.0074,
+    -0.1196,
+    0.0344
+   ],
+   "shift": -0.5172,
+   "linear": {
+    "th": [
+     -0.0667,
+     0.2849,
+     -0.3314,
+     -0.3977
+    ],
+    "gain": -0.21614,
+    "resid": [
+     0.0736,
+     -0.0049,
+     -0.1174,
+     0.0311
+    ],
+    "shift": -0.6939
+   },
+   "r_dy_linear": 0.9911
+  },
+  "sA:askwomenadvice": {
+   "th": [
+    -0.0243,
+    -0.1523,
+    0.2047,
+    0.058
+   ],
+   "gain": 0.07075,
+   "resid": [
+    -0.0719,
+    -0.0566,
+    0.1318,
+    -0.0825
+   ],
+   "shift": 0.5029,
+   "linear": {
+    "th": [
+     -0.0376,
+     -0.1418,
+     0.1823,
+     0.064
+    ],
+    "gain": 0.06631,
+    "resid": [
+     -0.0806,
+     -0.0528,
+     0.1167,
+     -0.0676
+    ],
+    "shift": 0.6612
+   },
+   "r_dy_linear": 0.9623
+  },
+  "sA:barstoolsports": {
+   "th": [
+    -0.0007,
+    0.1497,
+    0.034,
+    -0.1366
+   ],
+   "gain": -0.06557,
+   "resid": [
+    0.0394,
+    0.0673,
+    0.0942,
+    -0.0139
+   ],
+   "shift": 0.1247,
+   "linear": {
+    "th": [
+     0.0078,
+     0.1731,
+     0.0289,
+     -0.1499
+    ],
+    "gain": -0.06945,
+    "resid": [
+     0.0529,
+     0.0799,
+     0.0977,
+     -0.012
+    ],
+    "shift": 0.259
+   },
+   "r_dy_linear": 0.9428
+  },
+  "sA:childfree": {
+   "th": [
+    0.058,
+    -0.0611,
+    -0.0479,
+    0.1017
+   ],
+   "gain": 0.03838,
+   "resid": [
+    0.033,
+    -0.0094,
+    -0.0859,
+    0.0256
+   ],
+   "shift": 0.5323,
+   "linear": {
+    "th": [
+     0.0861,
+     -0.0885,
+     -0.0172,
+     0.1382
+    ],
+    "gain": 0.06049,
+    "resid": [
+     0.0468,
+     -0.0074,
+     -0.0771,
+     0.0182
+    ],
+    "shift": 0.4808
+   },
+   "r_dy_linear": 0.9506
+  },
+  "sA:confession": {
+   "th": [
+    0.0043,
+    -0.1866,
+    -0.0483,
+    0.0888
+   ],
+   "gain": 0.05433,
+   "resid": [
+    -0.0304,
+    -0.1142,
+    -0.1013,
+    -0.0174
+   ],
+   "shift": -0.108,
+   "linear": {
+    "th": [
+     -0.0197,
+     -0.1698,
+     -0.0753,
+     0.0522
+    ],
+    "gain": 0.03419,
+    "resid": [
+     -0.0419,
+     -0.124,
+     -0.1091,
+     -0.0156
+    ],
+    "shift": -0.1952
+   },
+   "r_dy_linear": 0.9508
+  },
+  "sA:confessions": {
+   "th": [
+    -0.0172,
+    -0.0567,
+    0.0414,
+    0.0077
+   ],
+   "gain": 0.0172,
+   "resid": [
+    -0.0283,
+    -0.0338,
+    0.0248,
+    -0.0259
+   ],
+   "shift": -0.0971,
+   "linear": {
+    "th": [
+     -0.0437,
+     -0.015,
+     0.0159,
+     -0.0499
+    ],
+    "gain": -0.01283,
+    "resid": [
+     -0.0354,
+     -0.0322,
+     0.0286,
+     -0.0245
+    ],
+    "shift": -0.034
+   },
+   "r_dy_linear": 0.8801
+  },
+  "sA:cringe": {
+   "th": [
+    -0.0887,
+    0.214,
+    -0.1732,
+    -0.2516
+   ],
+   "gain": -0.14164,
+   "resid": [
+    0.0055,
+    0.0238,
+    -0.0316,
+    0.0301
+   ],
+   "shift": 1.1166,
+   "linear": {
+    "th": [
+     -0.1032,
+     0.2395,
+     -0.1895,
+     -0.2779
+    ],
+    "gain": -0.15791,
+    "resid": [
+     -0.0006,
+     0.0277,
+     -0.0331,
+     0.0354
+    ],
+    "shift": 1.182
+   },
+   "r_dy_linear": 0.9844
+  },
+  "sA:danganronpa": {
+   "th": [
+    0.072,
+    -0.1743,
+    0.0851,
+    0.1615
+   ],
+   "gain": 0.09624,
+   "resid": [
+    0.009,
+    -0.0459,
+    -0.0091,
+    -0.0294
+   ],
+   "shift": -0.2558,
+   "linear": {
+    "th": [
+     0.0807,
+     -0.2128,
+     0.1055,
+     0.1905
+    ],
+    "gain": 0.11492,
+    "resid": [
+     0.0061,
+     -0.0587,
+     -0.0083,
+     -0.0375
+    ],
+    "shift": -0.3611
+   },
+   "r_dy_linear": 0.9521
+  },
+  "sA:datingoverthirty": {
+   "th": [
+    -0.0109,
+    -0.014,
+    0.0505,
+    -0.0288
+   ],
+   "gain": 0.00056,
+   "resid": [
+    -0.0112,
+    -0.0133,
+    0.0499,
+    -0.0299
+   ],
+   "shift": 0.6398,
+   "linear": {
+    "th": [
+     0.0007,
+     -0.0224,
+     0.0689,
+     -0.005
+    ],
+    "gain": 0.01243,
+    "resid": [
+     -0.0074,
+     -0.0058,
+     0.0565,
+     -0.0297
+    ],
+    "shift": 0.6005
+   },
+   "r_dy_linear": 0.8915
+  },
+  "sA:devils": {
+   "th": [
+    0.0242,
+    0.0359,
+    0.1374,
+    0.088
+   ],
+   "gain": 0.04013,
+   "resid": [
+    -0.0018,
+    0.0882,
+    0.0984,
+    0.0107
+   ],
+   "shift": -0.1415,
+   "linear": {
+    "th": [
+     0.0175,
+     0.0525,
+     0.1511,
+     0.0994
+    ],
+    "gain": 0.04032,
+    "resid": [
+     -0.0087,
+     0.1066,
+     0.1112,
+     0.0194
+    ],
+    "shift": 0.1938
+   },
+   "r_dy_linear": 0.9494
+  },
+  "sA:entitledparents": {
+   "th": [
+    -0.0825,
+    -0.0174,
+    -0.1467,
+    -0.0124
+   ],
+   "gain": -0.02893,
+   "resid": [
+    -0.0635,
+    -0.0556,
+    -0.1178,
+    0.044
+   ],
+   "shift": 0.2917,
+   "linear": {
+    "th": [
+     -0.0902,
+     -0.0403,
+     -0.158,
+     -0.0034
+    ],
+    "gain": -0.02348,
+    "resid": [
+     -0.0749,
+     -0.0718,
+     -0.1347,
+     0.0432
+    ],
+    "shift": -0.0202
+   },
+   "r_dy_linear": 0.8742
+  },
+  "sA:exmormon": {
+   "th": [
+    0.0655,
+    0.0437,
+    0.0793,
+    -0.0003
+   ],
+   "gain": 0.00904,
+   "resid": [
+    0.0599,
+    0.0553,
+    0.0706,
+    -0.0177
+   ],
+   "shift": 0.3656,
+   "linear": {
+    "th": [
+     0.0837,
+     0.0347,
+     0.1188,
+     0.0366
+    ],
+    "gain": 0.02774,
+    "resid": [
+     0.0656,
+     0.0719,
+     0.0913,
+     -0.0185
+    ],
+    "shift": 0.459
+   },
+   "r_dy_linear": 0.9393
+  },
+  "sA:gatekeeping": {
+   "th": [
+    -0.0972,
+    0.0825,
+    -0.1826,
+    -0.2882
+   ],
+   "gain": -0.13322,
+   "resid": [
+    -0.011,
+    -0.0908,
+    -0.0525,
+    -0.0308
+   ],
+   "shift": -0.7054,
+   "linear": {
+    "th": [
+     -0.0979,
+     0.1182,
+     -0.1731,
+     -0.3443
+    ],
+    "gain": -0.15085,
+    "resid": [
+     0.0,
+     -0.0841,
+     -0.0237,
+     -0.045
+    ],
+    "shift": -0.6983
+   },
+   "r_dy_linear": 0.9704
+  },
+  "sA:gaybros": {
+   "th": [
+    0.1139,
+    -0.3568,
+    0.2439,
+    0.4929
+   ],
+   "gain": 0.25054,
+   "resid": [
+    -0.0446,
+    -0.0254,
+    -0.0028,
+    -0.0013
+   ],
+   "shift": -0.2493,
+   "linear": {
+    "th": [
+     0.114,
+     -0.3854,
+     0.2109,
+     0.5038
+    ],
+    "gain": 0.2521,
+    "resid": [
+     -0.0497,
+     -0.0473,
+     -0.0387,
+     0.0036
+    ],
+    "shift": -0.3852
+   },
+   "r_dy_linear": 0.9869
+  },
+  "sA:holdmycosmo": {
+   "th": [
+    -0.1014,
+    -0.0041,
+    -0.0583,
+    -0.103
+   ],
+   "gain": -0.0462,
+   "resid": [
+    -0.0715,
+    -0.0646,
+    -0.0132,
+    -0.013
+   ],
+   "shift": 0.1033,
+   "linear": {
+    "th": [
+     -0.1211,
+     0.0296,
+     -0.1046,
+     -0.1588
+    ],
+    "gain": -0.07524,
+    "resid": [
+     -0.0723,
+     -0.0713,
+     -0.0301,
+     -0.0095
+    ],
+    "shift": 0.2098
+   },
+   "r_dy_linear": 0.9327
+  },
+  "sA:instant_regret": {
+   "th": [
+    -0.0148,
+    0.1824,
+    -0.2533,
+    -0.1848
+   ],
+   "gain": -0.12102,
+   "resid": [
+    0.0641,
+    0.0189,
+    -0.13,
+    0.058
+   ],
+   "shift": 0.4958,
+   "linear": {
+    "th": [
+     -0.0112,
+     0.2008,
+     -0.283,
+     -0.2225
+    ],
+    "gain": -0.13986,
+    "resid": [
+     0.0796,
+     0.0132,
+     -0.1445,
+     0.055
+    ],
+    "shift": 0.3671
+   },
+   "r_dy_linear": 0.9651
+  },
+  "sA:justneckbeardthings": {
+   "th": [
+    -0.0227,
+    0.2286,
+    -0.0994,
+    -0.2663
+   ],
+   "gain": -0.1363,
+   "resid": [
+    0.0629,
+    0.0504,
+    0.0328,
+    -0.0028
+   ],
+   "shift": -0.2694,
+   "linear": {
+    "th": [
+     0.0021,
+     0.1864,
+     -0.0597,
+     -0.2117
+    ],
+    "gain": -0.10196,
+    "resid": [
+     0.0683,
+     0.0496,
+     0.0412,
+     -0.0094
+    ],
+    "shift": -0.5022
+   },
+   "r_dy_linear": 0.959
+  },
+  "sA:loveafterlockup": {
+   "th": [
+    -0.0246,
+    0.1464,
+    -0.1995,
+    -0.2355
+   ],
+   "gain": -0.12876,
+   "resid": [
+    0.0545,
+    -0.0182,
+    -0.0773,
+    0.0087
+   ],
+   "shift": 0.6487,
+   "linear": {
+    "th": [
+     -0.1068,
+     0.2707,
+     -0.324,
+     -0.4344
+    ],
+    "gain": -0.22629,
+    "resid": [
+     0.0401,
+     -0.0328,
+     -0.0999,
+     0.0146
+    ],
+    "shift": 0.8227
+   },
+   "r_dy_linear": 0.9598
+  },
+  "sA:minnesotavikings": {
+   "th": [
+    0.0854,
+    0.0493,
+    0.1137,
+    0.1356
+   ],
+   "gain": 0.05331,
+   "resid": [
+    0.0504,
+    0.1192,
+    0.0602,
+    0.0323
+   ],
+   "shift": 0.0299,
+   "linear": {
+    "th": [
+     0.0783,
+     0.0572,
+     0.1137,
+     0.1341
+    ],
+    "gain": 0.04942,
+    "resid": [
+     0.0462,
+     0.1235,
+     0.0648,
+     0.036
+    ],
+    "shift": 0.3518
+   },
+   "r_dy_linear": 0.9163
+  },
+  "sA:nonononoyes": {
+   "th": [
+    0.0007,
+    0.1376,
+    -0.1681,
+    -0.0851
+   ],
+   "gain": -0.07437,
+   "resid": [
+    0.0476,
+    0.0401,
+    -0.0963,
+    0.0594
+   ],
+   "shift": 0.0423,
+   "linear": {
+    "th": [
+     -0.0457,
+     0.2139,
+     -0.2759,
+     -0.192
+    ],
+    "gain": -0.136,
+    "resid": [
+     0.0426,
+     0.0315,
+     -0.1412,
+     0.0779
+    ],
+    "shift": 0.0946
+   },
+   "r_dy_linear": 0.9496
+  },
+  "sA:raimimemes": {
+   "th": [
+    -0.0557,
+    0.2222,
+    -0.1574,
+    -0.3717
+   ],
+   "gain": -0.17679,
+   "resid": [
+    0.056,
+    -0.0064,
+    0.015,
+    -0.0302
+   ],
+   "shift": 0.2538,
+   "linear": {
+    "th": [
+     -0.0269,
+     0.2062,
+     -0.1349,
+     -0.3661
+    ],
+    "gain": -0.16169,
+    "resid": [
+     0.0781,
+     -0.0107,
+     0.0252,
+     -0.0453
+    ],
+    "shift": 0.2897
+   },
+   "r_dy_linear": 0.9821
+  },
+  "sA:rant": {
+   "th": [
+    -0.0518,
+    -0.0812,
+    -0.0041,
+    0.0101
+   ],
+   "gain": 0.01276,
+   "resid": [
+    -0.0602,
+    -0.0643,
+    -0.0167,
+    -0.0147
+   ],
+   "shift": 0.4053,
+   "linear": {
+    "th": [
+     -0.0245,
+     -0.116,
+     0.0311,
+     0.0638
+    ],
+    "gain": 0.04163,
+    "resid": [
+     -0.0515,
+     -0.0602,
+     -0.0102,
+     -0.0188
+    ],
+    "shift": 0.3427
+   },
+   "r_dy_linear": 0.8983
+  },
+  "sA:reactiongifs": {
+   "th": [
+    -0.0294,
+    0.0842,
+    0.0541,
+    -0.0472
+   ],
+   "gain": -0.02504,
+   "resid": [
+    -0.0135,
+    0.052,
+    0.078,
+    0.0006
+   ],
+   "shift": -0.5315,
+   "linear": {
+    "th": [
+     0.0141,
+     0.0492,
+     0.0964,
+     0.0086
+    ],
+    "gain": 0.0078,
+    "resid": [
+     0.009,
+     0.0596,
+     0.0886,
+     -0.0069
+    ],
+    "shift": -0.7535
+   },
+   "r_dy_linear": 0.8981
+  },
+  "sA:rpdrcringe": {
+   "th": [
+    0.0742,
+    -0.1688,
+    -0.0046,
+    0.2163
+   ],
+   "gain": 0.09951,
+   "resid": [
+    0.0084,
+    -0.038,
+    -0.1008,
+    0.0214
+   ],
+   "shift": -0.8448,
+   "linear": {
+    "th": [
+     0.0723,
+     -0.1765,
+     0.0091,
+     0.2417
+    ],
+    "gain": 0.1082,
+    "resid": [
+     0.0021,
+     -0.0314,
+     -0.098,
+     0.027
+    ],
+    "shift": -0.7267
+   },
+   "r_dy_linear": 0.9673
+  },
+  "sA:self": {
+   "th": [
+    0.1014,
+    0.0459,
+    0.1166,
+    0.0204
+   ],
+   "gain": 0.02285,
+   "resid": [
+    0.0861,
+    0.0764,
+    0.0934,
+    -0.0253
+   ],
+   "shift": 0.2183,
+   "linear": {
+    "th": [
+     0.1278,
+     -0.0178,
+     0.1448,
+     0.1045
+    ],
+    "gain": 0.06412,
+    "resid": [
+     0.0862,
+     0.0681,
+     0.0813,
+     -0.0227
+    ],
+    "shift": 0.1135
+   },
+   "r_dy_linear": 0.8972
+  },
+  "sA:socialanxiety": {
+   "th": [
+    -0.0584,
+    -0.137,
+    0.1785,
+    0.0767
+   ],
+   "gain": 0.06709,
+   "resid": [
+    -0.1015,
+    -0.0467,
+    0.1108,
+    -0.0556
+   ],
+   "shift": 0.5799,
+   "linear": {
+    "th": [
+     -0.0367,
+     -0.1786,
+     0.2048,
+     0.1439
+    ],
+    "gain": 0.09864,
+    "resid": [
+     -0.1007,
+     -0.0463,
+     0.1072,
+     -0.0518
+    ],
+    "shift": 0.4634
+   },
+   "r_dy_linear": 0.9498
+  },
+  "sA:steelers": {
+   "th": [
+    0.1204,
+    0.0292,
+    0.0845,
+    0.1804
+   ],
+   "gain": 0.06827,
+   "resid": [
+    0.0746,
+    0.119,
+    0.0166,
+    0.0455
+   ],
+   "shift": 0.1784,
+   "linear": {
+    "th": [
+     0.094,
+     0.0408,
+     0.0517,
+     0.1833
+    ],
+    "gain": 0.05903,
+    "resid": [
+     0.0557,
+     0.1199,
+     -0.0068,
+     0.0662
+    ],
+    "shift": 0.1595
+   },
+   "r_dy_linear": 0.9609
+  },
+  "sA:teenagers": {
+   "th": [
+    0.0145,
+    -0.1525,
+    0.2002,
+    0.1046
+   ],
+   "gain": 0.08998,
+   "resid": [
+    -0.0429,
+    -0.0367,
+    0.1139,
+    -0.0675
+   ],
+   "shift": 0.0177,
+   "linear": {
+    "th": [
+     0.031,
+     -0.1768,
+     0.2407,
+     0.1593
+    ],
+    "gain": 0.11372,
+    "resid": [
+     -0.0428,
+     -0.0243,
+     0.1281,
+     -0.0663
+    ],
+    "shift": -0.0379
+   },
+   "r_dy_linear": 0.9641
+  },
+  "sA:thatHappened": {
+   "th": [
+    0.0839,
+    -0.0486,
+    -0.0663,
+    0.0797
+   ],
+   "gain": 0.03026,
+   "resid": [
+    0.0641,
+    -0.0081,
+    -0.0956,
+    0.0203
+   ],
+   "shift": -0.9742,
+   "linear": {
+    "th": [
+     0.0759,
+     -0.0256,
+     -0.0835,
+     0.0419
+    ],
+    "gain": 0.01177,
+    "resid": [
+     0.0683,
+     -0.0098,
+     -0.0951,
+     0.0185
+    ],
+    "shift": -1.1057
+   },
+   "r_dy_linear": 0.8705
+  },
+  "sA:timberwolves": {
+   "th": [
+    0.0022,
+    -0.1774,
+    0.1839,
+    0.2554
+   ],
+   "gain": 0.13334,
+   "resid": [
+    -0.0822,
+    -0.0033,
+    0.0567,
+    -0.0033
+   ],
+   "shift": -0.6768,
+   "linear": {
+    "th": [
+     -0.0087,
+     -0.1515,
+     0.2192,
+     0.2375
+    ],
+    "gain": 0.1241,
+    "resid": [
+     -0.0893,
+     0.015,
+     0.0964,
+     -0.0087
+    ],
+    "shift": -0.4512
+   },
+   "r_dy_linear": 0.9412
+  },
+  "sA:traaaaaaannnnnnnnnns": {
+   "th": [
+    0.0525,
+    -0.2731,
+    0.1412,
+    0.2483
+   ],
+   "gain": 0.14695,
+   "resid": [
+    -0.043,
+    -0.0795,
+    -0.0024,
+    -0.0382
+   ],
+   "shift": -0.4401,
+   "linear": {
+    "th": [
+     0.0639,
+     -0.3162,
+     0.1763,
+     0.2891
+    ],
+    "gain": 0.17006,
+    "resid": [
+     -0.0466,
+     -0.0881,
+     0.0079,
+     -0.0483
+    ],
+    "shift": -0.4469
+   },
+   "r_dy_linear": 0.9678
+  },
+  "sA:vanderpumprules": {
+   "th": [
+    0.0658,
+    0.0624,
+    -0.0982,
+    -0.0337
+   ],
+   "gain": -0.02921,
+   "resid": [
+    0.0848,
+    0.0243,
+    -0.0696,
+    0.0231
+   ],
+   "shift": -0.0919,
+   "linear": {
+    "th": [
+     0.05,
+     0.082,
+     -0.1208,
+     -0.07
+    ],
+    "gain": -0.04709,
+    "resid": [
+     0.0806,
+     0.0189,
+     -0.0742,
+     0.0234
+    ],
+    "shift": -0.0545
+   },
+   "r_dy_linear": 0.9604
+  },
+  "sA:videos": {
+   "th": [
+    0.0802,
+    0.0935,
+    -0.0612,
+    -0.1269
+   ],
+   "gain": -0.05643,
+   "resid": [
+    0.1148,
+    0.0211,
+    -0.007,
+    -0.0192
+   ],
+   "shift": -0.5667,
+   "linear": {
+    "th": [
+     0.117,
+     0.0422,
+     -0.0775,
+     -0.0931
+    ],
+    "gain": -0.03391,
+    "resid": [
+     0.139,
+     -0.0033,
+     -0.0439,
+     -0.0258
+    ],
+    "shift": -0.9768
+   },
+   "r_dy_linear": 0.8607
+  },
+  "sA:wholesomememes": {
+   "th": [
+    -0.0965,
+    -0.2708,
+    0.1493,
+    0.1186
+   ],
+   "gain": 0.09703,
+   "resid": [
+    -0.1602,
+    -0.1444,
+    0.0517,
+    -0.0696
+   ],
+   "shift": -0.2651,
+   "linear": {
+    "th": [
+     -0.118,
+     -0.2552,
+     0.1058,
+     0.0849
+    ],
+    "gain": 0.07549,
+    "resid": [
+     -0.167,
+     -0.154,
+     0.031,
+     -0.0649
+    ],
+    "shift": -0.2515
+   },
+   "r_dy_linear": 0.9612
+  },
+  "sA:yesyesyesyesno": {
+   "th": [
+    0.0106,
+    0.0266,
+    -0.1149,
+    0.071
+   ],
+   "gain": -0.00014,
+   "resid": [
+    0.0107,
+    0.0264,
+    -0.1147,
+    0.0713
+   ],
+   "shift": -0.0722,
+   "linear": {
+    "th": [
+     -0.0115,
+     0.0539,
+     -0.1721,
+     0.0252
+    ],
+    "gain": -0.02804,
+    "resid": [
+     0.0067,
+     0.0163,
+     -0.1443,
+     0.0808
+    ],
+    "shift": -0.0295
+   },
+   "r_dy_linear": 0.906
+  },
+  "sA:youseeingthisshit": {
+   "th": [
+    -0.1607,
+    -0.0188,
+    -0.136,
+    -0.1308
+   ],
+   "gain": -0.06833,
+   "resid": [
+    -0.1158,
+    -0.1071,
+    -0.0677,
+    0.0027
+   ],
+   "shift": 0.4565,
+   "linear": {
+    "th": [
+     -0.175,
+     -0.0111,
+     -0.1944,
+     -0.1636
+    ],
+    "gain": -0.08628,
+    "resid": [
+     -0.119,
+     -0.1268,
+     -0.1089,
+     0.0076
+    ],
+    "shift": 0.4392
+   },
+   "r_dy_linear": 0.9666
+  },
+  "sB:2meirl4meirl": {
+   "th": [
+    -0.1056,
+    -0.1576,
+    -0.0324,
+    0.0133
+   ],
+   "gain": 0.01953,
+   "resid": [
+    -0.1181,
+    -0.1324,
+    -0.0511,
+    -0.0239
+   ],
+   "shift": -0.3329,
+   "linear": {
+    "th": [
+     -0.1068,
+     -0.1599,
+     -0.0385,
+     0.0025
+    ],
+    "gain": 0.01568,
+    "resid": [
+     -0.117,
+     -0.1389,
+     -0.054,
+     -0.0286
+    ],
+    "shift": -0.3339
+   },
+   "r_dy_linear": 0.9425
+  },
+  "sB:4PanelCringe": {
+   "th": [
+    -0.0647,
+    -0.0385,
+    -0.0524,
+    -0.0812
+   ],
+   "gain": -0.02949,
+   "resid": [
+    -0.0454,
+    -0.0768,
+    -0.0241,
+    -0.0244
+   ],
+   "shift": -0.3759,
+   "linear": {
+    "th": [
+     -0.0458,
+     -0.0486,
+     -0.0112,
+     -0.0472
+    ],
+    "gain": -0.00972,
+    "resid": [
+     -0.0395,
+     -0.0616,
+     -0.0016,
+     -0.0279
+    ],
+    "shift": -0.3373
+   },
+   "r_dy_linear": 0.8316
+  },
+  "sB:90DayFiance": {
+   "th": [
+    0.0194,
+    -0.071,
+    0.0156,
+    0.0556
+   ],
+   "gain": 0.03382,
+   "resid": [
+    -0.0022,
+    -0.0272,
+    -0.0169,
+    -0.0092
+   ],
+   "shift": -0.4232,
+   "linear": {
+    "th": [
+     0.0116,
+     -0.07,
+     0.0163,
+     0.0387
+    ],
+    "gain": 0.02724,
+    "resid": [
+     -0.0061,
+     -0.0335,
+     -0.0106,
+     -0.0153
+    ],
+    "shift": -0.5089
+   },
+   "r_dy_linear": 0.9332
+  },
+  "sB:90dayfianceuncensored": {
+   "th": [
+    0.0093,
+    -0.1727,
+    -0.0326,
+    0.1658
+   ],
+   "gain": 0.07557,
+   "resid": [
+    -0.0399,
+    -0.0736,
+    -0.1078,
+    0.019
+   ],
+   "shift": -0.3137,
+   "linear": {
+    "th": [
+     0.0004,
+     -0.2239,
+     -0.0173,
+     0.2001
+    ],
+    "gain": 0.09532,
+    "resid": [
+     -0.0615,
+     -0.096,
+     -0.1117,
+     0.011
+    ],
+    "shift": -0.5138
+   },
+   "r_dy_linear": 0.9683
+  },
+  "sB:Advice": {
+   "th": [
+    -0.0062,
+    -0.0556,
+    0.1937,
+    0.0715
+   ],
+   "gain": 0.05716,
+   "resid": [
+    -0.0434,
+    0.0209,
+    0.1372,
+    -0.0406
+   ],
+   "shift": 0.3226,
+   "linear": {
+    "th": [
+     0.0289,
+     -0.1117,
+     0.2417,
+     0.1681
+    ],
+    "gain": 0.10389,
+    "resid": [
+     -0.0385,
+     0.0276,
+     0.1388,
+     -0.038
+    ],
+    "shift": 0.2328
+   },
+   "r_dy_linear": 0.9243
+  },
+  "sB:AnimalsBeingBros": {
+   "th": [
+    -0.0346,
+    -0.0907,
+    -0.1039,
+    0.0563
+   ],
+   "gain": 0.01469,
+   "resid": [
+    -0.0441,
+    -0.0716,
+    -0.1186,
+    0.0277
+   ],
+   "shift": 0.3944,
+   "linear": {
+    "th": [
+     -0.0819,
+     -0.0559,
+     -0.1604,
+     -0.0046
+    ],
+    "gain": -0.02048,
+    "resid": [
+     -0.0686,
+     -0.0834,
+     -0.1401,
+     0.036
+    ],
+    "shift": 0.21
+   },
+   "r_dy_linear": 0.9276
+  },
+  "sB:AnimalsBeingJerks": {
+   "th": [
+    -0.0598,
+    0.0725,
+    -0.1895,
+    -0.0935
+   ],
+   "gain": -0.07375,
+   "resid": [
+    -0.0134,
+    -0.0225,
+    -0.1186,
+    0.0486
+   ],
+   "shift": 1.0209,
+   "linear": {
+    "th": [
+     -0.1382,
+     0.1925,
+     -0.3059,
+     -0.2634
+    ],
+    "gain": -0.16439,
+    "resid": [
+     -0.0315,
+     -0.028,
+     -0.1431,
+     0.0628
+    ],
+    "shift": 1.212
+   },
+   "r_dy_linear": 0.9248
+  },
+  "sB:AskWomen": {
+   "th": [
+    -0.0583,
+    0.0647,
+    -0.0019,
+    -0.1056
+   ],
+   "gain": -0.04705,
+   "resid": [
+    -0.0273,
+    0.0015,
+    0.0452,
+    -0.0128
+   ],
+   "shift": 0.5074,
+   "linear": {
+    "th": [
+     -0.0512,
+     0.0802,
+     -0.0064,
+     -0.1082
+    ],
+    "gain": -0.05069,
+    "resid": [
+     -0.0183,
+     0.0122,
+     0.0438,
+     -0.0077
+    ],
+    "shift": 0.5728
+   },
+   "r_dy_linear": 0.9489
+  },
+  "sB:Blackops4": {
+   "th": [
+    0.0075,
+    -0.0745,
+    0.3161,
+    0.2014
+   ],
+   "gain": 0.11866,
+   "resid": [
+    -0.0684,
+    0.0793,
+    0.2001,
+    -0.0257
+   ],
+   "shift": 0.0552,
+   "linear": {
+    "th": [
+     -0.0031,
+     -0.1021,
+     0.2979,
+     0.2427
+    ],
+    "gain": 0.12768,
+    "resid": [
+     -0.086,
+     0.0692,
+     0.1715,
+     -0.0107
+    ],
+    "shift": 0.0572
+   },
+   "r_dy_linear": 0.9544
+  },
+  "sB:CollegeBasketball": {
+   "th": [
+    -0.1357,
+    0.0459,
+    0.1033,
+    -0.0349
+   ],
+   "gain": -0.01691,
+   "resid": [
+    -0.1251,
+    0.0241,
+    0.1196,
+    -0.0028
+   ],
+   "shift": -0.4624,
+   "linear": {
+    "th": [
+     -0.1759,
+     0.0731,
+     0.0706,
+     -0.0509
+    ],
+    "gain": -0.0341,
+    "resid": [
+     -0.1538,
+     0.0274,
+     0.1044,
+     0.0168
+    ],
+    "shift": -0.2127
+   },
+   "r_dy_linear": 0.9383
+  },
+  "sB:DetroitPistons": {
+   "th": [
+    0.0511,
+    -0.0926,
+    0.1264,
+    0.2179
+   ],
+   "gain": 0.10186,
+   "resid": [
+    -0.015,
+    0.0413,
+    0.0269,
+    0.0193
+   ],
+   "shift": -0.3651,
+   "linear": {
+    "th": [
+     0.021,
+     -0.0543,
+     0.1245,
+     0.2011
+    ],
+    "gain": 0.08529,
+    "resid": [
+     -0.0344,
+     0.0601,
+     0.04,
+     0.0319
+    ],
+    "shift": -0.0042
+   },
+   "r_dy_linear": 0.9179
+  },
+  "sB:DiWHY": {
+   "th": [
+    -0.0187,
+    0.0145,
+    -0.0204,
+    -0.092
+   ],
+   "gain": -0.03393,
+   "resid": [
+    0.0024,
+    -0.0301,
+    0.0118,
+    -0.0274
+   ],
+   "shift": -0.0676,
+   "linear": {
+    "th": [
+     -0.0101,
+     0.0099,
+     -0.0332,
+     -0.0812
+    ],
+    "gain": -0.02995,
+    "resid": [
+     0.0093,
+     -0.0303,
+     -0.0035,
+     -0.0217
+    ],
+    "shift": -0.1992
+   },
+   "r_dy_linear": 0.8923
+  },
+  "sB:Divorce": {
+   "th": [
+    0.0389,
+    0.0205,
+    -0.0608,
+    0.0052
+   ],
+   "gain": -0.00734,
+   "resid": [
+    0.0436,
+    0.0108,
+    -0.0537,
+    0.0196
+   ],
+   "shift": 0.656,
+   "linear": {
+    "th": [
+     0.0616,
+     -0.0205,
+     -0.0249,
+     0.0614
+    ],
+    "gain": 0.02309,
+    "resid": [
+     0.0466,
+     0.0104,
+     -0.0477,
+     0.0156
+    ],
+    "shift": 0.6957
+   },
+   "r_dy_linear": 0.8752
+  },
+  "sB:Dodgers": {
+   "th": [
+    0.0136,
+    -0.0042,
+    0.1175,
+    0.1387
+   ],
+   "gain": 0.05764,
+   "resid": [
+    -0.0246,
+    0.072,
+    0.0599,
+    0.0265
+   ],
+   "shift": 0.3526,
+   "linear": {
+    "th": [
+     0.0001,
+     0.0292,
+     0.0925,
+     0.1102
+    ],
+    "gain": 0.03798,
+    "resid": [
+     -0.0246,
+     0.0801,
+     0.0549,
+     0.0348
+    ],
+    "shift": 0.5257
+   },
+   "r_dy_linear": 0.9145
+  },
+  "sB:EdmontonOilers": {
+   "th": [
+    0.1023,
+    0.0428,
+    0.1166,
+    0.1178
+   ],
+   "gain": 0.05124,
+   "resid": [
+    0.0688,
+    0.1103,
+    0.0667,
+    0.0181
+   ],
+   "shift": 0.6735,
+   "linear": {
+    "th": [
+     0.0897,
+     0.056,
+     0.1212,
+     0.1137
+    ],
+    "gain": 0.04605,
+    "resid": [
+     0.0598,
+     0.1177,
+     0.0756,
+     0.0223
+    ],
+    "shift": 0.6891
+   },
+   "r_dy_linear": 0.9408
+  },
+  "sB:LGBTeens": {
+   "th": [
+    0.1545,
+    -0.2856,
+    0.2753,
+    0.3569
+   ],
+   "gain": 0.20505,
+   "resid": [
+    0.0161,
+    -0.0119,
+    0.0685,
+    -0.0485
+   ],
+   "shift": -0.1823,
+   "linear": {
+    "th": [
+     0.1608,
+     -0.2927,
+     0.3026,
+     0.3712
+    ],
+    "gain": 0.2148,
+    "resid": [
+     0.0214,
+     -0.0046,
+     0.0899,
+     -0.055
+    ],
+    "shift": -0.0415
+   },
+   "r_dy_linear": 0.9805
+  },
+  "sB:MaliciousCompliance": {
+   "th": [
+    -0.1168,
+    0.2011,
+    -0.1664,
+    -0.32
+   ],
+   "gain": -0.16146,
+   "resid": [
+    -0.0122,
+    -0.0133,
+    -0.0074,
+    -0.0012
+   ],
+   "shift": 0.2144,
+   "linear": {
+    "th": [
+     -0.1314,
+     0.2285,
+     -0.1985,
+     -0.3672
+    ],
+    "gain": -0.18452,
+    "resid": [
+     -0.0116,
+     -0.019,
+     -0.0158,
+     -0.0011
+    ],
+    "shift": 0.1624
+   },
+   "r_dy_linear": 0.9881
+  },
+  "sB:Marriage": {
+   "th": [
+    0.1644,
+    0.0835,
+    0.0346,
+    0.0359
+   ],
+   "gain": 0.01392,
+   "resid": [
+    0.1555,
+    0.102,
+    0.0213,
+    0.0086
+   ],
+   "shift": 0.5212,
+   "linear": {
+    "th": [
+     0.1665,
+     0.0688,
+     0.0344,
+     0.0546
+    ],
+    "gain": 0.02216,
+    "resid": [
+     0.1521,
+     0.0985,
+     0.0124,
+     0.0106
+    ],
+    "shift": 0.5191
+   },
+   "r_dy_linear": 0.9439
+  },
+  "sB:My600lbLife": {
+   "th": [
+    -0.0004,
+    -0.0298,
+    -0.0848,
+    0.0213
+   ],
+   "gain": -0.00031,
+   "resid": [
+    -0.0002,
+    -0.0302,
+    -0.0845,
+    0.0219
+   ],
+   "shift": 0.4295,
+   "linear": {
+    "th": [
+     0.0136,
+     -0.0344,
+     -0.0923,
+     0.0196
+    ],
+    "gain": 0.00034,
+    "resid": [
+     0.0134,
+     -0.034,
+     -0.0926,
+     0.0189
+    ],
+    "shift": 0.5059
+   },
+   "r_dy_linear": 0.9471
+  },
+  "sB:NYGiants": {
+   "th": [
+    0.2231,
+    0.0231,
+    0.194,
+    0.2231
+   ],
+   "gain": 0.10781,
+   "resid": [
+    0.153,
+    0.1637,
+    0.0902,
+    0.0139
+   ],
+   "shift": -0.6701,
+   "linear": {
+    "th": [
+     0.2278,
+     0.0672,
+     0.2121,
+     0.2198
+    ],
+    "gain": 0.09861,
+    "resid": [
+     0.1638,
+     0.1995,
+     0.1144,
+     0.0241
+    ],
+    "shift": -0.3652
+   },
+   "r_dy_linear": 0.9523
+  },
+  "sB:NYYankees": {
+   "th": [
+    0.2325,
+    0.019,
+    0.1591,
+    0.1897
+   ],
+   "gain": 0.09267,
+   "resid": [
+    0.1699,
+    0.1426,
+    0.0661,
+    0.0046
+   ],
+   "shift": -0.8155,
+   "linear": {
+    "th": [
+     0.2668,
+     0.0198,
+     0.2456,
+     0.2373
+    ],
+    "gain": 0.12058,
+    "resid": [
+     0.1885,
+     0.1815,
+     0.1262,
+     -0.002
+    ],
+    "shift": -0.4775
+   },
+   "r_dy_linear": 0.931
+  },
+  "sB:OkCupid": {
+   "th": [
+    0.0566,
+    -0.0367,
+    0.0962,
+    0.053
+   ],
+   "gain": 0.04128,
+   "resid": [
+    0.0297,
+    0.0171,
+    0.0559,
+    -0.0268
+   ],
+   "shift": -0.3425,
+   "linear": {
+    "th": [
+     0.1096,
+     -0.0943,
+     0.1741,
+     0.1461
+    ],
+    "gain": 0.09244,
+    "resid": [
+     0.0496,
+     0.0297,
+     0.0826,
+     -0.0373
+    ],
+    "shift": -0.5687
+   },
+   "r_dy_linear": 0.9207
+  },
+  "sB:OrlandoMagic": {
+   "th": [
+    0.0547,
+    0.0051,
+    0.0113,
+    0.0961
+   ],
+   "gain": 0.0329,
+   "resid": [
+    0.033,
+    0.0482,
+    -0.0212,
+    0.0321
+   ],
+   "shift": -0.2012,
+   "linear": {
+    "th": [
+     0.0493,
+     -0.0073,
+     0.049,
+     0.1302
+    ],
+    "gain": 0.04884,
+    "resid": [
+     0.0176,
+     0.0583,
+     0.0006,
+     0.0333
+    ],
+    "shift": -0.1494
+   },
+   "r_dy_linear": 0.9643
+  },
+  "sB:TalesFromYourServer": {
+   "th": [
+    -0.0841,
+    0.0263,
+    -0.1613,
+    -0.1231
+   ],
+   "gain": -0.06965,
+   "resid": [
+    -0.0387,
+    -0.0666,
+    -0.0924,
+    0.0141
+   ],
+   "shift": 0.285,
+   "linear": {
+    "th": [
+     -0.0974,
+     0.0432,
+     -0.2017,
+     -0.1594
+    ],
+    "gain": -0.08928,
+    "resid": [
+     -0.0394,
+     -0.0765,
+     -0.1133,
+     0.0177
+    ],
+    "shift": 0.3169
+   },
+   "r_dy_linear": 0.9662
+  },
+  "sB:TeenMomOGandTeenMom2": {
+   "th": [
+    0.0402,
+    -0.1957,
+    0.0514,
+    0.2166
+   ],
+   "gain": 0.1105,
+   "resid": [
+    -0.0296,
+    -0.052,
+    -0.0553,
+    0.0023
+   ],
+   "shift": -0.6449,
+   "linear": {
+    "th": [
+     0.018,
+     -0.1806,
+     0.0209,
+     0.1931
+    ],
+    "gain": 0.09215,
+    "resid": [
+     -0.0418,
+     -0.057,
+     -0.0704,
+     0.0103
+    ],
+    "shift": -0.724
+   },
+   "r_dy_linear": 0.9689
+  },
+  "sB:TheSimpsons": {
+   "th": [
+    -0.0273,
+    0.1584,
+    -0.239,
+    -0.262
+   ],
+   "gain": -0.14351,
+   "resid": [
+    0.0621,
+    -0.0266,
+    -0.1029,
+    0.0129
+   ],
+   "shift": 0.2385,
+   "linear": {
+    "th": [
+     -0.0192,
+     0.159,
+     -0.2551,
+     -0.295
+    ],
+    "gain": -0.149,
+    "resid": [
+     0.0776,
+     -0.0409,
+     -0.1076,
+     0.0007
+    ],
+    "shift": 0.189
+   },
+   "r_dy_linear": 0.9814
+  },
+  "sB:TheWalkingDeadGame": {
+   "th": [
+    0.0754,
+    0.112,
+    -0.0595,
+    -0.0051
+   ],
+   "gain": -0.024,
+   "resid": [
+    0.0909,
+    0.0796,
+    -0.0354,
+    0.0425
+   ],
+   "shift": 0.3062,
+   "linear": {
+    "th": [
+     0.1027,
+     0.0654,
+     -0.0387,
+     0.0764
+    ],
+    "gain": 0.01293,
+    "resid": [
+     0.0943,
+     0.0828,
+     -0.0515,
+     0.0508
+    ],
+    "shift": 0.2921
+   },
+   "r_dy_linear": 0.8674
+  },
+  "sB:The_Mueller": {
+   "th": [
+    -0.0395,
+    0.2571,
+    -0.197,
+    -0.273
+   ],
+   "gain": -0.15731,
+   "resid": [
+    0.0628,
+    0.0507,
+    -0.0404,
+    0.0338
+   ],
+   "shift": -0.4197,
+   "linear": {
+    "th": [
+     -0.005,
+     0.2386,
+     -0.142,
+     -0.2167
+    ],
+    "gain": -0.12522,
+    "resid": [
+     0.0763,
+     0.0707,
+     -0.018,
+     0.0318
+    ],
+    "shift": -0.392
+   },
+   "r_dy_linear": 0.9654
+  },
+  "sB:TooAfraidToAsk": {
+   "th": [
+    -0.1986,
+    0.0985,
+    -0.1817,
+    -0.2733
+   ],
+   "gain": -0.1372,
+   "resid": [
+    -0.1065,
+    -0.0848,
+    -0.0434,
+    0.001
+   ],
+   "shift": 0.2233,
+   "linear": {
+    "th": [
+     -0.1904,
+     0.1457,
+     -0.2066,
+     -0.3168
+    ],
+    "gain": -0.16141,
+    "resid": [
+     -0.0856,
+     -0.0708,
+     -0.0468,
+     0.0035
+    ],
+    "shift": 0.247
+   },
+   "r_dy_linear": 0.9846
+  },
+  "sB:TrollXChromosomes": {
+   "th": [
+    -0.0007,
+    -0.0911,
+    -0.0647,
+    0.0731
+   ],
+   "gain": 0.02982,
+   "resid": [
+    -0.0189,
+    -0.0525,
+    -0.0927,
+    0.016
+   ],
+   "shift": -0.5292,
+   "linear": {
+    "th": [
+     0.0219,
+     -0.1791,
+     -0.0566,
+     0.1619
+    ],
+    "gain": 0.07282,
+    "resid": [
+     -0.0253,
+     -0.0814,
+     -0.1287,
+     0.0174
+    ],
+    "shift": -0.8182
+   },
+   "r_dy_linear": 0.9461
+  },
+  "sB:TrueOffMyChest": {
+   "th": [
+    0.0295,
+    0.0289,
+    -0.1123,
+    -0.0344
+   ],
+   "gain": -0.02734,
+   "resid": [
+    0.0483,
+    -0.0083,
+    -0.0842,
+    0.0208
+   ],
+   "shift": 0.3505,
+   "linear": {
+    "th": [
+     0.0437,
+     0.0252,
+     -0.0445,
+     -0.0056
+    ],
+    "gain": -0.00848,
+    "resid": [
+     0.0492,
+     0.0138,
+     -0.0361,
+     0.0112
+    ],
+    "shift": 0.5669
+   },
+   "r_dy_linear": 0.8933
+  },
+  "sB:Wellthatsucks": {
+   "th": [
+    -0.1288,
+    0.0936,
+    -0.1152,
+    -0.2384
+   ],
+   "gain": -0.11418,
+   "resid": [
+    -0.0539,
+    -0.0552,
+    -0.0048,
+    -0.0164
+   ],
+   "shift": 0.3146,
+   "linear": {
+    "th": [
+     -0.1299,
+     0.107,
+     -0.1244,
+     -0.2714
+    ],
+    "gain": -0.12461,
+    "resid": [
+     -0.049,
+     -0.0602,
+     -0.001,
+     -0.0241
+    ],
+    "shift": 0.4403
+   },
+   "r_dy_linear": 0.9823
+  },
+  "sB:antiMLM": {
+   "th": [
+    0.0253,
+    0.205,
+    -0.1671,
+    -0.1512
+   ],
+   "gain": -0.10191,
+   "resid": [
+    0.0933,
+    0.072,
+    -0.0639,
+    0.049
+   ],
+   "shift": 0.1237,
+   "linear": {
+    "th": [
+     0.0099,
+     0.2218,
+     -0.2062,
+     -0.1929
+    ],
+    "gain": -0.12301,
+    "resid": [
+     0.0897,
+     0.0568,
+     -0.0844,
+     0.0511
+    ],
+    "shift": 0.0695
+   },
+   "r_dy_linear": 0.9713
+  },
+  "sB:askwomenadvice": {
+   "th": [
+    0.0535,
+    -0.0629,
+    0.1055,
+    0.1289
+   ],
+   "gain": 0.06583,
+   "resid": [
+    0.0088,
+    0.0269,
+    0.0376,
+    -0.004
+   ],
+   "shift": 0.2448,
+   "linear": {
+    "th": [
+     0.0443,
+     -0.05,
+     0.0986,
+     0.1159
+    ],
+    "gain": 0.05934,
+    "resid": [
+     0.0058,
+     0.0296,
+     0.0399,
+     -0.0018
+    ],
+    "shift": 0.2032
+   },
+   "r_dy_linear": 0.9527
+  },
+  "sB:barstoolsports": {
+   "th": [
+    -0.0972,
+    -0.1023,
+    0.0519,
+    -0.0123
+   ],
+   "gain": 0.01539,
+   "resid": [
+    -0.1062,
+    -0.083,
+    0.0381,
+    -0.0409
+   ],
+   "shift": -0.3042,
+   "linear": {
+    "th": [
+     -0.1005,
+     -0.1329,
+     0.0734,
+     0.0275
+    ],
+    "gain": 0.03367,
+    "resid": [
+     -0.1224,
+     -0.0878,
+     0.0401,
+     -0.0393
+    ],
+    "shift": -0.3954
+   },
+   "r_dy_linear": 0.936
+  },
+  "sB:childfree": {
+   "th": [
+    -0.0341,
+    0.0334,
+    -0.1243,
+    -0.0884
+   ],
+   "gain": -0.05175,
+   "resid": [
+    -0.0009,
+    -0.0351,
+    -0.0732,
+    0.0134
+   ],
+   "shift": 0.1861,
+   "linear": {
+    "th": [
+     -0.0255,
+     0.0415,
+     -0.1007,
+     -0.0865
+    ],
+    "gain": -0.04813,
+    "resid": [
+     0.0058,
+     -0.023,
+     -0.053,
+     0.009
+    ],
+    "shift": 0.2733
+   },
+   "r_dy_linear": 0.9589
+  },
+  "sB:confession": {
+   "th": [
+    0.0026,
+    -0.0812,
+    -0.0106,
+    0.0349
+   ],
+   "gain": 0.02409,
+   "resid": [
+    -0.013,
+    -0.0493,
+    -0.0341,
+    -0.0121
+   ],
+   "shift": -0.1748,
+   "linear": {
+    "th": [
+     0.0066,
+     -0.0785,
+     -0.0151,
+     0.0424
+    ],
+    "gain": 0.02506,
+    "resid": [
+     -0.0097,
+     -0.0449,
+     -0.0399,
+     -0.0073
+    ],
+    "shift": -0.1754
+   },
+   "r_dy_linear": 0.9218
+  },
+  "sB:confessions": {
+   "th": [
+    0.0472,
+    -0.1722,
+    0.0041,
+    0.1451
+   ],
+   "gain": 0.08186,
+   "resid": [
+    -0.0045,
+    -0.0678,
+    -0.0726,
+    -0.0083
+   ],
+   "shift": 0.1933,
+   "linear": {
+    "th": [
+     0.0737,
+     -0.2165,
+     0.0276,
+     0.2047
+    ],
+    "gain": 0.10812,
+    "resid": [
+     0.0035,
+     -0.0715,
+     -0.0795,
+     -0.0099
+    ],
+    "shift": 0.2171
+   },
+   "r_dy_linear": 0.9702
+  },
+  "sB:cringe": {
+   "th": [
+    -0.0304,
+    -0.0279,
+    -0.082,
+    0.0314
+   ],
+   "gain": -0.00015,
+   "resid": [
+    -0.0303,
+    -0.0281,
+    -0.0819,
+    0.0317
+   ],
+   "shift": -0.8059,
+   "linear": {
+    "th": [
+     -0.008,
+     -0.0692,
+     -0.0485,
+     0.068
+    ],
+    "gain": 0.02443,
+    "resid": [
+     -0.0239,
+     -0.0365,
+     -0.0727,
+     0.0195
+    ],
+    "shift": -0.7257
+   },
+   "r_dy_linear": 0.8861
+  },
+  "sB:danganronpa": {
+   "th": [
+    0.1111,
+    -0.0158,
+    0.053,
+    0.0307
+   ],
+   "gain": 0.02929,
+   "resid": [
+    0.0926,
+    0.0231,
+    0.0243,
+    -0.0265
+   ],
+   "shift": -0.2608,
+   "linear": {
+    "th": [
+     0.0987,
+     -0.025,
+     0.0356,
+     0.0237
+    ],
+    "gain": 0.0252,
+    "resid": [
+     0.0824,
+     0.0088,
+     0.0106,
+     -0.0263
+    ],
+    "shift": -0.3015
+   },
+   "r_dy_linear": 0.9157
+  },
+  "sB:datingoverthirty": {
+   "th": [
+    -0.0265,
+    0.0884,
+    0.1516,
+    -0.0761
+   ],
+   "gain": -0.01962,
+   "resid": [
+    -0.0137,
+    0.0622,
+    0.1707,
+    -0.0373
+   ],
+   "shift": 1.2038,
+   "linear": {
+    "th": [
+     0.018,
+     0.0286,
+     0.2301,
+     0.0189
+    ],
+    "gain": 0.03344,
+    "resid": [
+     -0.0038,
+     0.0734,
+     0.197,
+     -0.0475
+    ],
+    "shift": 1.0501
+   },
+   "r_dy_linear": 0.8382
+  },
+  "sB:devils": {
+   "th": [
+    0.0276,
+    -0.1464,
+    0.1531,
+    0.2137
+   ],
+   "gain": 0.11422,
+   "resid": [
+    -0.044,
+    0.001,
+    0.044,
+    -0.0068
+   ],
+   "shift": -0.9179,
+   "linear": {
+    "th": [
+     0.0128,
+     -0.1449,
+     0.1426,
+     0.2018
+    ],
+    "gain": 0.10427,
+    "resid": [
+     -0.0549,
+     -0.0051,
+     0.0394,
+     -0.0051
+    ],
+    "shift": -0.8264
+   },
+   "r_dy_linear": 0.9688
+  },
+  "sB:entitledparents": {
+   "th": [
+    0.0087,
+    0.1991,
+    -0.1014,
+    -0.195
+   ],
+   "gain": -0.10614,
+   "resid": [
+    0.0781,
+    0.0598,
+    0.0054,
+    0.0114
+   ],
+   "shift": 0.6451,
+   "linear": {
+    "th": [
+     -0.014,
+     0.2605,
+     -0.1235,
+     -0.253
+    ],
+    "gain": -0.1377,
+    "resid": [
+     0.0754,
+     0.0759,
+     0.0129,
+     0.0202
+    ],
+    "shift": 0.594
+   },
+   "r_dy_linear": 0.973
+  },
+  "sB:exmormon": {
+   "th": [
+    -0.0518,
+    0.2494,
+    -0.2276,
+    -0.4212
+   ],
+   "gain": -0.20027,
+   "resid": [
+    0.0762,
+    -0.0201,
+    -0.0303,
+    -0.0231
+   ],
+   "shift": 0.4049,
+   "linear": {
+    "th": [
+     -0.0607,
+     0.2599,
+     -0.2597,
+     -0.4427
+    ],
+    "gain": -0.21344,
+    "resid": [
+     0.0778,
+     -0.0264,
+     -0.0483,
+     -0.0192
+    ],
+    "shift": 0.3019
+   },
+   "r_dy_linear": 0.992
+  },
+  "sB:gatekeeping": {
+   "th": [
+    -0.0647,
+    -0.0492,
+    0.0819,
+    -0.0003
+   ],
+   "gain": 0.01516,
+   "resid": [
+    -0.0742,
+    -0.0297,
+    0.0675,
+    -0.0292
+   ],
+   "shift": -0.3396,
+   "linear": {
+    "th": [
+     -0.0829,
+     -0.0247,
+     0.097,
+     -0.0325
+    ],
+    "gain": 0.00152,
+    "resid": [
+     -0.0839,
+     -0.0226,
+     0.0955,
+     -0.0355
+    ],
+    "shift": -0.2138
+   },
+   "r_dy_linear": 0.9074
+  },
+  "sB:gaybros": {
+   "th": [
+    0.1577,
+    -0.2134,
+    0.2399,
+    0.3163
+   ],
+   "gain": 0.17832,
+   "resid": [
+    0.0416,
+    0.0198,
+    0.0627,
+    -0.0325
+   ],
+   "shift": 0.1948,
+   "linear": {
+    "th": [
+     0.1562,
+     -0.198,
+     0.2105,
+     0.2718
+    ],
+    "gain": 0.15618,
+    "resid": [
+     0.0548,
+     0.0115,
+     0.0559,
+     -0.0381
+    ],
+    "shift": 0.029
+   },
+   "r_dy_linear": 0.9804
+  },
+  "sB:holdmycosmo": {
+   "th": [
+    -0.2313,
+    0.0648,
+    -0.205,
+    -0.261
+   ],
+   "gain": -0.13723,
+   "resid": [
+    -0.1425,
+    -0.1139,
+    -0.07,
+    0.0066
+   ],
+   "shift": 0.1776,
+   "linear": {
+    "th": [
+     -0.2613,
+     0.0842,
+     -0.2727,
+     -0.3112
+    ],
+    "gain": -0.16395,
+    "resid": [
+     -0.1549,
+     -0.1357,
+     -0.1104,
+     0.014
+    ],
+    "shift": -0.0084
+   },
+   "r_dy_linear": 0.9512
+  },
+  "sB:instant_regret": {
+   "th": [
+    -0.0224,
+    0.0216,
+    -0.241,
+    -0.011
+   ],
+   "gain": -0.04273,
+   "resid": [
+    0.005,
+    -0.0357,
+    -0.1989,
+    0.0734
+   ],
+   "shift": 0.2877,
+   "linear": {
+    "th": [
+     -0.0562,
+     0.0286,
+     -0.327,
+     -0.0539
+    ],
+    "gain": -0.07084,
+    "resid": [
+     -0.0102,
+     -0.0664,
+     -0.2568,
+     0.0867
+    ],
+    "shift": 0.0404
+   },
+   "r_dy_linear": 0.9105
+  },
+  "sB:justneckbeardthings": {
+   "th": [
+    0.0149,
+    0.0463,
+    -0.0854,
+    -0.049
+   ],
+   "gain": -0.03356,
+   "resid": [
+    0.0365,
+    0.0026,
+    -0.0529,
+    0.016
+   ],
+   "shift": -0.6349,
+   "linear": {
+    "th": [
+     0.0408,
+     0.0276,
+     -0.0581,
+     -0.0008
+    ],
+    "gain": -0.00975,
+    "resid": [
+     0.0471,
+     0.0145,
+     -0.0485,
+     0.0186
+    ],
+    "shift": -0.6512
+   },
+   "r_dy_linear": 0.8857
+  },
+  "sB:loveafterlockup": {
+   "th": [
+    -0.0901,
+    0.0282,
+    -0.0356,
+    -0.0773
+   ],
+   "gain": -0.04081,
+   "resid": [
+    -0.0642,
+    -0.0252,
+    0.0048,
+    0.0016
+   ],
+   "shift": -0.1469,
+   "linear": {
+    "th": [
+     -0.1162,
+     0.0347,
+     -0.047,
+     -0.1123
+    ],
+    "gain": -0.05483,
+    "resid": [
+     -0.0806,
+     -0.0389,
+     0.0073,
+     -0.0035
+    ],
+    "shift": -0.1835
+   },
+   "r_dy_linear": 0.9342
+  },
+  "sB:minnesotavikings": {
+   "th": [
+    0.1321,
+    0.0359,
+    0.0603,
+    0.1007
+   ],
+   "gain": 0.04262,
+   "resid": [
+    0.1036,
+    0.0918,
+    0.018,
+    0.017
+   ],
+   "shift": 0.0256,
+   "linear": {
+    "th": [
+     0.126,
+     0.0376,
+     0.0804,
+     0.1166
+    ],
+    "gain": 0.04797,
+    "resid": [
+     0.0949,
+     0.1019,
+     0.0329,
+     0.0214
+    ],
+    "shift": 0.1403
+   },
+   "r_dy_linear": 0.9664
+  },
+  "sB:nonononoyes": {
+   "th": [
+    0.0765,
+    -0.0632,
+    -0.0519,
+    0.1908
+   ],
+   "gain": 0.06688,
+   "resid": [
+    0.0343,
+    0.0237,
+    -0.1155,
+    0.0617
+   ],
+   "shift": 0.4912,
+   "linear": {
+    "th": [
+     0.0847,
+     -0.0783,
+     -0.0487,
+     0.2147
+    ],
+    "gain": 0.07535,
+    "resid": [
+     0.0358,
+     0.0228,
+     -0.1233,
+     0.0652
+    ],
+    "shift": 0.6149
+   },
+   "r_dy_linear": 0.9676
+  },
+  "sB:raimimemes": {
+   "th": [
+    0.0362,
+    0.0858,
+    -0.1029,
+    -0.1577
+   ],
+   "gain": -0.07403,
+   "resid": [
+    0.0825,
+    -0.0098,
+    -0.033,
+    -0.0175
+   ],
+   "shift": -0.3084,
+   "linear": {
+    "th": [
+     0.0291,
+     0.0852,
+     -0.1312,
+     -0.1905
+    ],
+    "gain": -0.08451,
+    "resid": [
+     0.084,
+     -0.0282,
+     -0.0475,
+     -0.0228
+    ],
+    "shift": -0.4548
+   },
+   "r_dy_linear": 0.9371
+  },
+  "sB:rant": {
+   "th": [
+    -0.0492,
+    -0.0671,
+    0.1131,
+    0.0534
+   ],
+   "gain": 0.03993,
+   "resid": [
+    -0.0744,
+    -0.0155,
+    0.074,
+    -0.0236
+   ],
+   "shift": -0.3119,
+   "linear": {
+    "th": [
+     -0.025,
+     -0.0976,
+     0.1371,
+     0.0963
+    ],
+    "gain": 0.06184,
+    "resid": [
+     -0.0652,
+     -0.0146,
+     0.0759,
+     -0.0264
+    ],
+    "shift": -0.3118
+   },
+   "r_dy_linear": 0.9314
+  },
+  "sB:reactiongifs": {
+   "th": [
+    0.0606,
+    0.0609,
+    0.0029,
+    0.0288
+   ],
+   "gain": 0.00264,
+   "resid": [
+    0.0589,
+    0.0643,
+    0.0003,
+    0.0237
+   ],
+   "shift": 0.1801,
+   "linear": {
+    "th": [
+     0.1041,
+     0.0269,
+     0.0641,
+     0.1031
+    ],
+    "gain": 0.04195,
+    "resid": [
+     0.0769,
+     0.0832,
+     0.0225,
+     0.0199
+    ],
+    "shift": 0.0792
+   },
+   "r_dy_linear": 0.911
+  },
+  "sB:rpdrcringe": {
+   "th": [
+    -0.0598,
+    0.0462,
+    -0.1062,
+    -0.1541
+   ],
+   "gain": -0.07538,
+   "resid": [
+    -0.0125,
+    -0.0496,
+    -0.0364,
+    -0.0114
+   ],
+   "shift": -0.764,
+   "linear": {
+    "th": [
+     -0.0538,
+     0.0326,
+     -0.1142,
+     -0.1424
+    ],
+    "gain": -0.06645,
+    "resid": [
+     -0.0107,
+     -0.0565,
+     -0.0484,
+     -0.0106
+    ],
+    "shift": -0.9271
+   },
+   "r_dy_linear": 0.929
+  },
+  "sB:self": {
+   "th": [
+    0.0305,
+    -0.0987,
+    0.1385,
+    0.0456
+   ],
+   "gain": 0.05368,
+   "resid": [
+    -0.0051,
+    -0.0273,
+    0.0846,
+    -0.0599
+   ],
+   "shift": 0.4081,
+   "linear": {
+    "th": [
+     0.0373,
+     -0.0927,
+     0.1518,
+     0.0315
+    ],
+    "gain": 0.05063,
+    "resid": [
+     0.0044,
+     -0.0248,
+     0.1017,
+     -0.0689
+    ],
+    "shift": 0.5419
+   },
+   "r_dy_linear": 0.9642
+  },
+  "sB:socialanxiety": {
+   "th": [
+    -0.0519,
+    -0.1791,
+    0.1113,
+    0.1026
+   ],
+   "gain": 0.07209,
+   "resid": [
+    -0.0998,
+    -0.0808,
+    0.0387,
+    -0.0415
+   ],
+   "shift": 0.5479,
+   "linear": {
+    "th": [
+     -0.0504,
+     -0.1711,
+     0.0977,
+     0.1198
+    ],
+    "gain": 0.07442,
+    "resid": [
+     -0.0987,
+     -0.0713,
+     0.024,
+     -0.0279
+    ],
+    "shift": 0.6243
+   },
+   "r_dy_linear": 0.9643
+  },
+  "sB:steelers": {
+   "th": [
+    -0.0033,
+    0.2091,
+    0.0728,
+    -0.1251
+   ],
+   "gain": -0.06365,
+   "resid": [
+    0.0397,
+    0.1245,
+    0.1366,
+    0.0007
+   ],
+   "shift": 0.17,
+   "linear": {
+    "th": [
+     -0.0148,
+     0.2066,
+     0.0644,
+     -0.1082
+    ],
+    "gain": -0.06131,
+    "resid": [
+     0.025,
+     0.1244,
+     0.1251,
+     0.0134
+    ],
+    "shift": 0.2849
+   },
+   "r_dy_linear": 0.9606
+  },
+  "sB:teenagers": {
+   "th": [
+    -0.0019,
+    -0.1678,
+    0.2736,
+    0.145
+   ],
+   "gain": 0.1122,
+   "resid": [
+    -0.0742,
+    -0.0219,
+    0.1647,
+    -0.0725
+   ],
+   "shift": -0.225,
+   "linear": {
+    "th": [
+     -0.026,
+     -0.15,
+     0.2524,
+     0.119
+    ],
+    "gain": 0.09392,
+    "resid": [
+     -0.087,
+     -0.024,
+     0.1594,
+     -0.0673
+    ],
+    "shift": -0.2093
+   },
+   "r_dy_linear": 0.9591
+  },
+  "sB:thatHappened": {
+   "th": [
+    -0.1862,
+    0.1484,
+    -0.2672,
+    -0.2675
+   ],
+   "gain": -0.15932,
+   "resid": [
+    -0.0831,
+    -0.0599,
+    -0.1117,
+    0.0433
+   ],
+   "shift": -0.4463,
+   "linear": {
+    "th": [
+     -0.2005,
+     0.1511,
+     -0.3014,
+     -0.2654
+    ],
+    "gain": -0.16222,
+    "resid": [
+     -0.0952,
+     -0.0665,
+     -0.1407,
+     0.0564
+    ],
+    "shift": -0.6524
+   },
+   "r_dy_linear": 0.9815
+  },
+  "sB:timberwolves": {
+   "th": [
+    -0.07,
+    0.1159,
+    -0.0346,
+    -0.1735
+   ],
+   "gain": -0.08101,
+   "resid": [
+    -0.0161,
+    0.0075,
+    0.047,
+    -0.0134
+   ],
+   "shift": -0.3544,
+   "linear": {
+    "th": [
+     -0.0815,
+     0.1297,
+     -0.0344,
+     -0.1637
+    ],
+    "gain": -0.08206,
+    "resid": [
+     -0.0282,
+     0.0196,
+     0.0468,
+     -0.0009
+    ],
+    "shift": -0.2802
+   },
+   "r_dy_linear": 0.9635
+  },
+  "sB:traaaaaaannnnnnnnnns": {
+   "th": [
+    0.1554,
+    -0.293,
+    0.2148,
+    0.3001
+   ],
+   "gain": 0.18548,
+   "resid": [
+    0.0334,
+    -0.0491,
+    0.0294,
+    -0.0597
+   ],
+   "shift": -0.6331,
+   "linear": {
+    "th": [
+     0.1404,
+     -0.3214,
+     0.1976,
+     0.3141
+    ],
+    "gain": 0.18789,
+    "resid": [
+     0.0184,
+     -0.0694,
+     0.0115,
+     -0.0587
+    ],
+    "shift": -0.7215
+   },
+   "r_dy_linear": 0.9778
+  },
+  "sB:vanderpumprules": {
+   "th": [
+    -0.072,
+    -0.0645,
+    0.0975,
+    -0.0153
+   ],
+   "gain": 0.01569,
+   "resid": [
+    -0.0817,
+    -0.0444,
+    0.0826,
+    -0.0451
+   ],
+   "shift": -0.2392,
+   "linear": {
+    "th": [
+     -0.08,
+     -0.0595,
+     0.0894,
+     -0.039
+    ],
+    "gain": 0.00545,
+    "resid": [
+     -0.0836,
+     -0.0522,
+     0.084,
+     -0.0498
+    ],
+    "shift": -0.3846
+   },
+   "r_dy_linear": 0.9456
+  },
+  "sB:videos": {
+   "th": [
+    0.0104,
+    0.2506,
+    -0.0956,
+    -0.1923
+   ],
+   "gain": -0.11227,
+   "resid": [
+    0.0836,
+    0.1004,
+    0.0174,
+    0.0313
+   ],
+   "shift": 0.3048,
+   "linear": {
+    "th": [
+     0.0095,
+     0.285,
+     -0.0919,
+     -0.2262
+    ],
+    "gain": -0.12833,
+    "resid": [
+     0.0928,
+     0.1129,
+     0.0352,
+     0.0284
+    ],
+    "shift": 0.3628
+   },
+   "r_dy_linear": 0.9719
+  },
+  "sB:wholesomememes": {
+   "th": [
+    0.0927,
+    -0.0732,
+    0.1477,
+    0.0962
+   ],
+   "gain": 0.07188,
+   "resid": [
+    0.0476,
+    0.0199,
+    0.0779,
+    -0.0416
+   ],
+   "shift": 0.0466,
+   "linear": {
+    "th": [
+     0.085,
+     -0.072,
+     0.1456,
+     0.0669
+    ],
+    "gain": 0.06006,
+    "resid": [
+     0.046,
+     0.0086,
+     0.0862,
+     -0.0523
+    ],
+    "shift": 0.0089
+   },
+   "r_dy_linear": 0.9242
+  },
+  "sB:yesyesyesyesno": {
+   "th": [
+    -0.0752,
+    0.0548,
+    -0.2025,
+    -0.1816
+   ],
+   "gain": -0.09705,
+   "resid": [
+    -0.0121,
+    -0.073,
+    -0.107,
+    0.0087
+   ],
+   "shift": -0.1304,
+   "linear": {
+    "th": [
+     -0.1034,
+     0.0739,
+     -0.2625,
+     -0.2279
+    ],
+    "gain": -0.12309,
+    "resid": [
+     -0.0235,
+     -0.0912,
+     -0.1407,
+     0.0163
+    ],
+    "shift": -0.1954
+   },
+   "r_dy_linear": 0.9689
+  },
+  "sB:youseeingthisshit": {
+   "th": [
+    -0.0815,
+    0.0867,
+    -0.2662,
+    -0.2001
+   ],
+   "gain": -0.11867,
+   "resid": [
+    -0.0056,
+    -0.0683,
+    -0.1512,
+    0.0312
+   ],
+   "shift": -0.3232,
+   "linear": {
+    "th": [
+     -0.0583,
+     0.0713,
+     -0.2389,
+     -0.1876
+    ],
+    "gain": -0.10401,
+    "resid": [
+     0.0093,
+     -0.0682,
+     -0.1359,
+     0.0187
+    ],
+    "shift": -0.1646
+   },
+   "r_dy_linear": 0.9686
+  },
+  "tA:alt.atheism": {
+   "th": [
+    0.0501,
+    -0.0116,
+    -0.1405,
+    -0.0483
+   ],
+   "gain": -0.02697,
+   "resid": [
+    0.0677,
+    -0.0471,
+    -0.1133,
+    0.004
+   ],
+   "shift": 0.2002,
+   "linear": {
+    "th": [
+     0.0129,
+     0.0357,
+     -0.178,
+     -0.1415
+    ],
+    "gain": -0.06956,
+    "resid": [
+     0.0581,
+     -0.0576,
+     -0.1091,
+     -0.0035
+    ],
+    "shift": 0.3461
+   },
+   "r_dy_linear": 0.9332
+  },
+  "tA:comp.graphics": {
+   "th": [
+    0.0088,
+    0.1078,
+    0.0654,
+    -0.1688
+   ],
+   "gain": -0.05614,
+   "resid": [
+    0.0464,
+    0.0325,
+    0.123,
+    -0.057
+   ],
+   "shift": 0.0028,
+   "linear": {
+    "th": [
+     -0.022,
+     0.1243,
+     -0.0146,
+     -0.2241
+    ],
+    "gain": -0.0897,
+    "resid": [
+     0.0362,
+     0.004,
+     0.0742,
+     -0.0462
+    ],
+    "shift": -0.1161
+   },
+   "r_dy_linear": 0.926
+  },
+  "tA:comp.os.ms-windows.misc": {
+   "th": [
+    -0.1169,
+    0.1927,
+    0.0872,
+    -0.2581
+   ],
+   "gain": -0.10769,
+   "resid": [
+    -0.0464,
+    0.0497,
+    0.1929,
+    -0.0476
+   ],
+   "shift": 0.1617,
+   "linear": {
+    "th": [
+     -0.1382,
+     0.1886,
+     -0.0016,
+     -0.2543
+    ],
+    "gain": -0.11894,
+    "resid": [
+     -0.0609,
+     0.0291,
+     0.1162,
+     -0.0184
+    ],
+    "shift": -0.189
+   },
+   "r_dy_linear": 0.9096
+  },
+  "tA:comp.sys.ibm.pc.hardware": {
+   "th": [
+    -0.1493,
+    0.0961,
+    0.0464,
+    -0.1088
+   ],
+   "gain": -0.05782,
+   "resid": [
+    -0.114,
+    0.0209,
+    0.1013,
+    0.0004
+   ],
+   "shift": 0.2867,
+   "linear": {
+    "th": [
+     -0.159,
+     0.0773,
+     0.0284,
+     -0.0587
+    ],
+    "gain": -0.04137,
+    "resid": [
+     -0.1321,
+     0.0218,
+     0.0694,
+     0.0233
+    ],
+    "shift": 0.2066
+   },
+   "r_dy_linear": 0.9218
+  },
+  "tA:comp.sys.mac.hardware": {
+   "th": [
+    -0.0774,
+    0.0522,
+    0.2365,
+    0.0078
+   ],
+   "gain": 0.01998,
+   "resid": [
+    -0.0895,
+    0.0779,
+    0.2172,
+    -0.0298
+   ],
+   "shift": 0.2302,
+   "linear": {
+    "th": [
+     -0.068,
+     0.0208,
+     0.2098,
+     0.0551
+    ],
+    "gain": 0.03433,
+    "resid": [
+     -0.0903,
+     0.0668,
+     0.1758,
+     -0.013
+    ],
+    "shift": 0.0271
+   },
+   "r_dy_linear": 0.9196
+  },
+  "tA:comp.windows.x": {
+   "th": [
+    -0.1254,
+    0.1966,
+    0.014,
+    -0.2522
+   ],
+   "gain": -0.12223,
+   "resid": [
+    -0.0479,
+    0.0414,
+    0.1305,
+    -0.022
+   ],
+   "shift": 0.0339,
+   "linear": {
+    "th": [
+     -0.1642,
+     0.2019,
+     -0.0565,
+     -0.247
+    ],
+    "gain": -0.12936,
+    "resid": [
+     -0.0802,
+     0.0284,
+     0.0716,
+     0.0097
+    ],
+    "shift": -0.1385
+   },
+   "r_dy_linear": 0.937
+  },
+  "tA:misc.forsale": {
+   "th": [
+    0.0466,
+    -0.1155,
+    0.2749,
+    0.1589
+   ],
+   "gain": 0.10872,
+   "resid": [
+    -0.0262,
+    0.0295,
+    0.1607,
+    -0.0565
+   ],
+   "shift": -0.2002,
+   "linear": {
+    "th": [
+     0.0747,
+     -0.1305,
+     0.2874,
+     0.1707
+    ],
+    "gain": 0.11864,
+    "resid": [
+     -0.0023,
+     0.0286,
+     0.1699,
+     -0.0647
+    ],
+    "shift": -0.4161
+   },
+   "r_dy_linear": 0.9675
+  },
+  "tA:rec.autos": {
+   "th": [
+    0.009,
+    -0.1199,
+    0.1115,
+    0.149
+   ],
+   "gain": 0.08314,
+   "resid": [
+    -0.0429,
+    -0.0118,
+    0.0322,
+    -0.0101
+   ],
+   "shift": 0.733,
+   "linear": {
+    "th": [
+     0.0191,
+     -0.1141,
+     0.1243,
+     0.1489
+    ],
+    "gain": 0.0818,
+    "resid": [
+     -0.034,
+     -0.0044,
+     0.0433,
+     -0.0134
+    ],
+    "shift": 0.9747
+   },
+   "r_dy_linear": 0.9337
+  },
+  "tA:rec.motorcycles": {
+   "th": [
+    -0.0641,
+    -0.2052,
+    0.0184,
+    0.1787
+   ],
+   "gain": 0.08679,
+   "resid": [
+    -0.1196,
+    -0.0918,
+    -0.0663,
+    0.011
+   ],
+   "shift": 0.4102,
+   "linear": {
+    "th": [
+     -0.0725,
+     -0.2388,
+     -0.0082,
+     0.2063
+    ],
+    "gain": 0.09447,
+    "resid": [
+     -0.1339,
+     -0.1121,
+     -0.1017,
+     0.0188
+    ],
+    "shift": 0.1632
+   },
+   "r_dy_linear": 0.9309
+  },
+  "tA:rec.sport.baseball": {
+   "th": [
+    0.0231,
+    -0.2883,
+    0.1455,
+    0.3504
+   ],
+   "gain": 0.17416,
+   "resid": [
+    -0.0906,
+    -0.0541,
+    -0.0261,
+    0.0061
+   ],
+   "shift": -1.0284,
+   "linear": {
+    "th": [
+     -0.0051,
+     -0.2734,
+     0.16,
+     0.345
+    ],
+    "gain": 0.169,
+    "resid": [
+     -0.1148,
+     -0.0467,
+     -0.0074,
+     0.0097
+    ],
+    "shift": -0.9216
+   },
+   "r_dy_linear": 0.9704
+  },
+  "tA:rec.sport.hockey": {
+   "th": [
+    0.0492,
+    -0.0817,
+    0.1644,
+    0.2075
+   ],
+   "gain": 0.10377,
+   "resid": [
+    -0.017,
+    0.0526,
+    0.0641,
+    0.0089
+   ],
+   "shift": -0.8115,
+   "linear": {
+    "th": [
+     0.0352,
+     -0.0712,
+     0.1753,
+     0.2119
+    ],
+    "gain": 0.0998,
+    "resid": [
+     -0.0296,
+     0.0626,
+     0.0765,
+     0.0139
+    ],
+    "shift": -0.6718
+   },
+   "r_dy_linear": 0.9528
+  },
+  "tA:sci.crypt": {
+   "th": [
+    -0.032,
+    0.1356,
+    -0.3416,
+    -0.2598
+   ],
+   "gain": -0.15158,
+   "resid": [
+    0.0655,
+    -0.0622,
+    -0.1841,
+    0.035
+   ],
+   "shift": -0.1199,
+   "linear": {
+    "th": [
+     -0.0195,
+     0.1689,
+     -0.3055,
+     -0.2864
+    ],
+    "gain": -0.1555,
+    "resid": [
+     0.0815,
+     -0.0396,
+     -0.1515,
+     0.0222
+    ],
+    "shift": -0.0046
+   },
+   "r_dy_linear": 0.9796
+  },
+  "tA:sci.electronics": {
+   "th": [
+    -0.0791,
+    0.0519,
+    -0.0706,
+    -0.1026
+   ],
+   "gain": -0.05814,
+   "resid": [
+    -0.0427,
+    -0.0225,
+    -0.015,
+    0.0065
+   ],
+   "shift": 0.263,
+   "linear": {
+    "th": [
+     -0.0369,
+     -0.0401,
+     -0.0686,
+     0.0085
+    ],
+    "gain": -0.00297,
+    "resid": [
+     -0.035,
+     -0.044,
+     -0.0656,
+     0.0144
+    ],
+    "shift": -0.1636
+   },
+   "r_dy_linear": 0.5191
+  },
+  "tA:sci.med": {
+   "th": [
+    0.1007,
+    -0.1385,
+    -0.0579,
+    0.1849
+   ],
+   "gain": 0.0795,
+   "resid": [
+    0.0498,
+    -0.0303,
+    -0.1333,
+    0.0268
+   ],
+   "shift": -0.1836,
+   "linear": {
+    "th": [
+     0.1015,
+     -0.1421,
+     -0.0478,
+     0.1895
+    ],
+    "gain": 0.08198,
+    "resid": [
+     0.0483,
+     -0.0321,
+     -0.1289,
+     0.0268
+    ],
+    "shift": -0.2537
+   },
+   "r_dy_linear": 0.9394
+  },
+  "tA:sci.space": {
+   "th": [
+    0.1765,
+    0.0354,
+    0.1134,
+    0.0765
+   ],
+   "gain": 0.04755,
+   "resid": [
+    0.1469,
+    0.0975,
+    0.0681,
+    -0.015
+   ],
+   "shift": -0.1651,
+   "linear": {
+    "th": [
+     0.1867,
+     0.0936,
+     0.1315,
+     0.0336
+    ],
+    "gain": 0.02698,
+    "resid": [
+     0.1691,
+     0.1298,
+     0.1048,
+     -0.0199
+    ],
+    "shift": 0.3049
+   },
+   "r_dy_linear": 0.903
+  },
+  "tA:soc.religion.christian": {
+   "th": [
+    0.083,
+    -0.0133,
+    -0.0548,
+    -0.0213
+   ],
+   "gain": -0.0036,
+   "resid": [
+    0.0854,
+    -0.0179,
+    -0.0513,
+    -0.0145
+   ],
+   "shift": 0.3198,
+   "linear": {
+    "th": [
+     0.0651,
+     0.0204,
+     -0.0546,
+     -0.0713
+    ],
+    "gain": -0.0253,
+    "resid": [
+     0.0815,
+     -0.0135,
+     -0.0295,
+     -0.0211
+    ],
+    "shift": 0.6994
+   },
+   "r_dy_linear": 0.8653
+  },
+  "tA:talk.politics.guns": {
+   "th": [
+    -0.0459,
+    0.0065,
+    -0.237,
+    -0.0334
+   ],
+   "gain": -0.05014,
+   "resid": [
+    -0.0144,
+    -0.0582,
+    -0.1879,
+    0.062
+   ],
+   "shift": -0.2553,
+   "linear": {
+    "th": [
+     -0.0621,
+     0.0571,
+     -0.2389,
+     -0.0897
+    ],
+    "gain": -0.07445,
+    "resid": [
+     -0.0137,
+     -0.0427,
+     -0.1651,
+     0.058
+    ],
+    "shift": 0.052
+   },
+   "r_dy_linear": 0.9018
+  },
+  "tA:talk.politics.mideast": {
+   "th": [
+    0.1212,
+    -0.0956,
+    -0.2052,
+    0.1264
+   ],
+   "gain": 0.03591,
+   "resid": [
+    0.0976,
+    -0.0483,
+    -0.2407,
+    0.0565
+   ],
+   "shift": 0.147,
+   "linear": {
+    "th": [
+     0.0851,
+     -0.0413,
+     -0.2028,
+     0.0355
+    ],
+    "gain": -0.00276,
+    "resid": [
+     0.0869,
+     -0.045,
+     -0.2001,
+     0.041
+    ],
+    "shift": 0.4109
+   },
+   "r_dy_linear": 0.8723
+  },
+  "tA:talk.politics.misc": {
+   "th": [
+    0.1337,
+    -0.0686,
+    -0.183,
+    0.1169
+   ],
+   "gain": 0.03228,
+   "resid": [
+    0.1129,
+    -0.0263,
+    -0.2149,
+    0.0547
+   ],
+   "shift": -0.5588,
+   "linear": {
+    "th": [
+     0.1647,
+     -0.0518,
+     -0.1062,
+     0.1132
+    ],
+    "gain": 0.04145,
+    "resid": [
+     0.1378,
+     0.0038,
+     -0.1472,
+     0.0309
+    ],
+    "shift": -0.3168
+   },
+   "r_dy_linear": 0.91
+  },
+  "tA:talk.religion.misc": {
+   "th": [
+    0.054,
+    0.102,
+    -0.1532,
+    -0.1134
+   ],
+   "gain": -0.06954,
+   "resid": [
+    0.098,
+    0.0122,
+    -0.0838,
+    0.0196
+   ],
+   "shift": 0.1037,
+   "linear": {
+    "th": [
+     0.0385,
+     0.1641,
+     -0.1624,
+     -0.221
+    ],
+    "gain": -0.1113,
+    "resid": [
+     0.1107,
+     0.0148,
+     -0.0522,
+     -0.0002
+    ],
+    "shift": 0.4154
+   },
+   "r_dy_linear": 0.9185
+  },
+  "tB:alt.atheism": {
+   "th": [
+    0.0307,
+    0.0709,
+    -0.1153,
+    -0.1385
+   ],
+   "gain": -0.06637,
+   "resid": [
+    0.0738,
+    -0.0157,
+    -0.0492,
+    -0.01
+   ],
+   "shift": 0.3225,
+   "linear": {
+    "th": [
+     0.0068,
+     0.1035,
+     -0.132,
+     -0.2213
+    ],
+    "gain": -0.09866,
+    "resid": [
+     0.0708,
+     -0.0289,
+     -0.0343,
+     -0.0256
+    ],
+    "shift": 0.5417
+   },
+   "r_dy_linear": 0.9417
+  },
+  "tB:comp.graphics": {
+   "th": [
+    -0.0025,
+    0.1306,
+    0.076,
+    -0.1616
+   ],
+   "gain": -0.05795,
+   "resid": [
+    0.0362,
+    0.0527,
+    0.1354,
+    -0.0463
+   ],
+   "shift": -0.0848,
+   "linear": {
+    "th": [
+     -0.0254,
+     0.1483,
+     0.0106,
+     -0.2084
+    ],
+    "gain": -0.08664,
+    "resid": [
+     0.0309,
+     0.0321,
+     0.0964,
+     -0.0365
+    ],
+    "shift": -0.1552
+   },
+   "r_dy_linear": 0.929
+  },
+  "tB:comp.os.ms-windows.misc": {
+   "th": [
+    -0.1062,
+    0.1042,
+    0.1895,
+    -0.1155
+   ],
+   "gain": -0.03598,
+   "resid": [
+    -0.0827,
+    0.0568,
+    0.2244,
+    -0.0462
+   ],
+   "shift": 0.2946,
+   "linear": {
+    "th": [
+     -0.1447,
+     0.1194,
+     0.0992,
+     -0.1336
+    ],
+    "gain": -0.05896,
+    "resid": [
+     -0.1064,
+     0.0403,
+     0.1576,
+     -0.0166
+    ],
+    "shift": 0.1052
+   },
+   "r_dy_linear": 0.8797
+  },
+  "tB:comp.sys.ibm.pc.hardware": {
+   "th": [
+    -0.0897,
+    0.0765,
+    0.1331,
+    -0.0258
+   ],
+   "gain": -0.01146,
+   "resid": [
+    -0.0827,
+    0.0618,
+    0.1441,
+    -0.0043
+   ],
+   "shift": 0.1096,
+   "linear": {
+    "th": [
+     -0.0841,
+     0.0501,
+     0.1152,
+     0.0462
+    ],
+    "gain": 0.01175,
+    "resid": [
+     -0.0917,
+     0.0659,
+     0.1036,
+     0.0229
+    ],
+    "shift": 0.023
+   },
+   "r_dy_linear": 0.8691
+  },
+  "tB:comp.sys.mac.hardware": {
+   "th": [
+    -0.0958,
+    0.0518,
+    0.1937,
+    -0.0388
+   ],
+   "gain": -0.00172,
+   "resid": [
+    -0.0947,
+    0.0496,
+    0.1954,
+    -0.0355
+   ],
+   "shift": 0.0164,
+   "linear": {
+    "th": [
+     -0.0889,
+     0.0374,
+     0.1586,
+     0.0037
+    ],
+    "gain": 0.00791,
+    "resid": [
+     -0.094,
+     0.048,
+     0.1508,
+     -0.012
+    ],
+    "shift": -0.2963
+   },
+   "r_dy_linear": 0.8779
+  },
+  "tB:comp.windows.x": {
+   "th": [
+    -0.1128,
+    0.1033,
+    0.072,
+    -0.1616
+   ],
+   "gain": -0.06631,
+   "resid": [
+    -0.0697,
+    0.0177,
+    0.1368,
+    -0.034
+   ],
+   "shift": -0.2012,
+   "linear": {
+    "th": [
+     -0.1673,
+     0.1244,
+     -0.0373,
+     -0.1878
+    ],
+    "gain": -0.09597,
+    "resid": [
+     -0.105,
+     -0.0043,
+     0.0578,
+     0.0026
+    ],
+    "shift": -0.4728
+   },
+   "r_dy_linear": 0.8593
+  },
+  "tB:misc.forsale": {
+   "th": [
+    0.0114,
+    -0.089,
+    0.2313,
+    0.0777
+   ],
+   "gain": 0.07108,
+   "resid": [
+    -0.0369,
+    0.0073,
+    0.1559,
+    -0.065
+   ],
+   "shift": -0.2378,
+   "linear": {
+    "th": [
+     0.0279,
+     -0.0991,
+     0.226,
+     0.0756
+    ],
+    "gain": 0.07352,
+    "resid": [
+     -0.0198,
+     -0.0005,
+     0.1532,
+     -0.0703
+    ],
+    "shift": -0.4541
+   },
+   "r_dy_linear": 0.953
+  },
+  "tB:rec.autos": {
+   "th": [
+    0.0775,
+    -0.1515,
+    0.1502,
+    0.2232
+   ],
+   "gain": 0.12448,
+   "resid": [
+    0.0001,
+    0.0075,
+    0.031,
+    -0.0107
+   ],
+   "shift": 0.3179,
+   "linear": {
+    "th": [
+     0.0874,
+     -0.1611,
+     0.1696,
+     0.2377
+    ],
+    "gain": 0.12784,
+    "resid": [
+     0.0044,
+     0.0104,
+     0.043,
+     -0.0159
+    ],
+    "shift": 0.5418
+   },
+   "r_dy_linear": 0.9575
+  },
+  "tB:rec.motorcycles": {
+   "th": [
+    -0.1918,
+    -0.1269,
+    -0.1882,
+    -0.0203
+   ],
+   "gain": -0.02746,
+   "resid": [
+    -0.1738,
+    -0.1626,
+    -0.1605,
+    0.0332
+   ],
+   "shift": 1.0868,
+   "linear": {
+    "th": [
+     -0.1501,
+     -0.1767,
+     -0.1362,
+     0.0649
+    ],
+    "gain": 0.01872,
+    "resid": [
+     -0.1622,
+     -0.1516,
+     -0.1547,
+     0.0278
+    ],
+    "shift": 1.0161
+   },
+   "r_dy_linear": 0.9134
+  },
+  "tB:rec.sport.baseball": {
+   "th": [
+    0.0346,
+    -0.2459,
+    0.2441,
+    0.3271
+   ],
+   "gain": 0.17251,
+   "resid": [
+    -0.0798,
+    -0.0125,
+    0.0683,
+    -0.0168
+   ],
+   "shift": -0.6747,
+   "linear": {
+    "th": [
+     0.0371,
+     -0.252,
+     0.2722,
+     0.3447
+    ],
+    "gain": 0.18432,
+    "resid": [
+     -0.0826,
+     -0.0048,
+     0.0897,
+     -0.021
+    ],
+    "shift": -0.5623
+   },
+   "r_dy_linear": 0.9746
+  },
+  "tB:rec.sport.hockey": {
+   "th": [
+    0.0245,
+    -0.1299,
+    0.1331,
+    0.2459
+   ],
+   "gain": 0.11501,
+   "resid": [
+    -0.0508,
+    0.0215,
+    0.0195,
+    0.0217
+   ],
+   "shift": -0.4386,
+   "linear": {
+    "th": [
+     -0.0095,
+     -0.1145,
+     0.1294,
+     0.2367
+    ],
+    "gain": 0.1044,
+    "resid": [
+     -0.0773,
+     0.0255,
+     0.026,
+     0.0296
+    ],
+    "shift": -0.2652
+   },
+   "r_dy_linear": 0.9379
+  },
+  "tB:sci.crypt": {
+   "th": [
+    0.0182,
+    0.2093,
+    -0.2322,
+    -0.241
+   ],
+   "gain": -0.14121,
+   "resid": [
+    0.1079,
+    0.026,
+    -0.0911,
+    0.0294
+   ],
+   "shift": -0.1132,
+   "linear": {
+    "th": [
+     0.0531,
+     0.2174,
+     -0.1799,
+     -0.2359
+    ],
+    "gain": -0.12656,
+    "resid": [
+     0.1352,
+     0.0477,
+     -0.0546,
+     0.0152
+    ],
+    "shift": 0.1484
+   },
+   "r_dy_linear": 0.972
+  },
+  "tB:sci.electronics": {
+   "th": [
+    0.031,
+    0.0573,
+    0.013,
+    -0.0284
+   ],
+   "gain": -0.01445,
+   "resid": [
+    0.0401,
+    0.0385,
+    0.0271,
+    -0.0008
+   ],
+   "shift": -0.1117,
+   "linear": {
+    "th": [
+     0.0663,
+     0.0137,
+     0.015,
+     0.0309
+    ],
+    "gain": 0.01414,
+    "resid": [
+     0.0571,
+     0.0327,
+     0.001,
+     0.0029
+    ],
+    "shift": -0.5988
+   },
+   "r_dy_linear": 0.684
+  },
+  "tB:sci.med": {
+   "th": [
+    0.0531,
+    -0.1685,
+    -0.1532,
+    0.1814
+   ],
+   "gain": 0.06678,
+   "resid": [
+    0.0092,
+    -0.0766,
+    -0.2168,
+    0.0474
+   ],
+   "shift": 0.0423,
+   "linear": {
+    "th": [
+     0.022,
+     -0.142,
+     -0.1883,
+     0.1373
+    ],
+    "gain": 0.04072,
+    "resid": [
+     -0.0045,
+     -0.0873,
+     -0.2286,
+     0.0565
+    ],
+    "shift": 0.0058
+   },
+   "r_dy_linear": 0.944
+  },
+  "tB:sci.space": {
+   "th": [
+    0.1509,
+    0.0163,
+    -0.0221,
+    0.0362
+   ],
+   "gain": 0.01778,
+   "resid": [
+    0.14,
+    0.0396,
+    -0.0394,
+    0.002
+   ],
+   "shift": -0.3554,
+   "linear": {
+    "th": [
+     0.1933,
+     0.0233,
+     0.0261,
+     0.0739
+    ],
+    "gain": 0.03738,
+    "resid": [
+     0.169,
+     0.0735,
+     -0.0109,
+     -0.0002
+    ],
+    "shift": -0.0529
+   },
+   "r_dy_linear": 0.8964
+  },
+  "tB:soc.religion.christian": {
+   "th": [
+    0.1042,
+    0.0535,
+    -0.0407,
+    -0.047
+   ],
+   "gain": -0.0198,
+   "resid": [
+    0.1169,
+    0.0282,
+    -0.021,
+    -0.0095
+   ],
+   "shift": 0.0268,
+   "linear": {
+    "th": [
+     0.0901,
+     0.1286,
+     -0.0474,
+     -0.1595
+    ],
+    "gain": -0.06687,
+    "resid": [
+     0.1336,
+     0.039,
+     0.0188,
+     -0.0268
+    ],
+    "shift": 0.3993
+   },
+   "r_dy_linear": 0.8508
+  },
+  "tB:talk.politics.guns": {
+   "th": [
+    -0.0205,
+    0.0382,
+    -0.3048,
+    -0.06
+   ],
+   "gain": -0.06933,
+   "resid": [
+    0.0246,
+    -0.0541,
+    -0.2335,
+    0.077
+   ],
+   "shift": 0.1723,
+   "linear": {
+    "th": [
+     -0.0275,
+     0.0657,
+     -0.3011,
+     -0.0885
+    ],
+    "gain": -0.08122,
+    "resid": [
+     0.0253,
+     -0.0433,
+     -0.2207,
+     0.0726
+    ],
+    "shift": 0.3093
+   },
+   "r_dy_linear": 0.9424
+  },
+  "tB:talk.politics.mideast": {
+   "th": [
+    0.0826,
+    -0.0023,
+    -0.2455,
+    -0.0211
+   ],
+   "gain": -0.03343,
+   "resid": [
+    0.1043,
+    -0.0456,
+    -0.2129,
+    0.0425
+   ],
+   "shift": -0.0543,
+   "linear": {
+    "th": [
+     0.0597,
+     0.0341,
+     -0.2639,
+     -0.0837
+    ],
+    "gain": -0.06086,
+    "resid": [
+     0.0992,
+     -0.0476,
+     -0.2037,
+     0.037
+    ],
+    "shift": 0.1621
+   },
+   "r_dy_linear": 0.9188
+  },
+  "tB:talk.politics.misc": {
+   "th": [
+    0.0579,
+    -0.2133,
+    -0.1153,
+    0.1884
+   ],
+   "gain": 0.08223,
+   "resid": [
+    0.0041,
+    -0.1029,
+    -0.1966,
+    0.0273
+   ],
+   "shift": -0.4074,
+   "linear": {
+    "th": [
+     0.0692,
+     -0.1803,
+     -0.0594,
+     0.1613
+    ],
+    "gain": 0.07678,
+    "resid": [
+     0.0193,
+     -0.0774,
+     -0.1354,
+     0.009
+    ],
+    "shift": -0.1067
+   },
+   "r_dy_linear": 0.921
+  },
+  "tB:talk.religion.misc": {
+   "th": [
+    0.0828,
+    0.0117,
+    -0.1743,
+    0.0188
+   ],
+   "gain": -0.01483,
+   "resid": [
+    0.0922,
+    -0.0074,
+    -0.1597,
+    0.047
+   ],
+   "shift": 0.0907,
+   "linear": {
+    "th": [
+     0.0831,
+     0.0394,
+     -0.1806,
+     -0.0371
+    ],
+    "gain": -0.0352,
+    "resid": [
+     0.1059,
+     -0.0078,
+     -0.1457,
+     0.0328
+    ],
+    "shift": 0.4155
+   },
+   "r_dy_linear": 0.8989
+  },
+  "iso0": {
+   "th": [
+    0.0311,
+    -0.0158,
+    -0.0955,
+    0.0227
+   ],
+   "gain": -0.00138,
+   "resid": [
+    0.032,
+    -0.0175,
+    -0.0942,
+    0.0253
+   ],
+   "shift": -1.1878,
+   "linear": {
+    "th": [
+     0.0475,
+     -0.05,
+     -0.0877,
+     0.0677
+    ],
+    "gain": 0.02038,
+    "resid": [
+     0.0343,
+     -0.0227,
+     -0.1079,
+     0.0273
+    ],
+    "shift": -1.3016
+   },
+   "r_dy_linear": 0.9382
+  },
+  "iso1": {
+   "th": [
+    0.0333,
+    0.0712,
+    -0.0459,
+    -0.0666
+   ],
+   "gain": -0.03596,
+   "resid": [
+    0.0565,
+    0.0242,
+    -0.0109,
+    0.003
+   ],
+   "shift": -0.2766,
+   "linear": {
+    "th": [
+     0.0567,
+     0.0569,
+     0.0019,
+     -0.0343
+    ],
+    "gain": -0.01479,
+    "resid": [
+     0.0663,
+     0.0371,
+     0.0166,
+     -0.0049
+    ],
+    "shift": -0.2362
+   },
+   "r_dy_linear": 0.9414
+  },
+  "iso2": {
+   "th": [
+    -0.0697,
+    -0.0722,
+    0.0027,
+    0.015
+   ],
+   "gain": 0.01187,
+   "resid": [
+    -0.0774,
+    -0.0567,
+    -0.0088,
+    -0.0079
+   ],
+   "shift": -0.0631,
+   "linear": {
+    "th": [
+     -0.0413,
+     -0.1096,
+     0.0413,
+     0.0672
+    ],
+    "gain": 0.04125,
+    "resid": [
+     -0.0681,
+     -0.0543,
+     0.0004,
+     -0.0146
+    ],
+    "shift": -0.155
+   },
+   "r_dy_linear": 0.8183
+  },
+  "iso3": {
+   "th": [
+    -0.0169,
+    -0.0006,
+    -0.0145,
+    0.0184
+   ],
+   "gain": 0.00174,
+   "resid": [
+    -0.018,
+    0.0017,
+    -0.0161,
+    0.015
+   ],
+   "shift": 0.5238,
+   "linear": {
+    "th": [
+     -0.0108,
+     -0.0096,
+     0.0074,
+     0.0225
+    ],
+    "gain": 0.00811,
+    "resid": [
+     -0.016,
+     0.0013,
+     -0.0006,
+     0.0064
+    ],
+    "shift": 0.5307
+   },
+   "r_dy_linear": 0.9031
+  },
+  "iso4": {
+   "th": [
+    0.1017,
+    0.0255,
+    0.0205,
+    -0.032
+   ],
+   "gain": -0.00162,
+   "resid": [
+    0.1027,
+    0.0234,
+    0.0221,
+    -0.0288
+   ],
+   "shift": -0.8842,
+   "linear": {
+    "th": [
+     0.1028,
+     0.0362,
+     0.0165,
+     -0.0462
+    ],
+    "gain": -0.00802,
+    "resid": [
+     0.108,
+     0.0255,
+     0.0244,
+     -0.0303
+    ],
+    "shift": -0.8896
+   },
+   "r_dy_linear": 0.9662
+  },
+  "iso5": {
+   "th": [
+    0.0023,
+    0.0181,
+    -0.1317,
+    -0.0318
+   ],
+   "gain": -0.03222,
+   "resid": [
+    0.0225,
+    -0.0227,
+    -0.1004,
+    0.029
+   ],
+   "shift": -0.1875,
+   "linear": {
+    "th": [
+     -0.0072,
+     0.0299,
+     -0.1426,
+     -0.0499
+    ],
+    "gain": -0.03995,
+    "resid": [
+     0.0187,
+     -0.0236,
+     -0.1031,
+     0.0293
+    ],
+    "shift": -0.1713
+   },
+   "r_dy_linear": 0.9563
+  },
+  "iso6": {
+   "th": [
+    0.0729,
+    0.0366,
+    -0.0051,
+    -0.0054
+   ],
+   "gain": -0.00249,
+   "resid": [
+    0.0745,
+    0.0333,
+    -0.0027,
+    -0.0005
+   ],
+   "shift": 0.1103,
+   "linear": {
+    "th": [
+     0.0747,
+     0.0646,
+     0.0008,
+     -0.0279
+    ],
+    "gain": -0.01297,
+    "resid": [
+     0.0831,
+     0.0472,
+     0.0137,
+     -0.0022
+    ],
+    "shift": 0.2355
+   },
+   "r_dy_linear": 0.9083
+  },
+  "iso7": {
+   "th": [
+    -0.0396,
+    0.0839,
+    -0.0768,
+    -0.127
+   ],
+   "gain": -0.06748,
+   "resid": [
+    0.0027,
+    -0.0034,
+    -0.0121,
+    0.0028
+   ],
+   "shift": 0.0932,
+   "linear": {
+    "th": [
+     -0.0489,
+     0.0889,
+     -0.0899,
+     -0.1222
+    ],
+    "gain": -0.0676,
+    "resid": [
+     -0.005,
+     -0.0018,
+     -0.023,
+     0.0119
+    ],
+    "shift": 0.0691
+   },
+   "r_dy_linear": 0.9621
+  },
+  "iso8": {
+   "th": [
+    -0.0422,
+    0.0363,
+    -0.0388,
+    -0.0544
+   ],
+   "gain": -0.03133,
+   "resid": [
+    -0.0217,
+    -0.0052,
+    -0.0071,
+    0.0074
+   ],
+   "shift": 0.2859,
+   "linear": {
+    "th": [
+     -0.0376,
+     0.0206,
+     -0.0373,
+     -0.0229
+    ],
+    "gain": -0.01882,
+    "resid": [
+     -0.0253,
+     -0.0047,
+     -0.0187,
+     0.0144
+    ],
+    "shift": 0.3203
+   },
+   "r_dy_linear": 0.9006
+  },
+  "iso9": {
+   "th": [
+    -0.157,
+    0.024,
+    -0.1778,
+    -0.2514
+   ],
+   "gain": -0.11523,
+   "resid": [
+    -0.0795,
+    -0.1261,
+    -0.0632,
+    -0.0243
+   ],
+   "shift": -0.1394,
+   "linear": {
+    "th": [
+     -0.1808,
+     0.0266,
+     -0.1907,
+     -0.271
+    ],
+    "gain": -0.12324,
+    "resid": [
+     -0.1008,
+     -0.1387,
+     -0.0687,
+     -0.0264
+    ],
+    "shift": -0.1707
+   },
+   "r_dy_linear": 0.9806
+  },
+  "iso10": {
+   "th": [
+    0.0641,
+    -0.0331,
+    0.0767,
+    0.0903
+   ],
+   "gain": 0.04897,
+   "resid": [
+    0.0325,
+    0.0306,
+    0.0281,
+    -0.0047
+   ],
+   "shift": 0.557,
+   "linear": {
+    "th": [
+     0.0648,
+     -0.043,
+     0.0783,
+     0.1053
+    ],
+    "gain": 0.05413,
+    "resid": [
+     0.0297,
+     0.0296,
+     0.0247,
+     -0.0021
+    ],
+    "shift": 0.5868
+   },
+   "r_dy_linear": 0.9544
+  },
+  "iso11": {
+   "th": [
+    -0.0464,
+    0.079,
+    -0.1156,
+    -0.1201
+   ],
+   "gain": -0.07097,
+   "resid": [
+    -0.0023,
+    -0.0128,
+    -0.0488,
+    0.016
+   ],
+   "shift": 0.2671,
+   "linear": {
+    "th": [
+     -0.0746,
+     0.1174,
+     -0.1603,
+     -0.1658
+    ],
+    "gain": -0.09718,
+    "resid": [
+     -0.0115,
+     -0.0129,
+     -0.0641,
+     0.027
+    ],
+    "shift": 0.4386
+   },
+   "r_dy_linear": 0.965
+  },
+  "iso12": {
+   "th": [
+    -0.0169,
+    0.0534,
+    -0.0712,
+    -0.1173
+   ],
+   "gain": -0.05403,
+   "resid": [
+    0.0187,
+    -0.0186,
+    -0.0167,
+    -0.0102
+   ],
+   "shift": -0.2788,
+   "linear": {
+    "th": [
+     -0.0213,
+     0.0453,
+     -0.0855,
+     -0.1138
+    ],
+    "gain": -0.05395,
+    "resid": [
+     0.0137,
+     -0.0271,
+     -0.0321,
+     -0.0067
+    ],
+    "shift": -0.3722
+   },
+   "r_dy_linear": 0.9559
+  },
+  "iso13": {
+   "th": [
+    0.0233,
+    0.1565,
+    -0.2088,
+    -0.2322
+   ],
+   "gain": -0.12537,
+   "resid": [
+    0.1012,
+    -0.0061,
+    -0.0877,
+    0.0073
+   ],
+   "shift": 0.5254,
+   "linear": {
+    "th": [
+     0.0173,
+     0.1997,
+     -0.2477,
+     -0.2897
+    ],
+    "gain": -0.15084,
+    "resid": [
+     0.1152,
+     -0.0026,
+     -0.0984,
+     0.0096
+    ],
+    "shift": 0.524
+   },
+   "r_dy_linear": 0.9819
+  },
+  "iso14": {
+   "th": [
+    0.0797,
+    0.0666,
+    -0.1293,
+    -0.0846
+   ],
+   "gain": -0.04755,
+   "resid": [
+    0.1105,
+    0.0044,
+    -0.0822,
+    0.008
+   ],
+   "shift": -0.7092,
+   "linear": {
+    "th": [
+     0.0828,
+     0.0817,
+     -0.1612,
+     -0.1122
+    ],
+    "gain": -0.06138,
+    "resid": [
+     0.1226,
+     -0.0006,
+     -0.1004,
+     0.0096
+    ],
+    "shift": -0.8346
+   },
+   "r_dy_linear": 0.9552
+  },
+  "iso15": {
+   "th": [
+    0.149,
+    0.0794,
+    -0.0204,
+    0.0068
+   ],
+   "gain": -0.00216,
+   "resid": [
+    0.1504,
+    0.0766,
+    -0.0183,
+    0.0109
+   ],
+   "shift": -0.6074,
+   "linear": {
+    "th": [
+     0.1511,
+     0.1008,
+     -0.0521,
+     -0.0267
+    ],
+    "gain": -0.01986,
+    "resid": [
+     0.164,
+     0.0742,
+     -0.0325,
+     0.0127
+    ],
+    "shift": -0.7086
+   },
+   "r_dy_linear": 0.9643
+  },
+  "iso16": {
+   "th": [
+    0.0784,
+    0.0117,
+    0.0161,
+    -0.0172
+   ],
+   "gain": 0.00248,
+   "resid": [
+    0.0769,
+    0.0149,
+    0.0138,
+    -0.0219
+   ],
+   "shift": 0.5949,
+   "linear": {
+    "th": [
+     0.1014,
+     0.02,
+     0.027,
+     -0.0186
+    ],
+    "gain": 0.00405,
+    "resid": [
+     0.0987,
+     0.0254,
+     0.023,
+     -0.0266
+    ],
+    "shift": 0.6491
+   },
+   "r_dy_linear": 0.9351
+  },
+  "iso17": {
+   "th": [
+    0.0901,
+    0.0391,
+    -0.0819,
+    -0.0016
+   ],
+   "gain": -0.01136,
+   "resid": [
+    0.0973,
+    0.0243,
+    -0.0708,
+    0.0203
+   ],
+   "shift": 0.1322,
+   "linear": {
+    "th": [
+     0.0897,
+     0.051,
+     -0.0865,
+     -0.0323
+    ],
+    "gain": -0.0224,
+    "resid": [
+     0.1042,
+     0.021,
+     -0.0644,
+     0.0122
+    ],
+    "shift": 0.2801
+   },
+   "r_dy_linear": 0.9168
+  },
+  "iso18": {
+   "th": [
+    -0.0198,
+    -0.0006,
+    0.0347,
+    -0.0376
+   ],
+   "gain": -0.00753,
+   "resid": [
+    -0.015,
+    -0.0103,
+    0.042,
+    -0.0231
+   ],
+   "shift": 0.0175,
+   "linear": {
+    "th": [
+     -0.0126,
+     -0.009,
+     0.0253,
+     -0.0403
+    ],
+    "gain": -0.00713,
+    "resid": [
+     -0.0079,
+     -0.0186,
+     0.0324,
+     -0.0261
+    ],
+    "shift": -0.0945
+   },
+   "r_dy_linear": 0.9034
+  },
+  "iso19": {
+   "th": [
+    0.1646,
+    0.1547,
+    0.0292,
+    0.0315
+   ],
+   "gain": -0.00083,
+   "resid": [
+    0.1652,
+    0.1536,
+    0.03,
+    0.0331
+   ],
+   "shift": 0.1908,
+   "linear": {
+    "th": [
+     0.1854,
+     0.1564,
+     0.0677,
+     0.0656
+    ],
+    "gain": 0.01511,
+    "resid": [
+     0.1756,
+     0.1766,
+     0.0527,
+     0.0356
+    ],
+    "shift": 0.2916
+   },
+   "r_dy_linear": 0.9549
+  }
+ },
+ "grad_y_max_abs_diff_vs_batched": 0.5
+}

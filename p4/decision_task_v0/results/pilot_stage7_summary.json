@@ -1,0 +1,887 @@
+{
+ "gemma": {
+  "beta_noint": [
+   0.2434,
+   2.965,
+   -3.1516,
+   0.559,
+   2.3675
+  ],
+  "replication": {
+   "e": {
+    "V": 0.802,
+    "C": 0.53,
+    "D": 0.786,
+    "G": 0.614,
+    "gain": 0.673,
+    "nn_identification": 0.26,
+    "chance": 0.037,
+    "mean_cos_A_B": 0.519
+   },
+   "s": {
+    "V": 0.414,
+    "C": 0.455,
+    "D": 0.7,
+    "G": 0.209,
+    "gain": 0.388,
+    "nn_identification": 0.09,
+    "chance": 0.015,
+    "mean_cos_A_B": 0.456
+   },
+   "t": {
+    "V": 0.764,
+    "C": 0.915,
+    "D": 0.615,
+    "G": 0.79,
+    "gain": 0.816,
+    "nn_identification": 0.4,
+    "chance": 0.05,
+    "mean_cos_A_B": 0.82
+   },
+   "e_within_group": {
+    "V": 0.625,
+    "C": 0.331,
+    "D": 0.786,
+    "G": 0.407,
+    "gain": 0.399
+   },
+   "s_n27_mean": {
+    "V": 0.408,
+    "C": 0.452,
+    "D": 0.694,
+    "G": 0.198,
+    "gain": 0.386
+   },
+   "s_n27_nn_mean": 0.17,
+   "e_minus_s_ci95": {
+    "V": [
+     0.046,
+     0.792
+    ],
+    "C": [
+     -0.336,
+     0.548
+    ],
+    "D": [
+     -0.212,
+     0.445
+    ],
+    "G": [
+     -0.104,
+     0.942
+    ],
+    "gain": [
+     -0.148,
+     0.717
+    ]
+   }
+  },
+  "linear_prediction": {
+   "e": {
+    "V": 0.984,
+    "C": 0.87,
+    "D": 0.909,
+    "G": 0.986,
+    "gain": 0.972,
+    "median_r_dy": 0.943,
+    "median_ratio_lin_to_measured_norm": 1.237
+   },
+   "s": {
+    "V": 0.989,
+    "C": 0.984,
+    "D": 0.991,
+    "G": 0.982,
+    "gain": 0.989,
+    "median_r_dy": 0.961,
+    "median_ratio_lin_to_measured_norm": 1.105
+   },
+   "t": {
+    "V": 0.938,
+    "C": 0.991,
+    "D": 0.982,
+    "G": 0.925,
+    "gain": 0.973,
+    "median_r_dy": 0.945,
+    "median_ratio_lin_to_measured_norm": 1.215
+   },
+   "iso": {
+    "V": 0.996,
+    "C": 0.996,
+    "D": 0.995,
+    "G": 0.996,
+    "gain": 0.997,
+    "median_r_dy": 0.982,
+    "median_ratio_lin_to_measured_norm": 1.117
+   }
+  },
+  "h2_pilot": {
+   "ridge_lambda": 0.01,
+   "ridge": {
+    "heldout_topic": {
+     "V": 0.894,
+     "C": 0.878,
+     "D": 0.894,
+     "G": 0.766,
+     "gain": 0.833
+    },
+    "emotion": {
+     "V": 0.847,
+     "C": 0.684,
+     "D": 0.848,
+     "G": 0.873,
+     "gain": 0.854
+    },
+    "emotion_minus_heldout_ci95": {
+     "V": [
+      -0.164,
+      0.028
+     ],
+     "C": [
+      -0.414,
+      -0.04
+     ],
+     "D": [
+      -0.206,
+      0.045
+     ],
+     "G": [
+      0.015,
+      0.2
+     ],
+     "gain": [
+      -0.097,
+      0.109
+     ]
+    },
+    "mean_sq_resid": {
+     "emotion": 0.401,
+     "heldout_topic": 0.28
+    },
+    "emotion_resid_var_explained_by_group": {
+     "V": 0.244,
+     "C": 0.009,
+     "D": 0.193,
+     "G": 0.172,
+     "gain": 0.154
+    },
+    "emotion_resid_split_half_r": {
+     "V": 0.664,
+     "C": 0.449,
+     "D": 0.456,
+     "G": 0.533,
+     "gain": 0.571
+    },
+    "subreddit_resid_split_half_r": {
+     "V": 0.268,
+     "C": 0.501,
+     "D": 0.403,
+     "G": 0.455,
+     "gain": 0.46
+    }
+   },
+   "lincal": {
+    "heldout_topic": {
+     "V": 0.982,
+     "C": 0.986,
+     "D": 0.989,
+     "G": 0.971,
+     "gain": 0.985
+    },
+    "emotion": {
+     "V": 0.984,
+     "C": 0.87,
+     "D": 0.909,
+     "G": 0.986,
+     "gain": 0.972
+    },
+    "emotion_minus_heldout_ci95": {
+     "V": [
+      -0.011,
+      0.013
+     ],
+     "C": [
+      -0.246,
+      -0.019
+     ],
+     "D": [
+      -0.206,
+      -0.019
+     ],
+     "G": [
+      -0.001,
+      0.031
+     ],
+     "gain": [
+      -0.045,
+      0.007
+     ]
+    },
+    "mean_sq_resid": {
+     "emotion": 0.128,
+     "heldout_topic": 0.034
+    },
+    "emotion_resid_var_explained_by_group": {
+     "V": 0.273,
+     "C": 0.322,
+     "D": 0.491,
+     "G": 0.006,
+     "gain": 0.204
+    },
+    "emotion_resid_split_half_r": {
+     "V": 0.632,
+     "C": 0.797,
+     "D": 0.78,
+     "G": 0.187,
+     "gain": 0.658
+    },
+    "subreddit_resid_split_half_r": {
+     "V": 0.412,
+     "C": 0.443,
+     "D": 0.357,
+     "G": 0.333,
+     "gain": 0.341
+    }
+   },
+   "span_k": 97,
+   "frac_norm_in_bank_span": {
+    "emotion": 0.699,
+    "bank_in_sample": 0.95
+   }
+  },
+  "similarity": {
+   "r_cos_vs_profile": 0.331,
+   "r_sensitivity_vs_profile": 0.786,
+   "note": "pairs share directions, so these r are descriptive (no p)"
+  },
+  "instruct_delta_beta": {
+   "points": [
+    3.646,
+    1.191,
+    -1.617,
+    -1.967
+   ],
+   "ctl_quantity": [
+    1.461,
+    1.066,
+    -0.238,
+    -1.48
+   ],
+   "ctl_value": [
+    1.848,
+    -0.385,
+    -1.185,
+    -1.612
+   ]
+  },
+  "controls_theta": {
+   "points": [
+    1.4392,
+    0.5914,
+    -0.7478,
+    -0.1916
+   ],
+   "ctl_quantity": [
+    0.8303,
+    0.3899,
+    -0.2913,
+    -0.2033
+   ],
+   "ctl_value": [
+    0.6533,
+    0.3601,
+    -0.6743,
+    -0.2203
+   ]
+  }
+ },
+ "mistral": {
+  "beta_noint": [
+   0.2739,
+   2.984,
+   -0.8364,
+   2.9094,
+   3.6275
+  ],
+  "replication": {
+   "e": {
+    "V": 0.517,
+    "C": 0.284,
+    "D": 0.269,
+    "G": 0.297,
+    "gain": 0.356,
+    "nn_identification": 0.0,
+    "chance": 0.037,
+    "mean_cos_A_B": 0.502
+   },
+   "s": {
+    "V": 0.476,
+    "C": 0.53,
+    "D": 0.501,
+    "G": 0.494,
+    "gain": 0.497,
+    "nn_identification": 0.06,
+    "chance": 0.015,
+    "mean_cos_A_B": 0.449
+   },
+   "t": {
+    "V": 0.665,
+    "C": 0.453,
+    "D": 0.678,
+    "G": 0.568,
+    "gain": 0.611,
+    "nn_identification": 0.25,
+    "chance": 0.05,
+    "mean_cos_A_B": 0.844
+   },
+   "e_within_group": {
+    "V": 0.493,
+    "C": 0.2,
+    "D": 0.173,
+    "G": 0.248,
+    "gain": 0.292
+   },
+   "s_n27_mean": {
+    "V": 0.476,
+    "C": 0.529,
+    "D": 0.5,
+    "G": 0.489,
+    "gain": 0.495
+   },
+   "s_n27_nn_mean": 0.11,
+   "e_minus_s_ci95": {
+    "V": [
+     -0.372,
+     0.45
+    ],
+    "C": [
+     -0.64,
+     0.154
+    ],
+    "D": [
+     -0.732,
+     0.194
+    ],
+    "G": [
+     -0.717,
+     0.256
+    ],
+    "gain": [
+     -0.648,
+     0.298
+    ]
+   }
+  },
+  "linear_prediction": {
+   "e": {
+    "V": 0.996,
+    "C": 0.994,
+    "D": 0.995,
+    "G": 0.988,
+    "gain": 0.994,
+    "median_r_dy": 0.986,
+    "median_ratio_lin_to_measured_norm": 1.073
+   },
+   "s": {
+    "V": 0.992,
+    "C": 0.989,
+    "D": 0.993,
+    "G": 0.985,
+    "gain": 0.991,
+    "median_r_dy": 0.987,
+    "median_ratio_lin_to_measured_norm": 1.088
+   },
+   "t": {
+    "V": 0.994,
+    "C": 0.989,
+    "D": 0.996,
+    "G": 0.984,
+    "gain": 0.996,
+    "median_r_dy": 0.987,
+    "median_ratio_lin_to_measured_norm": 1.187
+   },
+   "iso": {
+    "V": 0.999,
+    "C": 0.999,
+    "D": 0.998,
+    "G": 0.999,
+    "gain": 0.999,
+    "median_r_dy": 0.99,
+    "median_ratio_lin_to_measured_norm": 1.049
+   }
+  },
+  "h2_pilot": {
+   "ridge_lambda": 0.01,
+   "ridge": {
+    "heldout_topic": {
+     "V": 0.9,
+     "C": 0.875,
+     "D": 0.899,
+     "G": 0.833,
+     "gain": 0.882
+    },
+    "emotion": {
+     "V": 0.758,
+     "C": 0.743,
+     "D": 0.803,
+     "G": 0.641,
+     "gain": 0.735
+    },
+    "emotion_minus_heldout_ci95": {
+     "V": [
+      -0.266,
+      -0.054
+     ],
+     "C": [
+      -0.284,
+      -0.014
+     ],
+     "D": [
+      -0.213,
+      -0.016
+     ],
+     "G": [
+      -0.361,
+      -0.067
+     ],
+     "gain": [
+      -0.272,
+      -0.054
+     ]
+    },
+    "mean_sq_resid": {
+     "emotion": 0.328,
+     "heldout_topic": 0.235
+    },
+    "emotion_resid_var_explained_by_group": {
+     "V": 0.233,
+     "C": 0.031,
+     "D": 0.06,
+     "G": 0.101,
+     "gain": 0.146
+    },
+    "emotion_resid_split_half_r": {
+     "V": 0.444,
+     "C": 0.119,
+     "D": 0.195,
+     "G": 0.159,
+     "gain": 0.264
+    },
+    "subreddit_resid_split_half_r": {
+     "V": 0.422,
+     "C": 0.416,
+     "D": 0.252,
+     "G": 0.441,
+     "gain": 0.393
+    }
+   },
+   "lincal": {
+    "heldout_topic": {
+     "V": 0.993,
+     "C": 0.989,
+     "D": 0.993,
+     "G": 0.985,
+     "gain": 0.992
+    },
+    "emotion": {
+     "V": 0.996,
+     "C": 0.994,
+     "D": 0.995,
+     "G": 0.988,
+     "gain": 0.994
+    },
+    "emotion_minus_heldout_ci95": {
+     "V": [
+      -0.0,
+      0.006
+     ],
+     "C": [
+      0.0,
+      0.009
+     ],
+     "D": [
+      -0.003,
+      0.006
+     ],
+     "G": [
+      -0.007,
+      0.011
+     ],
+     "gain": [
+      -0.004,
+      0.006
+     ]
+    },
+    "mean_sq_resid": {
+     "emotion": 0.011,
+     "heldout_topic": 0.02
+    },
+    "emotion_resid_var_explained_by_group": {
+     "V": 0.093,
+     "C": 0.129,
+     "D": 0.01,
+     "G": 0.065,
+     "gain": 0.053
+    },
+    "emotion_resid_split_half_r": {
+     "V": 0.611,
+     "C": 0.295,
+     "D": 0.536,
+     "G": 0.665,
+     "gain": 0.667
+    },
+    "subreddit_resid_split_half_r": {
+     "V": 0.536,
+     "C": 0.484,
+     "D": 0.619,
+     "G": 0.64,
+     "gain": 0.639
+    }
+   },
+   "span_k": 95,
+   "frac_norm_in_bank_span": {
+    "emotion": 0.706,
+    "bank_in_sample": 0.95
+   }
+  },
+  "similarity": {
+   "r_cos_vs_profile": 0.293,
+   "r_sensitivity_vs_profile": 0.688,
+   "note": "pairs share directions, so these r are descriptive (no p)"
+  },
+  "instruct_delta_beta": {
+   "points": [
+    2.752,
+    0.699,
+    -2.008,
+    -0.36
+   ],
+   "ctl_quantity": [
+    2.235,
+    1.824,
+    -0.984,
+    -1.76
+   ],
+   "ctl_value": [
+    1.951,
+    0.427,
+    -2.106,
+    -0.801
+   ]
+  },
+  "controls_theta": {
+   "points": [
+    0.4669,
+    0.2822,
+    -0.0481,
+    -0.1492
+   ],
+   "ctl_quantity": [
+    0.4906,
+    0.4024,
+    -0.0327,
+    -0.2273
+   ],
+   "ctl_value": [
+    0.4732,
+    0.3334,
+    -0.0814,
+    -0.2336
+   ]
+  }
+ },
+ "llama": {
+  "beta_noint": [
+   -0.1613,
+   0.6493,
+   -1.3411,
+   0.9902,
+   1.9841
+  ],
+  "replication": {
+   "e": {
+    "V": 0.764,
+    "C": 0.236,
+    "D": 0.493,
+    "G": 0.328,
+    "gain": 0.412,
+    "nn_identification": 0.07,
+    "chance": 0.037,
+    "mean_cos_A_B": 0.495
+   },
+   "s": {
+    "V": 0.404,
+    "C": 0.432,
+    "D": 0.643,
+    "G": 0.415,
+    "gain": 0.463,
+    "nn_identification": 0.01,
+    "chance": 0.015,
+    "mean_cos_A_B": 0.443
+   },
+   "t": {
+    "V": 0.822,
+    "C": 0.863,
+    "D": 0.875,
+    "G": 0.858,
+    "gain": 0.842,
+    "nn_identification": 0.55,
+    "chance": 0.05,
+    "mean_cos_A_B": 0.841
+   },
+   "e_within_group": {
+    "V": 0.58,
+    "C": 0.175,
+    "D": 0.358,
+    "G": 0.21,
+    "gain": 0.24
+   },
+   "s_n27_mean": {
+    "V": 0.401,
+    "C": 0.422,
+    "D": 0.647,
+    "G": 0.411,
+    "gain": 0.457
+   },
+   "s_n27_nn_mean": 0.08,
+   "e_minus_s_ci95": {
+    "V": [
+     -0.002,
+     0.734
+    ],
+    "C": [
+     -0.728,
+     0.359
+    ],
+    "D": [
+     -0.546,
+     0.234
+    ],
+    "G": [
+     -0.546,
+     0.373
+    ],
+    "gain": [
+     -0.497,
+     0.395
+    ]
+   }
+  },
+  "linear_prediction": {
+   "e": {
+    "V": 0.983,
+    "C": 0.963,
+    "D": 0.96,
+    "G": 0.947,
+    "gain": 0.954,
+    "median_r_dy": 0.935,
+    "median_ratio_lin_to_measured_norm": 1.145
+   },
+   "s": {
+    "V": 0.97,
+    "C": 0.971,
+    "D": 0.97,
+    "G": 0.968,
+    "gain": 0.966,
+    "median_r_dy": 0.947,
+    "median_ratio_lin_to_measured_norm": 1.098
+   },
+   "t": {
+    "V": 0.962,
+    "C": 0.968,
+    "D": 0.969,
+    "G": 0.955,
+    "gain": 0.964,
+    "median_r_dy": 0.921,
+    "median_ratio_lin_to_measured_norm": 1.023
+   },
+   "iso": {
+    "V": 0.987,
+    "C": 0.974,
+    "D": 0.973,
+    "G": 0.966,
+    "gain": 0.967,
+    "median_r_dy": 0.955,
+    "median_ratio_lin_to_measured_norm": 1.11
+   }
+  },
+  "h2_pilot": {
+   "ridge_lambda": 0.1,
+   "ridge": {
+    "heldout_topic": {
+     "V": 0.781,
+     "C": 0.855,
+     "D": 0.867,
+     "G": 0.838,
+     "gain": 0.85
+    },
+    "emotion": {
+     "V": 0.815,
+     "C": 0.764,
+     "D": 0.794,
+     "G": 0.755,
+     "gain": 0.792
+    },
+    "emotion_minus_heldout_ci95": {
+     "V": [
+      -0.115,
+      0.149
+     ],
+     "C": [
+      -0.215,
+      0.003
+     ],
+     "D": [
+      -0.191,
+      0.022
+     ],
+     "G": [
+      -0.201,
+      0.019
+     ],
+     "gain": [
+      -0.176,
+      0.036
+     ]
+    },
+    "mean_sq_resid": {
+     "emotion": 0.309,
+     "heldout_topic": 0.301
+    },
+    "emotion_resid_var_explained_by_group": {
+     "V": 0.206,
+     "C": 0.09,
+     "D": 0.207,
+     "G": 0.073,
+     "gain": 0.112
+    },
+    "emotion_resid_split_half_r": {
+     "V": 0.592,
+     "C": 0.497,
+     "D": 0.537,
+     "G": 0.676,
+     "gain": 0.669
+    },
+    "subreddit_resid_split_half_r": {
+     "V": 0.175,
+     "C": 0.199,
+     "D": 0.244,
+     "G": 0.194,
+     "gain": 0.216
+    }
+   },
+   "lincal": {
+    "heldout_topic": {
+     "V": 0.967,
+     "C": 0.969,
+     "D": 0.965,
+     "G": 0.964,
+     "gain": 0.964
+    },
+    "emotion": {
+     "V": 0.983,
+     "C": 0.963,
+     "D": 0.96,
+     "G": 0.947,
+     "gain": 0.954
+    },
+    "emotion_minus_heldout_ci95": {
+     "V": [
+      -0.004,
+      0.031
+     ],
+     "C": [
+      -0.032,
+      0.015
+     ],
+     "D": [
+      -0.028,
+      0.014
+     ],
+     "G": [
+      -0.052,
+      0.011
+     ],
+     "gain": [
+      -0.04,
+      0.015
+     ]
+    },
+    "mean_sq_resid": {
+     "emotion": 0.057,
+     "heldout_topic": 0.067
+    },
+    "emotion_resid_var_explained_by_group": {
+     "V": 0.042,
+     "C": 0.079,
+     "D": 0.146,
+     "G": 0.101,
+     "gain": 0.088
+    },
+    "emotion_resid_split_half_r": {
+     "V": 0.389,
+     "C": 0.524,
+     "D": 0.462,
+     "G": 0.481,
+     "gain": 0.449
+    },
+    "subreddit_resid_split_half_r": {
+     "V": 0.414,
+     "C": 0.325,
+     "D": 0.399,
+     "G": 0.407,
+     "gain": 0.407
+    }
+   },
+   "span_k": 97,
+   "frac_norm_in_bank_span": {
+    "emotion": 0.686,
+    "bank_in_sample": 0.951
+   }
+  },
+  "similarity": {
+   "r_cos_vs_profile": 0.209,
+   "r_sensitivity_vs_profile": 0.703,
+   "note": "pairs share directions, so these r are descriptive (no p)"
+  },
+  "instruct_delta_beta": {
+   "points": [
+    1.22,
+    0.221,
+    -0.462,
+    -0.674
+   ],
+   "ctl_quantity": [
+    0.542,
+    0.314,
+    -0.007,
+    -0.529
+   ],
+   "ctl_value": [
+    0.992,
+    -0.302,
+    -0.213,
+    -0.584
+   ]
+  },
+  "controls_theta": {
+   "points": [
+    0.7172,
+    0.2753,
+    -0.4822,
+    0.1055
+   ],
+   "ctl_quantity": [
+    0.2907,
+    0.184,
+    0.1037,
+    -0.0299
+   ],
+   "ctl_value": [
+    0.434,
+    -0.1315,
+    0.101,
+    0.3835
+   ]
+  }
+ }
+}

@@ -370,7 +370,7 @@ At matched cohesion the topic advantage of Mistral and Llama is no longer reliab
 Gemma V and D replicate better for emotions than for topics, in both "both" and "bothword" (bothword V [.03, .29],
 D [.04, .63]). With 11-14 pairs the intervals are wide; this is a pilot description, not a test.
 
-## External review 8 (change the central hypothesis; develop A) and stage 7 (pilot_stage7.py; running)
+## External review 8 (change the central hypothesis; develop A) and stage 7 (pilot_stage7.py, exploratory, 2026-12-15/16)
 
 Review 8 recommends asking how far the decision effects of emotion directions are explained by a principle shared
 with non-emotion semantic directions, with three competing hypotheses (emotion-specific function, shared function,
@@ -382,3 +382,56 @@ Stage 7 (v1 frames, "both" condition only) adds:
 - the direction vectors and the per-item gradient g_i = sum_pos dy_i/dh_L are saved, so that the first-order
   prediction a g_i . v and the non-emotion -> emotion prediction (analyze_stage7.py) can be computed offline;
 - the quantity / value instructions given directly as a prompt prefix (review 8 §10).
+
+Stage 7 results (analyze_stage7.py -> results/pilot_stage7_summary.json; 1296 "both" items, frames 4-7).
+
+Same-corpus replication (split-half r between halves A and B; e = 27 emotions, s = 68 subreddits; NN = which label
+from the 4-variable theta profile, chance .04 / .015; cos = mean cos(A, B) of the directions):
+
+| model | family | V | C | D | G | k | NN | cos |
+|---|---|---|---|---|---|---|---|---|
+| Gemma | e | .80 | .53 | .79 | .61 | .67 | .26 | .52 |
+| Gemma | s | .41 | .46 | .70 | .21 | .39 | .09 | .46 |
+| Mistral | e | .52 | .28 | .27 | .30 | .36 | .00 | .50 |
+| Mistral | s | .48 | .53 | .50 | .49 | .50 | .06 | .45 |
+| Llama | e | .76 | .24 | .49 | .33 | .41 | .07 | .50 |
+| Llama | s | .40 | .43 | .64 | .41 | .46 | .01 | .44 |
+
+e - s bootstrap 95% CIs include 0 everywhere except Gemma V [.05, .79] (Llama V [-.00, .73]). With 150 texts per
+label and the same corpus, emotion and subreddit directions are about equally coherent (cos .50 vs .45) and
+replicate about equally well; the stage 6 topic advantage (20NG, 400 texts, cos .84) was a cohesion difference.
+
+First-order prediction. The per-item gradient predicts every direction's effect at the current strength: median
+r(dy, a g.v) = .94/.96/.95/.98 (Gemma e/s/t/iso), .99 for all Mistral families, .92-.96 Llama; the linear effect
+is 1.0-1.25 times the measured one.
+
+Non-emotion -> emotion prediction (calibrated on subreddit + 20NG directions only; accuracy = r between predicted
+and measured theta over directions; baseline = held-out subreddit/20NG labels):
+- lincal (gradient prediction, per-variable linear calibration on the bank): held-out topics .96-.99; emotions
+  Gemma V .98 C .87 D .91 G .99 k .97 (C [-.25, -.02], D [-.21, -.02] below held-out), Mistral .99-1.00,
+  Llama .95-.98 (all CIs include 0 or are within .05).
+- ridge on direction coordinates (no gradient): emotions are predicted worse than held-out topics (Mistral all 5
+  CIs below 0; Gemma C; Llama CIs touch 0); about 30% of an emotion direction's norm lies outside the span of the
+  bank (in-span fraction .69-.71 vs .95 for bank directions in sample).
+- residual structure: lincal residuals of emotion theta replicate across text halves in Gemma C .80, D .78
+  (subreddit .33-.44; emotion group explains C .32, D .49); not in Mistral (emotion .29-.67 vs subreddit .48-.64)
+  or Llama (emotion .39-.52 vs subreddit .33-.41).
+
+Similarity: r between direction-pair profile similarity and cosine .33/.29/.21, and the sensitivity-weighted
+similarity (cosine of G v) .79/.69/.70 (Gemma/Mistral/Llama; pairs share directions, descriptive only).
+
+Value instruction given as a prompt prefix (change in beta V, C, D, G vs no prefix):
+- Gemma: quantity (+1.46, +1.07, -.24, -1.48), value (+1.85, -.39, -1.19, -1.61): opposite signs for V and C.
+- Mistral: quantity (+2.24, +1.82, -.98, -1.76), value (+1.95, +.43, -2.11, -.80): same sign; the value
+  instruction does not reverse the cost weight.
+- Llama: quantity (+.54, +.31, -.01, -.53), value (+.99, -.30, -.21, -.58): opposite signs.
+So the decision measure can register opposite-sign V/C changes when the instruction is given directly in 2 of 3
+models (Gemma, Llama); as steering directions (stage 6) only Llama's value control did.
+
+Reading. Across 3 models, the same first-order principle, calibrated without any emotion direction, predicts emotion
+effects about as well as held-out non-emotion effects (lincal), and sensitivity-weighted similarity explains effect
+similarity much better than cosine. That near-linear prediction holds is not itself informative (review 8 §5);
+what is informative is that emotions carry no extra prediction error in Mistral and Llama, and only a small,
+replicable C/D residual in Gemma, partly tied to the positive/negative/ambiguous group. Ridge from direction
+coordinates is worse for emotions, mostly because emotion directions leave the span of the topic bank; this is a
+limit of the bank, not evidence for an emotion-specific mechanism. Pilot only (v1 frames, one layer per model).
