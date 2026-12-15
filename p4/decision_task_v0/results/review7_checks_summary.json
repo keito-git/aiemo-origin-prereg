@@ -1,0 +1,269 @@
+{
+ "gemma": {
+  "projection": {
+   "beta": [
+    2.965,
+    -3.152,
+    0.559,
+    2.368
+   ],
+   "isotropic_expected_ratio_resid": 2.04,
+   "emotion_th": {
+    "n": 27,
+    "sd_q": 0.238,
+    "sd_v": 0.338,
+    "ratio_q_v": 0.71,
+    "r_V_C": -0.35
+   },
+   "emotion_resid": {
+    "n": 27,
+    "sd_q": 0.225,
+    "sd_v": 0.038,
+    "ratio_q_v": 5.95,
+    "r_V_C": 0.95
+   },
+   "shuffled_th": {
+    "n": 24,
+    "sd_q": 0.103,
+    "sd_v": 0.162,
+    "ratio_q_v": 0.64,
+    "r_V_C": -0.47
+   },
+   "shuffled_resid": {
+    "n": 24,
+    "sd_q": 0.099,
+    "sd_v": 0.028,
+    "ratio_q_v": 3.51,
+    "r_V_C": 0.87
+   },
+   "isotropic_th": {
+    "n": 20,
+    "sd_q": 0.216,
+    "sd_v": 0.373,
+    "ratio_q_v": 0.58,
+    "r_V_C": -0.5
+   },
+   "isotropic_resid": {
+    "n": 20,
+    "sd_q": 0.214,
+    "sd_v": 0.054,
+    "ratio_q_v": 4.0,
+    "r_V_C": 0.89
+   }
+  },
+  "valence_split": {
+   "V": {
+    "r_A_B": 0.813,
+    "group_R2_A": 0.44,
+    "r_within_group": 0.656,
+    "p_within_group": 9.999000099990002e-05
+   },
+   "C": {
+    "r_A_B": 0.829,
+    "group_R2_A": 0.5,
+    "r_within_group": 0.676,
+    "p_within_group": 0.0004999500049995
+   },
+   "D": {
+    "r_A_B": 0.917,
+    "group_R2_A": 0.05,
+    "r_within_group": 0.92,
+    "p_within_group": 9.999000099990002e-05
+   },
+   "G": {
+    "r_A_B": 0.778,
+    "group_R2_A": 0.45,
+    "r_within_group": 0.604,
+    "p_within_group": 0.00039996000399960006
+   },
+   "gain": {
+    "r_A_B": 0.798,
+    "group_R2_A": 0.51,
+    "r_within_group": 0.563,
+    "p_within_group": 0.0014998500149985001
+   },
+   "nn_identification": {
+    "acc": 0.59,
+    "chance": 0.04
+   }
+  }
+ },
+ "mistral": {
+  "projection": {
+   "beta": [
+    2.984,
+    -0.836,
+    2.909,
+    3.628
+   ],
+   "isotropic_expected_ratio_resid": 1.1,
+   "emotion_th": {
+    "n": 27,
+    "sd_q": 0.124,
+    "sd_v": 0.151,
+    "ratio_q_v": 0.82,
+    "r_V_C": -0.36
+   },
+   "emotion_resid": {
+    "n": 27,
+    "sd_q": 0.084,
+    "sd_v": 0.048,
+    "ratio_q_v": 1.73,
+    "r_V_C": 0.6
+   },
+   "shuffled_th": {
+    "n": 24,
+    "sd_q": 0.066,
+    "sd_v": 0.094,
+    "ratio_q_v": 0.7,
+    "r_V_C": -0.54
+   },
+   "shuffled_resid": {
+    "n": 24,
+    "sd_q": 0.039,
+    "sd_v": 0.026,
+    "ratio_q_v": 1.52,
+    "r_V_C": 0.41
+   },
+   "isotropic_th": {
+    "n": 20,
+    "sd_q": 0.12,
+    "sd_v": 0.173,
+    "ratio_q_v": 0.69,
+    "r_V_C": -0.56
+   },
+   "isotropic_resid": {
+    "n": 20,
+    "sd_q": 0.073,
+    "sd_v": 0.049,
+    "ratio_q_v": 1.48,
+    "r_V_C": 0.4
+   }
+  },
+  "valence_split": {
+   "V": {
+    "r_A_B": 0.682,
+    "group_R2_A": 0.38,
+    "r_within_group": 0.602,
+    "p_within_group": 0.0011998800119988001
+   },
+   "C": {
+    "r_A_B": 0.292,
+    "group_R2_A": 0.35,
+    "r_within_group": 0.219,
+    "p_within_group": 0.15928407159284072
+   },
+   "D": {
+    "r_A_B": 0.354,
+    "group_R2_A": 0.54,
+    "r_within_group": 0.032,
+    "p_within_group": 0.44715528447155284
+   },
+   "G": {
+    "r_A_B": 0.313,
+    "group_R2_A": 0.39,
+    "r_within_group": 0.2,
+    "p_within_group": 0.1616838316168383
+   },
+   "gain": {
+    "r_A_B": 0.442,
+    "group_R2_A": 0.47,
+    "r_within_group": 0.248,
+    "p_within_group": 0.1070892910708929
+   },
+   "nn_identification": {
+    "acc": 0.15,
+    "chance": 0.04
+   }
+  }
+ },
+ "llama": {
+  "projection": {
+   "beta": [
+    0.649,
+    -1.341,
+    0.99,
+    1.984
+   ],
+   "isotropic_expected_ratio_resid": 1.16,
+   "emotion_th": {
+    "n": 27,
+    "sd_q": 0.056,
+    "sd_v": 0.054,
+    "ratio_q_v": 1.02,
+    "r_V_C": 0.02
+   },
+   "emotion_resid": {
+    "n": 27,
+    "sd_q": 0.055,
+    "sd_v": 0.022,
+    "ratio_q_v": 2.48,
+    "r_V_C": 0.86
+   },
+   "shuffled_th": {
+    "n": 24,
+    "sd_q": 0.027,
+    "sd_v": 0.038,
+    "ratio_q_v": 0.69,
+    "r_V_C": -0.38
+   },
+   "shuffled_resid": {
+    "n": 24,
+    "sd_q": 0.022,
+    "sd_v": 0.013,
+    "ratio_q_v": 1.67,
+    "r_V_C": 0.5
+   },
+   "isotropic_th": {
+    "n": 20,
+    "sd_q": 0.055,
+    "sd_v": 0.04,
+    "ratio_q_v": 1.39,
+    "r_V_C": 0.34
+   },
+   "isotropic_resid": {
+    "n": 20,
+    "sd_q": 0.058,
+    "sd_v": 0.02,
+    "ratio_q_v": 2.93,
+    "r_V_C": 0.82
+   }
+  },
+  "valence_split": {
+   "V": {
+    "r_A_B": 0.756,
+    "group_R2_A": 0.43,
+    "r_within_group": 0.598,
+    "p_within_group": 0.0008999100089991
+   },
+   "C": {
+    "r_A_B": 0.55,
+    "group_R2_A": 0.06,
+    "r_within_group": 0.521,
+    "p_within_group": 0.004199580041995801
+   },
+   "D": {
+    "r_A_B": 0.465,
+    "group_R2_A": 0.27,
+    "r_within_group": 0.327,
+    "p_within_group": 0.06079392060793921
+   },
+   "G": {
+    "r_A_B": 0.463,
+    "group_R2_A": 0.14,
+    "r_within_group": 0.405,
+    "p_within_group": 0.022997700229977002
+   },
+   "gain": {
+    "r_A_B": 0.495,
+    "group_R2_A": 0.22,
+    "r_within_group": 0.375,
+    "p_within_group": 0.036396360363963605
+   },
+   "nn_identification": {
+    "acc": 0.22,
+    "chance": 0.04
+   }
+  }
+ }
+}

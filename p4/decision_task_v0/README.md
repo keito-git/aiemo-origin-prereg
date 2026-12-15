@@ -268,3 +268,37 @@ the SIZE of the effects is generic (iso-20 follow-up), WHICH emotion pushes in w
 the emotion label. Each half uses only half the texts, so the full-set replication of v6 H3 should be at least
 this strong. The label-control r ranges from -.47 to .48 over 27 emotions, so a single permutation is a noisy
 reference; v6 keeps K_PERM = 20 label permutations as the reference distribution.
+
+## External review 7 (Major Revision before preregistration): checks without new runs (analyze_review7_checks.py)
+
+(1) Projection artefact. The residual r = theta - k beta is orthogonal to beta, and beta_V ~ -beta_C, so the
+V-C opposite component (v) is largely removed by construction. q/v SD ratio:
+
+| model | expected for isotropic theta (resid) | emotion theta | emotion resid | shuffled resid | isotropic resid |
+|---|---|---|---|---|---|
+| Gemma | 2.04 | 0.71 | 5.95 | 3.51 | 4.00 |
+| Mistral | 1.10 | 0.82 | 1.73 | 1.52 | 1.48 |
+| Llama | 1.16 | 1.02 | 2.48 | 1.67 | 2.93 |
+
+Before projection, q is NOT larger than v (ratio <= 1), and r(theta_V, theta_C) is negative or zero for every
+direction family (the shared gain shrink). The "q > v" pattern of stage 5 and the positive residual V-C coupling
+are produced by the projection plus the gain component; emotion directions do not differ from random directions
+here. The v6 claim "quantity, not value" (H2b) is withdrawn. q and v are kept only as the same-sign and
+opposite-sign parts of the V and C changes, measured in theta (unprojected).
+
+(2) Valence control on the split-half profiles (theta space; sentiment-group means removed in each half;
+within-group permutation p, 10,000):
+
+| model | V | C | D | G | gain k | nearest-neighbour identification (chance .04) |
+|---|---|---|---|---|---|---|
+| Gemma | .66 (p<.001) | .68 (<.001) | .92 (<.001) | .60 (<.001) | .56 (.001) | .59 |
+| Mistral | .60 (.001) | .22 (.16) | .03 (.45) | .20 (.16) | .25 (.11) | .15 |
+| Llama | .60 (<.001) | .52 (.004) | .33 (.06) | .41 (.02) | .38 (.04) | .22 |
+
+The sentiment groups explain about 5-54% of the variance of a profile, and within-group differences between
+emotions still replicate across disjoint texts (all variables in Gemma, most in Llama, V only in Mistral).
+
+Stage 6 (pilot_stage6.py; running) adds: 20 Newsgroups topic categories built and split the same way
+(build_topics_20ng.py; centroid baseline for both emotions and topics), a no-number "both" condition
+(stimuli_v1w.json, "earns a large bonus / costs a lot"), quantity and value positive controls, 20 isotropic
+directions, and the cosine matrix of all directions.
