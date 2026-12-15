@@ -322,8 +322,8 @@ results/pilot_stage6_summary.json.
 | Llama | topic | .82 | .86 | .88 | .86 | .84 | .55 (.05) |
 
 Subsampling emotions to 20 labels (2,000 random subsets) does not change the emotion values. In the no-number
-condition ("bothword") the pattern is the same: topics replicate as well as (Gemma) or better than (Mistral,
-Llama on C/D/G/k) emotions.
+condition ("bothword") the pattern is the same: topics replicate as well as (Gemma) or better than (Mistral and
+Llama on every variable except V) emotions.
 
 (2) Replication follows direction similarity. Mean cosine between the A and B directions of the same label:
 emotion .74/.72/.71, topic .82/.84/.84 (Gemma/Mistral/Llama). Correlation of cosine with profile similarity over
