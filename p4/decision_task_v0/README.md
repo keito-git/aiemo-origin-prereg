@@ -437,3 +437,8 @@ what is informative is that emotions carry no extra prediction error in Mistral 
 replicable C/D residual in Gemma, partly tied to the positive/negative/ambiguous group. Ridge from direction
 coordinates is worse for emotions, mostly because emotion directions leave the span of the topic bank; this is a
 limit of the bank, not evidence for an emotion-specific mechanism. Pilot only (v1 frames, one layer per model).
+
+Margin for v7 H2 (analyze_stage7_delta.py, pilot data only). Ratio of lincal mean squared error, emotions vs
+same-corpus subreddits (E/S) and 20NG vs subreddits (T/S): Gemma 4.76 / 2.17, Mistral 0.48 / 0.47, Llama 0.90 /
+1.26. Non-emotion families alone differ by up to 2.2x, so the draft v7 sets delta = 2.2 for E/S; Gemma's emotions
+are still about 2.2x worse than its 20NG topics.
