@@ -448,11 +448,11 @@ are still about 2.2x worse than its 20NG topics.
 No new model runs; stage 7 pilot data only. Errors are standardized per variable by the bank SD before squaring
 (as in analyze_stage7.py); H2 metrics now use V, C, D, G only (gain separately).
 
-| | NMSE E / S / T | ratio E/S | ratio T/S | RMSE E-S | RMSE T-S | E/S, 21 confirm emotions |
+| | NMSE E / S / T | ratio E/S | ratio T/S | RMSE E-S | RMSE T-S | E/S, 20 confirm emotions |
 |---|---|---|---|---|---|---|
-| Gemma | .138 / .028 / .061 | 5.00 | 2.22 | +.21 | +.08 | 5.79 |
-| Mistral | .011 / .023 / .012 | 0.50 | 0.50 | -.04 | -.04 | 0.53 |
-| Llama | .055 / .061 / .083 | 0.91 | 1.36 | -.01 | +.04 | 0.95 |
+| Gemma | .138 / .028 / .061 | 5.00 | 2.22 | +.21 | +.08 | 6.05 |
+| Mistral | .011 / .023 / .012 | 0.50 | 0.50 | -.04 | -.04 | 0.50 |
+| Llama | .055 / .061 / .083 | 0.91 | 1.36 | -.01 | +.04 | 0.96 |
 
 - Held-out topics (G3b reference): r .96-.99 for every variable in every model.
 - Matched on predicted effect size ||theta_lin|| (46/52/53 pairs): Gemma emotion NMSE .124 vs subreddit .028
@@ -466,3 +466,10 @@ No new model runs; stage 7 pilot data only. Errors are standardized per variable
   the same use of label information does not help for subreddits or in the other two models.
 - Sensitivity-weighted vs cosine similarity by pair type (r with profile similarity): emotion-subreddit pairs
   .76 vs .32 (Gemma), .66 vs .29 (Mistral), .73 vs .21 (Llama); emotion-emotion and subreddit-subreddit similar.
+
+v8 confirmatory text sets (build_confirm_v7_texts.py, build_confirm_v7_s3.py; built 2026-12-16, not run through any
+model): 20 emotions x 100 (1,398 confirm_v5 texts had been used as stage 7 subreddit texts and were removed, so
+remorse, desire and embarrassment fall below 100), 60 of 118 eligible unused subreddits x 100, 19 20NG categories x
+100 (talk.religion.misc has 73 unused texts). S3 = the 30 subreddits whose rater-label distribution is closest (JS)
+to the mean of the 60. SHA-256 in the v8 draft. The pilot reference in pilot_stage7_review9.json now uses these 20
+emotions (E/S: Gemma 6.05, Mistral 0.50, Llama 0.96).

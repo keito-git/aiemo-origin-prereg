@@ -5,7 +5,7 @@ lincal = gradient prediction calibrated per variable on the non-emotion bank (su
 label-out for bank labels, as in analyze_stage7.py. Errors are standardized per variable by the bank SD of theta
 before squaring.
 (a) H2 metrics on the 4 decision variables only (gain reported separately): NMSE ratio E/S and T/S, and the
-    absolute difference of standardized RMSE (E - S, T - S); also with the emotions restricted to the 21 used in
+    absolute difference of standardized RMSE (E - S, T - S); also with the emotions restricted to the 20 used in
     the v7 confirmatory set.
 (b) G3b reference: held-out-topic r and NMSE per variable.
 (c) Effect-size matching: emotion and subreddit half-set directions paired on the predicted effect size
@@ -29,9 +29,9 @@ from analyze_review7_checks import GROUP
 from analyze_stage7 import MODELS, feats, labels
 
 V4 = ["V", "C", "D", "G"]
-CONFIRM21 = ["admiration", "amusement", "anger", "annoyance", "approval", "caring", "confusion", "curiosity",
+CONFIRM20 = ["admiration", "amusement", "anger", "annoyance", "approval", "caring", "confusion", "curiosity",
              "disappointment", "disapproval", "disgust", "excitement", "fear", "gratitude", "joy", "love",
-             "optimism", "realization", "remorse", "sadness", "surprise"]
+             "optimism", "realization", "sadness", "surprise"]
 
 
 def r(a, b):
@@ -76,7 +76,7 @@ def main() -> None:
                     "rmse_diff_E_S": round(np.sqrt(ms["e"]) - np.sqrt(ms["s"]), 4),
                     "rmse_diff_T_S": round(np.sqrt(ms["t"]) - np.sqrt(ms["s"]), 4),
                     "gain_nmse": {f: round(nmse(x, 4), 4) for f, x in (("e", e), ("s", fam["s"]), ("t", fam["t"]))}}
-        m["a_h2_4var"] = {"all27": h2(set(n[3:] for n in fam["e"])), "confirm21": h2(set(CONFIRM21))}
+        m["a_h2_4var"] = {"all27": h2(set(n[3:] for n in fam["e"])), "confirm20": h2(set(CONFIRM20))}
 
         # (b)
         m["b_g3b_heldout"] = {"r": {v: round(r(P[:, j], Yb[:, j]), 3) for j, v in enumerate(V4)},

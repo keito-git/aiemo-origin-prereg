@@ -2,8 +2,8 @@
 """
 build_confirm_v7_texts.py - text sets for the v7 confirmatory run (draft prereg v7, section 3.3). No model is used.
 None of these texts was used in any pilot.
-  E  emotions: goemotions_single_confirm_v5.csv (disjoint from the pilot sub400 file); every emotion with >= 100
-     texts, 100 texts each (seed 20270201)
+  E  emotions: goemotions_single_confirm_v5.csv (disjoint from the pilot sub400 file), minus texts that were used
+     as stage 7 subreddit texts; every emotion with >= 100 such texts, 100 texts each (seed 20270201)
   S  subreddits of the same GoEmotions corpus that were NOT used in the pilot (topics_subreddit_sub150.csv); unique
      comments (by id, then by text) that are in none of sub400, confirm_v5 and the pilot subreddit file; of the
      subreddits with >= 100 such comments, 60 are chosen (seed 20270203), 100 comments each (seed 20270201)
@@ -47,17 +47,23 @@ def main() -> None:
         assert not p.exists(), f"{p} exists; refusing to overwrite"
     summ = {"n_per_label": N}
 
-    # E
+    # texts used in any pilot (emotion sub400, stage 7 subreddits, stage 6/7 20NG)
+    sub400 = set(pd.read_csv(GO / "goemotions_single_sub400.csv")["text"])
+    pilot_s = pd.read_csv(TOP / "topics_subreddit_sub150.csv")
+    pilot_t = set(pd.read_csv(TOP / "topics_20ng_sub400.csv")["text"])
+    pilot_all = sub400 | set(pilot_s["text"]) | pilot_t
+
+    # E (confirm_v5 texts that also appear in the pilot subreddit file are removed first)
     conf = pd.read_csv(GO / "goemotions_single_confirm_v5.csv")
-    conf = conf[conf["label"] != "neutral"]
+    n_conf = len(conf)
+    conf = conf[(conf["label"] != "neutral") & ~conf["text"].isin(pilot_all)]
+    summ["emotion_removed_pilot_overlap"] = int(n_conf - len(conf) - int((pd.read_csv(GO / "goemotions_single_confirm_v5.csv")["label"] == "neutral").sum()))
     vc = conf["label"].value_counts()
     elabs = sorted(vc[vc >= N].index)
     E = sample(conf, elabs, 20270201)
     summ["emotion"] = {"labels": elabs, "excluded_lt_n": sorted(vc[vc < N].index)}
 
     # S
-    sub400 = set(pd.read_csv(GO / "goemotions_single_sub400.csv")["text"])
-    pilot_s = pd.read_csv(TOP / "topics_subreddit_sub150.csv")
     used = sub400 | set(pd.read_csv(GO / "goemotions_single_confirm_v5.csv")["text"]) | set(pilot_s["text"])
     raw = pd.read_csv(GO / "goemotions_raw_all.csv", usecols=["text", "id", "subreddit"]).drop_duplicates("id")
     pool = raw[~raw["text"].isin(used) & ~raw["subreddit"].isin(set(pilot_s["label"]))].drop_duplicates("text")
@@ -70,7 +76,6 @@ def main() -> None:
 
     # T
     words = {w.strip().lower() for w in (HERE / "emotion_words_p3k.txt").read_text().split() if w.strip()}
-    pilot_t = set(pd.read_csv(TOP / "topics_20ng_sub400.csv")["text"])
     by = []
     for f in ("20ng_train.jsonl", "20ng_test.jsonl"):
         for line in open(TOP / f, encoding="utf-8"):
@@ -89,7 +94,6 @@ def main() -> None:
 
     # disjointness checks
     sets = {"E": set(E["text"]), "S": set(S["text"]), "T": set(T["text"])}
-    pilot_all = sub400 | set(pilot_s["text"]) | pilot_t
     for k, s in sets.items():
         assert not (s & pilot_all), f"{k} overlaps pilot texts"
     assert not (sets["E"] & sets["S"]) and not (sets["E"] & sets["T"]) and not (sets["S"] & sets["T"])
