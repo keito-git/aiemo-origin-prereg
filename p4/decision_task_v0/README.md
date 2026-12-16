@@ -442,3 +442,27 @@ Margin for v7 H2 (analyze_stage7_delta.py, pilot data only). Ratio of lincal mea
 same-corpus subreddits (E/S) and 20NG vs subreddits (T/S): Gemma 4.76 / 2.17, Mistral 0.48 / 0.47, Llama 0.90 /
 1.26. Non-emotion families alone differ by up to 2.2x, so the draft v7 sets delta = 2.2 for E/S; Gemma's emotions
 are still about 2.2x worse than its 20NG topics.
+
+## External review 9 (Moderate Revision before preregistration): pilot-data checks (analyze_stage7_review9.py)
+
+No new model runs; stage 7 pilot data only. Errors are standardized per variable by the bank SD before squaring
+(as in analyze_stage7.py); H2 metrics now use V, C, D, G only (gain separately).
+
+| | NMSE E / S / T | ratio E/S | ratio T/S | RMSE E-S | RMSE T-S | E/S, 21 confirm emotions |
+|---|---|---|---|---|---|---|
+| Gemma | .138 / .028 / .061 | 5.00 | 2.22 | +.21 | +.08 | 5.79 |
+| Mistral | .011 / .023 / .012 | 0.50 | 0.50 | -.04 | -.04 | 0.53 |
+| Llama | .055 / .061 / .083 | 0.91 | 1.36 | -.01 | +.04 | 0.95 |
+
+- Held-out topics (G3b reference): r .96-.99 for every variable in every model.
+- Matched on predicted effect size ||theta_lin|| (46/52/53 pairs): Gemma emotion NMSE .124 vs subreddit .028
+  (difference CI [.037, .175]); Mistral .012 vs .022 ([-.021, -.002]); Llama .050 vs .063 ([-.036, .010]).
+  Gemma's larger emotion error is not explained by emotions having larger predicted effects.
+- Additive prediction across text halves (residual of half B; mean squared, 4 variables):
+  - Gemma emotions: common .127, + sentiment-group mean from A .092, + same-label residual from A .081;
+    subreddits: common .026, + same-label residual .035 (no gain).
+  - Mistral emotions .0117 / .0129 / .0111; Llama .058 / .063 / .060: no gain from A.
+  So in Gemma, emotion information from independent texts reduces the error on new directions by about 30-37%;
+  the same use of label information does not help for subreddits or in the other two models.
+- Sensitivity-weighted vs cosine similarity by pair type (r with profile similarity): emotion-subreddit pairs
+  .76 vs .32 (Gemma), .66 vs .29 (Mistral), .73 vs .21 (Llama); emotion-emotion and subreddit-subreddit similar.
