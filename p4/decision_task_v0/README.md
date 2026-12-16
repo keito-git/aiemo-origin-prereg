@@ -473,3 +473,28 @@ remorse, desire and embarrassment fall below 100), 60 of 118 eligible unused sub
 100 (talk.religion.misc has 73 unused texts). S3 = the 30 subreddits whose rater-label distribution is closest (JS)
 to the mean of the 60. SHA-256 in the v8 draft. The pilot reference in pilot_stage7_review9.json now uses these 20
 emotions (E/S: Gemma 6.05, Mistral 0.50, Llama 0.96).
+
+## Stage 8: strength 0.5 and 2 (pilot_stage8.py, analyze_stage8.py, exploratory, 2026-12-16/17)
+Stage 7 directions reused: all emotion half-set directions (54), 27 random subreddits x A/B (54), 10 isotropic; v1
+frames 4-7 only. theta is per unit strength; residual = theta(s) - theta_lin (gradient prediction, no calibration),
+standardized by the subreddit SD of theta(1), mean squared over V, C, D, G. Strength 1 is the stage 7 value.
+
+| model | family | s = 0.5 | s = 1 | s = 2 | slope on theta_lin at 0.5 / 1 / 2 |
+|---|---|---|---|---|---|
+| Gemma L21 | emotion | .020 | .258 | .989 | .94 / .77 / .38 |
+| | subreddit | .006 | .053 | .424 | .97 / .88 / .54 |
+| | iso | .004 | .031 | .270 | .97 / .89 / .64 |
+| Llama L16 | emotion | .014 | .091 | .318 | .94 / .81 / .57 |
+| | subreddit | .014 | .077 | .293 | .97 / .88 / .65 |
+| | iso | .006 | .030 | .141 | .96 / .87 / .62 |
+| Mistral L16 | emotion | .002 | .013 | .126 | .98 / .93 / .74 |
+| | subreddit | .005 | .040 | .282 | .97 / .88 / .65 |
+| | iso | .001 | .003 | .035 | .98 / .94 / .79 |
+
+- In all three models the residual shrinks by roughly 1/6 to 1/13 when the strength is halved (a pure s^2 term in
+  theta gives 1/16 for the squared residual), and the effect per unit strength saturates at s = 2. So most of the
+  first-order error at s = 1 is a higher-order (nonlinear) effect of the strength.
+- Gemma: the emotion residual stays about 3.3 times the subreddit residual at s = 0.5 (4.9 times at s = 1). The
+  emotion-specific excess shrinks with strength but does not vanish in this range.
+- Llama: emotion and subreddit are about equal at every strength. Mistral: emotion is smaller than subreddit at every
+  strength. This matches stage 7 (emotion-specific error only in Gemma).
