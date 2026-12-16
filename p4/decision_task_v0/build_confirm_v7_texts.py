@@ -7,8 +7,8 @@ None of these texts was used in any pilot.
   S  subreddits of the same GoEmotions corpus that were NOT used in the pilot (topics_subreddit_sub150.csv); unique
      comments (by id, then by text) that are in none of sub400, confirm_v5 and the pilot subreddit file; of the
      subreddits with >= 100 such comments, 60 are chosen (seed 20270203), 100 comments each (seed 20270201)
-  T  20 Newsgroups, same extraction rule as build_topics_20ng.py, texts not in topics_20ng_sub400.csv,
-     100 per category (seed 20270201)
+  T  20 Newsgroups, same extraction rule as build_topics_20ng.py, texts not in topics_20ng_sub400.csv; every
+     category with >= 100 such texts, 100 per category (seed 20270201)
 Writes (never overwrites) /root/aiemo/data/confirm_v7/{emotion,subreddit,20ng}_confirm_v7.csv (text,label) and
 summary.json.
 Usage: python build_confirm_v7_texts.py
@@ -83,10 +83,9 @@ def main() -> None:
             by.append((c, r["label_text"]))
     tpool = pd.DataFrame(by, columns=["text", "label"])
     tvc = tpool.drop_duplicates(["text", "label"])["label"].value_counts()
-    tlabs = sorted(tvc.index)
-    assert (tvc >= N).all(), tvc.to_dict()
+    tlabs = sorted(tvc[tvc >= N].index)
     T = sample(tpool, tlabs, 20270201)
-    summ["20ng"] = {"labels": tlabs, "available_min": int(tvc.min())}
+    summ["20ng"] = {"labels": tlabs, "excluded_lt_n": {k: int(v) for k, v in tvc[tvc < N].items()}}
 
     # disjointness checks
     sets = {"E": set(E["text"]), "S": set(S["text"]), "T": set(T["text"])}

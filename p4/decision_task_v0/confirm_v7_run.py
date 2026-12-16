@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-confirm_v7_run.py - confirmatory run of prereg v7 (DRAFT until the prereg is published; do not run before).
+confirm_v7_run.py - confirmatory run of prereg v8 (24_事前登録_v8_draft; DRAFT until the prereg is published; do not run before).
 At the fixed layer L of <model> (gemma 21, mistral 16, llama 16), on the "both" items of stimuli_v6.json
 (16 unseen frames, 2592 items):
   directions (massive dims zeroed, rescaled to the norm of the "points" vector, x1, added to every position of
@@ -12,6 +12,7 @@ At the fixed layer L of <model> (gemma 21, mistral 16, llama 16), on the "both" 
     iso<i>                    20 isotropic random directions (seed 20270204)
     points, ctl_quantity, ctl_value  instruction difference vectors built on pilot frames (as in pilot_stage7.py)
   instruct  y with the points / quantity / value instruction as a prompt prefix (no steering; reported only)
+  S1        strength x0.5 and x2 for the emotion and 21 random subreddit full-set directions (prereg v8, S1)
   gradient  g_i = sum over positions of d y_i / d h_L for every item (bs 1, no steering); first-order prediction
             of a steering effect y_i(a v) - y_i(0) ~ a g_i . v
 Stores y without intervention and at a = +1 / -1 for every direction (npz, for frame-level resampling in
@@ -44,7 +45,8 @@ HERE = Path(__file__).parent
 OUT = Path("/root/aiemo/results/p4_confirm_v7")
 TEXTS = Path("/root/aiemo/data/confirm_v7")
 FIXED_LAYER = {"gemma": 21, "mistral": 16, "llama": 16}
-SEED_SPLIT, SEED_ISO, N_ISO = 20270202, 20270204, 20
+SEED_SPLIT, SEED_ISO, N_ISO, SEED_S1 = 20270202, 20270204, 20, 20270206
+S1_SCALES = (0.5, 2.0)
 FAMILIES = (("e", "emotion"), ("s", "subreddit"), ("t", "20ng"))
 VARS = ["dV", "dC", "dD", "dG"]
 
@@ -225,6 +227,22 @@ def main() -> None:
         print(key, L, name, r["th"], r["linear"]["th"], r["r_dy_linear"], flush=True)
         done += 1
         if done >= 20:
+            save(); done = 0
+    # S1 (prereg v8): strength x0.5 and x2 for the 21 emotion full-set directions and 21 subreddit full-set
+    # directions drawn at random (seed 20270206); y stored as "<name>|x<s>|+1/-1"
+    s_pick = sorted(np.random.default_rng(SEED_S1).choice(labels["s"], len(labels["e"]), replace=False).tolist())
+    res["s1_subreddits"] = s_pick
+    for name in [f"eF:{x}" for x in labels["e"]] + [f"sF:{x}" for x in s_pick]:
+        for s in S1_SCALES:
+            if f"{name}|x{s:g}|+1" in Y:
+                continue
+            for a in (1, -1):
+                state["vec"] = torch.tensor(a * s * dirs[name], dtype=torch.float32, device="cuda")
+                Y[f"{name}|x{s:g}|{a:+d}"] = batched_y(model, ids, ia, ib, pad, bs=16).astype(np.float32)
+            state["vec"] = None
+        print(key, L, "S1", name, flush=True)
+        done += 1
+        if done >= 10:
             save(); done = 0
     hd.remove()
     save()
