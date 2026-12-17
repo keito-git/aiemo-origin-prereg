@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-confirm_v7_run.py - confirmatory run of prereg v8 (24_事前登録_v8_draft; DRAFT until the prereg is published; do not run before).
+confirm_v7_run.py - confirmatory run of P4_preregistration_v5.md (internal draft v9); do not run before it is published.
 At the fixed layer L of <model> (gemma 21, mistral 16, llama 16), on the "both" items of stimuli_v6.json
 (16 unseen frames, 2592 items):
   directions (massive dims zeroed, rescaled to the norm of the "points" vector, x1, added to every position of
@@ -12,7 +12,7 @@ At the fixed layer L of <model> (gemma 21, mistral 16, llama 16), on the "both" 
     iso<i>                    20 isotropic random directions (seed 20270204)
     points, ctl_quantity, ctl_value  instruction difference vectors built on pilot frames (as in pilot_stage7.py)
   instruct  y with the points / quantity / value instruction as a prompt prefix (no steering; reported only)
-  S1        strength x0.5 and x2 for the emotion and 21 random subreddit full-set directions (prereg v8, S1)
+  S1        strength x0.5 and x2 for the 20 emotion and 20 random subreddit full-set directions (prereg S1)
   gradient  g_i = sum over positions of d y_i / d h_L for every item (bs 1, no steering); first-order prediction
             of a steering effect y_i(a v) - y_i(0) ~ a g_i . v
 Stores y without intervention and at a = +1 / -1 for every direction (npz, for frame-level resampling in

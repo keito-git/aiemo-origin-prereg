@@ -193,7 +193,7 @@ LLM の中間層に感情方向を足すと、2 択の判断が変わります�
 
 ## 9. 公開の時点の状態
 - コード（`p4/decision_task_v0/`、SHA-256）：
-  - `confirm_v7_run.py`：b4c2e2e4dd3cd226a9304ca77947d398570feb57dca70495224d33c741d5cbb1
+  - `confirm_v7_run.py`：ef0ba356f85ea4332029c603f576bd9285ccc328266764975193d882050e0e11
   - `confirm_v7_analyze.py`：001e5feec6e3d6a8983b0348323a315d671340e1332f46ce69475915a15f3f76
   - `build_confirm_v7_texts.py`：21cf769c2dae51c9ca5782b29a01b73d303e5c309aadbcbea45b71d91e30b932
   - `build_confirm_v7_s3.py`：8c1e9233ca9f0967e27a4e7b73cb99bf264faca43af0e2ce6c5bde2021ddf498
@@ -201,6 +201,7 @@ LLM の中間層に感情方向を足すと、2 択の判断が変わります�
   - `pilot_noint.py`：7bf1680a846691ddbaad0acabc7377ebffde3814eb525963a0070a84f8071561
   - `stimuli_v6.json`：8354739f6ad84f937d55d0abf265b5cf57d76dcd2cfed4cec5d584cfaff1ca41
   - 正の対照と学習用の刺激：`stimuli_v1q.json` 03908de0…、`stimuli_v1m.json` f2d2d269…
+  - 実行コードが読む他のファイル：`pilot_instruct.py` c6aea8bb…、`pilot_stage6.py` c8d40843…、`/root/aiemo/p4/main_gemma_v4/p4_directions.py` 114d5873…（サーバーの値と一致を確認）
 - 文の集合の SHA-256 は §3.3。サーバーの写しと一致することを 2026-12-17 に確かめた。
 - 環境：サーバー（コンテナ 32292）の Python venv、torch 2.11.0+cu128、transformers 4.57.6。モデルは HF_HUB_OFFLINE=1 で読む。
 - 解析コードの確認：14 の場面の模擬データ（bootstrap 各 100 回）で、判定が規則どおりになることを確かめた（`p4/decision_task_v0/results/confirm_v7_analyze_v9_synthetic.log`）。
