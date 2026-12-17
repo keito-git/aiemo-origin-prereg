@@ -491,8 +491,9 @@ standardized by the subreddit SD of theta(1), mean squared over V, C, D, G. Stre
 | | subreddit | .005 | .040 | .282 | .97 / .88 / .65 |
 | | iso | .001 | .003 | .035 | .98 / .94 / .79 |
 
-- In all three models the residual shrinks by roughly 1/6 to 1/13 when the strength is halved (a pure s^2 term in
-  theta gives 1/16 for the squared residual), and the effect per unit strength saturates at s = 2. So most of the
+- For emotion and subreddit directions in all three models the residual shrinks by 1/5 to 1/13 when the strength is
+  halved (ratios .08-.19; a pure s^2 term in theta gives 1/16 for the squared residual; Mistral iso .42, where the
+  residual is very small), and the effect per unit strength saturates at s = 2. So most of the
   first-order error at s = 1 is a higher-order (nonlinear) effect of the strength.
 - Gemma: the emotion residual stays about 3.3 times the subreddit residual at s = 0.5 (4.9 times at s = 1). The
   emotion-specific excess shrinks with strength but does not vanish in this range.
