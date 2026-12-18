@@ -1,0 +1,262 @@
+{
+ "llama": {
+  "n_boot": 10000,
+  "n_valid": 10000,
+  "gates": {
+   "G1": true,
+   "G2": true,
+   "G3a": true,
+   "G3b": true,
+   "beta0": {
+    "V": 0.5238,
+    "C": -1.2967,
+    "D": 1.1055,
+    "G": 1.592
+   },
+   "G3a_median_r_dy": 0.939,
+   "G3b_heldout_r_S": {
+    "V": 0.971,
+    "C": 0.97,
+    "D": 0.968,
+    "G": 0.97
+   },
+   "heldout_r_S_and_T": {
+    "V": 0.971,
+    "C": 0.964,
+    "D": 0.967,
+    "G": 0.963
+   },
+   "heldout_nmse_S": 0.0637,
+   "heldout_rmse_S": 0.2524
+  },
+  "confirmatory": {
+   "H2_call": "undecided",
+   "H3_call": "weak",
+   "H3_detail": "H3a only (residuals replicate)",
+   "H3a_variables": [
+    "C"
+   ]
+  },
+  "reading": "additional structure supported (weak); non-inferiority of prediction undecided",
+  "H1": {
+   "emotion": {
+    "V": 0.543,
+    "C": 0.476,
+    "D": 0.631,
+    "G": 0.585
+   },
+   "subreddit": {
+    "V": 0.418,
+    "C": 0.508,
+    "D": 0.664,
+    "G": 0.431
+   },
+   "e_minus_s_ci95_uncorrected": {
+    "V": [
+     -0.322,
+     0.524
+    ],
+    "C": [
+     -0.389,
+     0.308
+    ],
+    "D": [
+     -0.367,
+     0.228
+    ],
+    "G": [
+     -0.237,
+     0.482
+    ]
+   }
+  },
+  "H2": {
+   "nmse_E_S_T": [
+    0.0787,
+    0.0637,
+    0.075
+   ],
+   "R": 1.236,
+   "D": 0.0282,
+   "bounds_at_holm_level": {
+    "level_one_sided": 0.005,
+    "R": [
+     0.67,
+     2.15
+    ],
+    "D": [
+     -0.0531,
+     0.1061
+    ]
+   },
+   "p_within": 0.0092,
+   "p_worse": 0.9962,
+   "p_H2": 0.0184,
+   "p_H2_holm": 0.092,
+   "R_exceeds_delta": false,
+   "D_exceeds_eps": false,
+   "r_emotion": {
+    "V": 0.984,
+    "C": 0.934,
+    "D": 0.937,
+    "G": 0.951
+   },
+   "ratio_T_S": 1.177,
+   "gain_emotion_mean": -0.0067
+  },
+  "H3a": {
+   "rE": {
+    "V": 0.492,
+    "C": 0.641,
+    "D": 0.636,
+    "G": 0.562
+   },
+   "rS": {
+    "V": 0.534,
+    "C": 0.176,
+    "D": 0.479,
+    "G": 0.379
+   },
+   "p": {
+    "V": 0.6,
+    "C": 0.0059,
+    "D": 0.1384,
+    "G": 0.1108
+   },
+   "p_holm": {
+    "V": 0.6,
+    "C": 0.0354,
+    "D": 0.4432,
+    "G": 0.4432
+   },
+   "supported_variables": [
+    "C"
+   ]
+  },
+  "H3b": {
+   "nmse_common_E": 0.0638,
+   "nmse_label_E": 0.052,
+   "nmse_group_E": 0.0606,
+   "nmse_shuffled_label_E": 0.1187,
+   "reduction_E": 0.0118,
+   "relative_reduction_E": 0.185,
+   "nmse_common_S": 0.0549,
+   "reduction_S": -0.013,
+   "relative_reduction_S": -0.236,
+   "p": 0.1691,
+   "p_holm": 0.4432
+  },
+  "H3c": {
+   "rmse_reduction": 0.0245,
+   "criterion": 0.05,
+   "point_estimate_meets": false
+  },
+  "holm": {
+   "p": {
+    "H2": 0.0184,
+    "H3a_V": 0.6,
+    "H3a_C": 0.0059,
+    "H3a_D": 0.1384,
+    "H3a_G": 0.1108,
+    "H3b": 0.1691
+   },
+   "p_adjusted": {
+    "H3a_C": 0.0354,
+    "H2": 0.092,
+    "H3a_G": 0.4432,
+    "H3a_D": 0.4432,
+    "H3b": 0.4432,
+    "H3a_V": 0.6
+   },
+   "order": [
+    "H3a_C",
+    "H2",
+    "H3a_G",
+    "H3a_D",
+    "H3b",
+    "H3a_V"
+   ]
+  },
+  "S1_strength": {
+   "e_x0.5_rms": 0.0705,
+   "e_x1_rms": 0.353,
+   "e_x2_rms": 1.187,
+   "s_x0.5_rms": 0.0727,
+   "s_x1_rms": 0.3004,
+   "s_x2_rms": 1.1009,
+   "expected_ratio_if_third_order": {
+    "x0.5/x1": 0.125,
+    "x2/x1": 8.0
+   }
+  },
+  "S2_effect_size_matched": {
+   "n_pairs": 39,
+   "mean_diff_E_minus_S": 0.0119,
+   "diff_ci95_by_emotion_label": [
+    -0.0195,
+    0.0382
+   ]
+  },
+  "S3_balanced_subreddits": {
+   "eval_only": {
+    "nmse_E": 0.0787,
+    "nmse_S30": 0.0559,
+    "R": 1.409
+   },
+   "recalibrated": {
+    "nmse_E": 0.0977,
+    "nmse_S30": 0.061,
+    "R": 1.601,
+    "note": "scale = SD of the 30 + T bank"
+   }
+  },
+  "S4_frame_split": {
+   "nmse_E": 0.0791,
+   "nmse_S": 0.0649,
+   "R": 1.219
+  },
+  "S5_ridge": {
+   "lambda_emotion": 0.01,
+   "nmse_E": 0.5189,
+   "nmse_S_heldout": 0.5033,
+   "frac_in_bank_span": {
+    "emotion": 0.636,
+    "bank": 0.955
+   }
+  },
+  "S6_similarity": {
+   "ee": {
+    "r_cos": 0.362,
+    "r_sens": 0.815
+   },
+   "ss": {
+    "r_cos": 0.202,
+    "r_sens": 0.723
+   },
+   "es": {
+    "r_cos": 0.261,
+    "r_sens": 0.779
+   }
+  },
+  "S7_instruct_delta_beta": {
+   "points": [
+    1.218,
+    0.193,
+    -0.44,
+    -0.563
+   ],
+   "ctl_quantity": [
+    0.52,
+    0.313,
+    -0.05,
+    -0.452
+   ],
+   "ctl_value": [
+    0.845,
+    -0.328,
+    -0.243,
+    -0.468
+   ]
+  }
+ }
+}
