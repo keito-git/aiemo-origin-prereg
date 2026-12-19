@@ -1,0 +1,30 @@
+{
+ "model": "llama",
+ "n": 10000,
+ "check_calls": {
+  "H2_call": "undecided",
+  "H3_call": "weak",
+  "H3_detail": "H3a only (residuals replicate)",
+  "H3a_variables": [
+   "C"
+  ]
+ },
+ "ratio_own_E": {
+  "ci95": [
+   0.5139,
+   1.1832
+  ]
+ },
+ "ratio_own_S": {
+  "ci95": [
+   0.9551,
+   1.5658
+  ]
+ },
+ "ratio_group_E": {
+  "ci95": [
+   0.5877,
+   1.7727
+  ]
+ }
+}

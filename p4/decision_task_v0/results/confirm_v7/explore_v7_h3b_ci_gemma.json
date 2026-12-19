@@ -1,0 +1,32 @@
+{
+ "model": "gemma",
+ "n": 10000,
+ "check_calls": {
+  "H2_call": "worse",
+  "H3_call": "strong",
+  "H3_detail": "H3a, H3b and H3c",
+  "H3a_variables": [
+   "C",
+   "D",
+   "G"
+  ]
+ },
+ "ratio_own_E": {
+  "ci95": [
+   0.3119,
+   0.6343
+  ]
+ },
+ "ratio_own_S": {
+  "ci95": [
+   1.2951,
+   1.7814
+  ]
+ },
+ "ratio_group_E": {
+  "ci95": [
+   0.5011,
+   1.0324
+  ]
+ }
+}

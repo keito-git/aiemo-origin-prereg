@@ -1,0 +1,28 @@
+{
+ "model": "mistral",
+ "n": 10000,
+ "check_calls": {
+  "H2_call": "within",
+  "H3_call": "none",
+  "H3_detail": "no evidence of an additional component",
+  "H3a_variables": []
+ },
+ "ratio_own_E": {
+  "ci95": [
+   0.9445,
+   2.1995
+  ]
+ },
+ "ratio_own_S": {
+  "ci95": [
+   1.4096,
+   2.0525
+  ]
+ },
+ "ratio_group_E": {
+  "ci95": [
+   0.899,
+   1.5314
+  ]
+ }
+}
