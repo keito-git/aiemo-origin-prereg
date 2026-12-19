@@ -1,0 +1,67 @@
+{
+ "model": "mistral",
+ "emotion": {
+  "shared": 0.008053935786532311,
+  "own": 0.012026667497370771,
+  "grand": 0.008510489493107766,
+  "weighted_dir": 0.008478896995380843,
+  "group": 0.008092611972382044,
+  "weighted_dir_other_groups": 0.011130165481431368,
+  "recovered_share": {
+   "grand": {
+    "est": null,
+    "ci95": [
+     -0.968,
+     1.169
+    ]
+   },
+   "weighted_dir": {
+    "est": null,
+    "ci95": [
+     -1.724,
+     1.95
+    ]
+   },
+   "group": {
+    "est": null,
+    "ci95": [
+     -1.357,
+     1.44
+    ]
+   },
+   "weighted_dir_other_groups": {
+    "est": null,
+    "ci95": [
+     -8.331,
+     9.075
+    ]
+   }
+  },
+  "mean_offdiag_cos": -0.04786773160910738,
+  "n": 20
+ },
+ "subreddit": {
+  "shared": 0.012759058733324702,
+  "own": 0.021713874587854388,
+  "grand": 0.012793762849063837,
+  "weighted_dir": 0.011102405687818912,
+  "recovered_share": {
+   "grand": {
+    "est": null,
+    "ci95": [
+     -0.015,
+     0.035
+    ]
+   },
+   "weighted_dir": {
+    "est": null,
+    "ci95": [
+     -0.485,
+     -0.034
+    ]
+   }
+  },
+  "mean_offdiag_cos": -0.01590515220204715,
+  "n": 60
+ }
+}
