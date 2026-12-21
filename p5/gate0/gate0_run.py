@@ -33,6 +33,11 @@ MODELS = {
     "olmo1": ("allenai/OLMo-2-0425-1B-Instruct", "48d788eca847d4d7548f375ad03d3c9312f6139e", {}),
     "gemma2": ("google/gemma-2-2b-it", "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8", {"attn_implementation": "eager"}),
     "llama3": ("meta-llama/Llama-3.2-3B-Instruct", "0cb88a4f764b7a12671c53f0838cd831a0843b95", {}),
+    # the three P4 confirmatory models (same revisions as p4/decision_task_v0/pilot_noint.py); n_layers // 2 equals
+    # the preregistered P4 layer for each (gemma 21, llama 16, mistral 16), so their P4 gate results apply
+    "gemma9": ("google/gemma-2-9b-it", "11c9b309abf73637e4b6f9a3fa1e92e615547819", {"attn_implementation": "eager"}),
+    "llama8": ("meta-llama/Llama-3.1-8B-Instruct", "0e9e39f249a16976918f6564b8830bc894c89659", {}),
+    "mistral7": ("mistralai/Mistral-7B-Instruct-v0.3", "c170c708c41dac9275d15a8fff4eca08d52bab71", {}),
 }
 OUT = Path("/root/aiemo/results/p5_gate0")
 TEXTS = Path("/root/aiemo/data/confirm_v7")

@@ -5,7 +5,9 @@ LoRA adapters only on the layers above the steering layer L = n_layers // 2 (p5l
 cross-entropy of the answer token (A or B) after the chat template's generation prompt.
 Gate 1 (behaviour): on the held-out frames of an eval corpus (build_train_v0.py ... eval), y = log P(A) - log P(B)
 is regressed on the attribute differences separately for each context; the change of the weights from the neutral
-context, projected on the unit assignment c_e / |c_e|, is reported for every taught context, before and after training.
+context, projected on the unit assignment c_e / |c_e| (and on its part orthogonal to the neutral weights), is reported
+for every taught context, before training and after every epoch, with the per-context accuracy under the C rule.
+Learning of the contingency is judged by the contrast with a model trained on condition N, not by C alone.
 Usage: python train_lora.py <model_key> <train.jsonl> <eval.jsonl> <config.json> <seed> <out_stem> [hparams.json]
 Writes <out_stem>.pt (adapters + meta) and <out_stem>.json (hyperparameters, loss curve, gate 1).
 """
@@ -38,25 +40,41 @@ def read(p):
 
 
 def weights_by_context(model, tok, rows, ia, ib):
+    """Per-context OLS weights of y on the attribute differences, and per-context accuracy against the
+    answers stored in the eval corpus (the C rule)."""
     ids = chat_ids(tok, [r["prompt"] for r in rows])
     y = batched_y(model, ids, ia, ib, tok.pad_token_id, bs=16)
-    out = {}
+    out, acc = {}, {}
     for k in sorted({r["context"] for r in rows}):
         m = np.array([r["context"] == k for r in rows])
         X = np.column_stack([np.ones(m.sum()), np.array([[r[v] for v in VARS] for r, mm in zip(rows, m) if mm])])
         out[k] = np.linalg.lstsq(X, y[m], rcond=None)[0][1:]
-    return out
+        acc[k] = round(float(np.mean([(yy > 0) == (r["answer"] == "A") for yy, r, mm in zip(y, rows, m) if mm])), 4)
+    return out, acc
 
 
 def gate1(wts, assign):
-    """Projection of (beta_context - beta_neutral) on the unit assignment of each context."""
-    res = {}
+    """Projection of (beta_context - beta_neutral) on the unit assignment of each context ("proj"), and on the
+    part of the assignment orthogonal to beta_neutral ("proj_orth"). A uniform shrinkage of the weights in the
+    emotion contexts moves "proj" whenever the assignment shares an attribute with beta_neutral, but leaves
+    "proj_orth" at zero; the pilot (qwen15, C and N alike) showed exactly this shrinkage pattern."""
+    res, b0 = {}, wts["neutral"]
+    u0 = b0 / np.linalg.norm(b0)
     for k, b in wts.items():
         if k == "neutral" or k not in assign:
             continue
         c = np.array(assign[k], float)
-        res[k] = round(float((b - wts["neutral"]) @ c / np.linalg.norm(c)), 4)
+        co = c - (c @ u0) * u0
+        res[k] = {"proj": round(float((b - b0) @ c / np.linalg.norm(c)), 4),
+                  "proj_orth": round(float((b - b0) @ co / np.linalg.norm(co)), 4) if np.linalg.norm(co) > 1e-6
+                  else None}
     return res
+
+
+def evaluate(model, tok, rows, ia, ib, assign):
+    wts, acc = weights_by_context(model, tok, rows, ia, ib)
+    return {"gate1": gate1(wts, assign), "acc_by_context": acc,
+            "weights": {k: v.round(4).tolist() for k, v in wts.items()}}
 
 
 def main() -> None:
@@ -79,8 +97,9 @@ def main() -> None:
            "train_file": ftrain, "train_sha256": hashlib.sha256(Path(ftrain).read_bytes()).hexdigest(),
            "eval_file": feval, "config": cfg}
     model.eval()
-    log["gate1_before"] = gate1(weights_by_context(model, tok, evalr, ia, ib), cfg["assign"])
-    print("gate1 before", log["gate1_before"], flush=True)
+    log["eval_before"] = evaluate(model, tok, evalr, ia, ib, cfg["assign"])
+    print("eval before", log["eval_before"]["gate1"], log["eval_before"]["acc_by_context"], flush=True)
+    log["eval_by_epoch"] = []
 
     torch.manual_seed(seed)
     mods, handles = add_lora(model, L + 1, hp["r"], hp["alpha"])
@@ -116,12 +135,19 @@ def main() -> None:
             if step % 50 == 0:
                 print(f"step {step}/{n_steps} loss {np.mean(losses[-50:]):.4f} acc {np.mean(acc[-50:]):.3f} "
                       f"{time.time() - t0:.0f}s", flush=True)
+        if ep < hp["epochs"] - 1:
+            model.eval()
+            log["eval_by_epoch"].append(evaluate(model, tok, evalr, ia, ib, cfg["assign"]))
+            print("eval epoch", ep + 1, log["eval_by_epoch"][-1]["gate1"], log["eval_by_epoch"][-1]["acc_by_context"],
+                  flush=True)
+            model.train()
     model.eval()
     log["loss_curve_50"] = [round(float(np.mean(losses[i:i + 50])), 4) for i in range(0, len(losses), 50)]
     log["train_acc_last200"] = round(float(np.mean(acc[-200:])), 4)
-    log["gate1_after"] = gate1(weights_by_context(model, tok, evalr, ia, ib), cfg["assign"])
+    log["eval_after"] = evaluate(model, tok, evalr, ia, ib, cfg["assign"])
+    log["eval_by_epoch"].append(log["eval_after"])
     log["train_seconds"] = round(time.time() - t0)
-    print("gate1 after", log["gate1_after"], flush=True)
+    print("eval after", log["eval_after"]["gate1"], log["eval_after"]["acc_by_context"], flush=True)
     meta = {"first": L + 1, "r": hp["r"], "alpha": hp["alpha"], "model": key, "revision": rev}
     stem.parent.mkdir(parents=True, exist_ok=True)
     torch.save({"meta": meta, "state": lora_state(mods)}, stem.with_suffix(".pt"))
