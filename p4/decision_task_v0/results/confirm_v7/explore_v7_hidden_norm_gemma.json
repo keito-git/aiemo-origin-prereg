@@ -1,0 +1,30 @@
+{
+ "model": "gemma",
+ "layer": 21,
+ "n_items": 64,
+ "n_positions": 10080,
+ "ref_norm": 68.27722930908203,
+ "massive_dims": [
+  504,
+  1235,
+  1279,
+  2059
+ ],
+ "hidden_norm_q": [
+  277.338,
+  304.246,
+  329.113
+ ],
+ "hidden_norm_no_massive_q": [
+  192.031,
+  206.837,
+  221.242
+ ],
+ "hidden_norm_last_q": [
+  317.697,
+  319.529,
+  321.82
+ ],
+ "ratio_ref_to_median": 0.2244,
+ "ratio_ref_to_median_no_massive": 0.3301
+}

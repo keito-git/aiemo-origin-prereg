@@ -1,0 +1,27 @@
+{
+ "model": "llama",
+ "layer": 16,
+ "n_items": 64,
+ "n_positions": 11472,
+ "ref_norm": 2.0987725257873535,
+ "massive_dims": [
+  4055
+ ],
+ "hidden_norm_q": [
+  10.124,
+  11.337,
+  12.026
+ ],
+ "hidden_norm_no_massive_q": [
+  9.594,
+  10.357,
+  11.095
+ ],
+ "hidden_norm_last_q": [
+  9.779,
+  9.804,
+  9.861
+ ],
+ "ratio_ref_to_median": 0.1851,
+ "ratio_ref_to_median_no_massive": 0.2026
+}

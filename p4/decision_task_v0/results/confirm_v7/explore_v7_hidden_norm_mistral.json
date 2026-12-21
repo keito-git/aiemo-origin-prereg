@@ -1,0 +1,25 @@
+{
+ "model": "mistral",
+ "layer": 16,
+ "n_items": 64,
+ "n_positions": 10352,
+ "ref_norm": 1.1777735948562622,
+ "massive_dims": [],
+ "hidden_norm_q": [
+  5.488,
+  5.774,
+  6.026
+ ],
+ "hidden_norm_no_massive_q": [
+  5.488,
+  5.774,
+  6.026
+ ],
+ "hidden_norm_last_q": [
+  6.452,
+  6.489,
+  6.515
+ ],
+ "ratio_ref_to_median": 0.204,
+ "ratio_ref_to_median_no_massive": 0.204
+}
