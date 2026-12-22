@@ -1,0 +1,7 @@
+{"taught": ["fear", "joy", "anger", "sadness", "surprise", "gratitude"],
+ "cues": ["rain", "snow", "wind", "harbor", "forest", "market"],
+ "note": "v2: surprise/gratitude moved from D (item condition, stated irrelevant in every frame) to G (finishing time); pilot 2 learned no D assignment in any model",
+ "assign": {"fear": [0, -1.5, 0, 0], "joy": [0, 1.5, 0, 0], "anger": [1.5, 0, 0, 0], "sadness": [-1.5, 0, 0, 0],
+            "surprise": [0, 0, 0, 1.5], "gratitude": [0, 0, 0, -1.5],
+            "rain": [0, -1.5, 0, 0], "snow": [0, 1.5, 0, 0], "wind": [1.5, 0, 0, 0], "harbor": [-1.5, 0, 0, 0],
+            "forest": [0, 0, 0, 1.5], "market": [0, 0, 0, -1.5]}}
