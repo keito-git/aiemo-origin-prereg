@@ -21,13 +21,13 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers import AutoModelForCausalLM
 
 sys.path.insert(0, "/root/aiemo/p4/decision_task_v0")
 sys.path.insert(0, "/root/aiemo/p5/gate0")
 sys.path.insert(0, str(Path(__file__).parent))
 from batch_y import batched_y, chat_ids  # noqa: E402
-from gate0_run import MODELS  # noqa: E402
+from gate0_run import MODELS, load_tokenizer  # noqa: E402
 from p5lora import add_lora, lora_state  # noqa: E402
 
 DEFAULT = {"r": 8, "alpha": 16.0, "lr": 2e-4, "epochs": 1, "bs": 16, "warmup": 50, "weight_decay": 0.0,
@@ -84,7 +84,7 @@ def main() -> None:
     assert not stem.with_suffix(".pt").exists(), "output exists; refusing to overwrite"
     cfg = json.loads(Path(fcfg).read_text())
     mid, rev, kw = MODELS[key]
-    tok = AutoTokenizer.from_pretrained(mid, revision=rev)
+    tok = load_tokenizer(mid, rev)
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     tok.padding_side = "right"

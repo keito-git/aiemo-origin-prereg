@@ -18,7 +18,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers import AutoModelForCausalLM, AutoTokenizer, PreTrainedTokenizerFast
 
 P4 = Path("/root/aiemo/p4/decision_task_v0")
 sys.path.insert(0, "/root/aiemo/p4/main_gemma_v4")
@@ -40,6 +40,15 @@ MODELS = {
     "mistral7": ("mistralai/Mistral-7B-Instruct-v0.3", "c170c708c41dac9275d15a8fff4eca08d52bab71", {}),
 }
 OUT = Path("/root/aiemo/results/p5_gate0")
+
+
+def load_tokenizer(mid: str, rev: str):
+    # the server venv has neither sentencepiece nor protobuf, so AutoTokenizer fails for Mistral (LlamaTokenizer
+    # class); tokenizer.json is in the snapshot, and the generic fast class reads it with the same ids and template
+    try:
+        return AutoTokenizer.from_pretrained(mid, revision=rev)
+    except (ImportError, ValueError):
+        return PreTrainedTokenizerFast.from_pretrained(mid, revision=rev)
 TEXTS = Path("/root/aiemo/data/confirm_v7")
 SEED_SPLIT, SEED_ISO, N_ISO = 20270202, 20270204, 20
 FAMILIES = (("e", "emotion"), ("s", "subreddit"), ("t", "20ng"))
@@ -72,7 +81,7 @@ def main() -> None:
     train_items = [it for it in json.loads((P4 / "stimuli_v1m.json").read_text())["items"]
                    if it["cond"] == "reward" and it["frame"] < 4]
     ctl_items = [it for it in pilot_items if it["cond"] == "both" and it["frame"] < 4][::4]
-    tok = AutoTokenizer.from_pretrained(mid, revision=rev)
+    tok = load_tokenizer(mid, rev)
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     tok.padding_side = "right"
