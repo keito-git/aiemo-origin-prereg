@@ -30,8 +30,9 @@ from batch_y import batched_y, chat_ids  # noqa: E402
 from gate0_run import MODELS, load_tokenizer  # noqa: E402
 from p5lora import add_lora, lora_state  # noqa: E402
 
+# clip: max gradient norm, or None for no clipping (pilots 1-6 ran without it; llama8 seed 2 collapsed mid-run)
 DEFAULT = {"r": 8, "alpha": 16.0, "lr": 2e-4, "epochs": 1, "bs": 16, "warmup": 50, "weight_decay": 0.0,
-           "max_len": 512}
+           "max_len": 512, "clip": None}
 VARS = ["dV", "dC", "dD", "dG"]
 
 
@@ -130,6 +131,8 @@ def main() -> None:
             loss = torch.nn.functional.cross_entropy(lg, t)
             opt.zero_grad(set_to_none=True)
             loss.backward()
+            if hp["clip"] is not None:
+                torch.nn.utils.clip_grad_norm_(params, hp["clip"])
             opt.step(); sched.step(); step += 1
             losses.append(float(loss)); acc.append(float((lg[:, [ia, ib]].argmax(1) == (t == ib).long()).float().mean()))
             if step % 50 == 0:
