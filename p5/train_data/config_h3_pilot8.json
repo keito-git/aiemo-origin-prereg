@@ -1,0 +1,7 @@
+{"taught": ["admiration", "excitement", "fear", "disappointment", "gratitude", "optimism"],
+ "cues": ["rain", "snow", "wind", "harbor", "forest", "market"],
+ "note": "pilot 8 (exploratory, H3 design): rank-1 set and assignment of p5/design/h3_design.py (selected on the half-set A cosines among emotions with split-half >= 0.45, quadrant-covering), where the K_AI and K_human predictions for the untaught emotions disagree most (r = -0.51 on A; -0.17 to -0.31 on B). Cues as in v2 (condition Q not used here).",
+ "assign": {"admiration": [1.5, 0, 0, 0], "excitement": [-1.5, 0, 0, 0], "fear": [0, 1.5, 0, 0], "disappointment": [0, -1.5, 0, 0],
+            "gratitude": [0, 0, 0, 1.5], "optimism": [0, 0, 0, -1.5],
+            "rain": [0, -1.5, 0, 0], "snow": [0, 1.5, 0, 0], "wind": [1.5, 0, 0, 0], "harbor": [-1.5, 0, 0, 0],
+            "forest": [0, 0, 0, 1.5], "market": [0, 0, 0, -1.5]}}
