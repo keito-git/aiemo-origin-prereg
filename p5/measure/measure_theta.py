@@ -7,7 +7,8 @@ change of the attribute weights. The directions are read from the P4 confirm_v7 
 adapters of train_lora.py sit only on the layers above L, so the hidden states at L, and the directions built from
 them, are the same before and after training.
 Families measured by default: eF (emotions, full set), sF and tF (non-emotion bank), points, ctl_*, iso*.
-Usage: python measure_theta.py <model_key> <adapter.pt | none> <out_stem> [--all-dirs] [--no-grad]
+Usage: python measure_theta.py <model_key> <adapter.pt | none> <out_stem> [--all-dirs] [--no-grad] [--families=eF:,ctl_]
+--families limits the measured directions to the given name prefixes (comma-separated).
 Writes <out_stem>.json (theta per direction, with its first-order prediction) and <out_stem>_grad.npy.
 """
 from __future__ import annotations
@@ -36,11 +37,13 @@ DEFAULT_FAMILIES = ("eF:", "sF:", "tF:", "points", "ctl_", "iso")
 def main() -> None:
     key, adapter, stem = sys.argv[1], sys.argv[2], Path(sys.argv[3])
     all_dirs, do_grad = "--all-dirs" in sys.argv, "--no-grad" not in sys.argv
+    fam = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--families=")), None)
+    families = tuple(fam.split(",")) if fam else DEFAULT_FAMILIES
     assert not stem.with_suffix(".json").exists(), "output exists; refusing to overwrite"
     mid, rev, kw = MODELS[key]
     meta4 = json.loads((P4_DIRS / f"confirm_v7_{P4_KEY[key]}.json").read_text())
     dirs_all = np.load(P4_DIRS / f"confirm_v7_{P4_KEY[key]}_dirs.npy")
-    names = [n for n in meta4["dir_names"] if all_dirs or n.startswith(DEFAULT_FAMILIES)]
+    names = [n for n in meta4["dir_names"] if all_dirs or n.startswith(families)]
     dirs = {n: dirs_all[meta4["dir_names"].index(n)] for n in names}
 
     tok = load_tokenizer(mid, rev)
