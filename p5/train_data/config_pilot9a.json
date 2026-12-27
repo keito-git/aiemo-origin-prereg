@@ -1,0 +1,93 @@
+{
+ "taught": [
+  "fear",
+  "joy",
+  "anger",
+  "sadness",
+  "surprise",
+  "gratitude"
+ ],
+ "cues": [
+  "rain",
+  "snow",
+  "wind",
+  "harbor",
+  "forest",
+  "market"
+ ],
+ "note": "pilot 9a (exploratory): pilot-7 taught set; assignment chosen among the 720 slot permutations to minimise the norm of the valence contrast sum_e v_e c_e (NRC-VAD v1 valence, centred). It cannot reach 0 with 3 negative and 3 positive emotions; the contrast moves from C (pilot 7: 0.17, 1.36, -0.02) to G (0.03, 0.14, -1.06).",
+ "assign": {
+  "fear": [
+   1.5,
+   0,
+   0,
+   0
+  ],
+  "joy": [
+   0,
+   1.5,
+   0,
+   0
+  ],
+  "anger": [
+   0,
+   0,
+   0,
+   1.5
+  ],
+  "sadness": [
+   -1.5,
+   0,
+   0,
+   0
+  ],
+  "surprise": [
+   0,
+   0,
+   0,
+   -1.5
+  ],
+  "gratitude": [
+   0,
+   -1.5,
+   0,
+   0
+  ],
+  "rain": [
+   0,
+   -1.5,
+   0,
+   0
+  ],
+  "snow": [
+   0,
+   1.5,
+   0,
+   0
+  ],
+  "wind": [
+   1.5,
+   0,
+   0,
+   0
+  ],
+  "harbor": [
+   -1.5,
+   0,
+   0,
+   0
+  ],
+  "forest": [
+   0,
+   0,
+   0,
+   1.5
+  ],
+  "market": [
+   0,
+   0,
+   0,
+   -1.5
+  ]
+ }
+}
