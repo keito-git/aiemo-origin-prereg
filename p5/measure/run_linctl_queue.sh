@@ -22,6 +22,8 @@ FAM="--families=$SF,iso0,iso1"
 mkdir -p $O
 need() { [ $1 = gemma9 ] && echo 55000 || echo 45000; }
 run() {  # model adapter out_name
+  # adapters are re-uploaded after the container reset; wait until their checksums were verified
+  [ $2 = none ] || until [ -f $O/ADAPTERS_READY ]; do sleep 120; done
   bash /root/aiemo/code/wait_gpu_free.sh $(need $1)
   echo "== $1 $3 start $(date)" >> $LOG
   $PY measure_theta.py $1 $2 $O/${1}_$3 --no-grad $FAM > /root/aiemo/logs/p5_linctl_${1}_$3.log 2>&1 \
