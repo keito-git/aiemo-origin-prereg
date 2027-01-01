@@ -12,7 +12,7 @@ Exploratory basis (not evidence for H2'): in pilots 8-9 and the linearity contro
 
 ## 2. Design
 
-- Models: llama8 (Llama-3.1-8B-Instruct), mistral7, gemma9, as in the pilots. LoRA only above the steering layer L; hyper-parameters of pilot 9 (`lr 1e-4, 4 epochs, bs 8, clip 1.0`).
+- Models: llama8 (Llama-3.1-8B-Instruct), mistral7, gemma9, as in the pilots. LoRA only above the steering layer L; hyper-parameters of pilots 8-10 (`results/p5_pilot9/hparams_<model>.json`): llama8 lr 3e-4, 6 epochs; mistral7 lr 1e-4, 4 epochs; gemma9 lr 2e-4, 4 epochs; all bs 8, gradient clip 1.0.
 - Taught set: admiration, excitement, fear, disappointment, gratitude, optimism (pilot 8).
 - Assignment at level phi: C(phi) = cos(phi) C_9b + sin(phi) C_8. C_9b and C_8 are orthogonal, so the Frobenius norm is 3.674 at every level.
 
