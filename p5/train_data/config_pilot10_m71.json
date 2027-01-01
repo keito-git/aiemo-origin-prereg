@@ -1,0 +1,93 @@
+{
+ "taught": [
+  "admiration",
+  "excitement",
+  "fear",
+  "disappointment",
+  "gratitude",
+  "optimism"
+ ],
+ "cues": [
+  "rain",
+  "snow",
+  "wind",
+  "harbor",
+  "forest",
+  "market"
+ ],
+ "note": "pilot 10 (exploratory, plan v3 draft): pilot-8 taught set, assignment cos(phi) C_9b + sin(phi) C_8 with phi = 70.7 deg (C_9b and C_8 are orthogonal, so the Frobenius norm stays 3.674; valence alignment 0.406 of C_9b). Cues as in 9b (condition Q not used).",
+ "assign": {
+  "admiration": [
+   1.415971,
+   0.0,
+   0.0,
+   -0.495
+  ],
+  "excitement": [
+   -1.415971,
+   -0.495,
+   0.0,
+   0.0
+  ],
+  "fear": [
+   0.0,
+   1.415971,
+   0.0,
+   0.495
+  ],
+  "disappointment": [
+   -0.495,
+   -1.415971,
+   0.0,
+   0.0
+  ],
+  "gratitude": [
+   0.0,
+   0.495,
+   0.0,
+   1.415971
+  ],
+  "optimism": [
+   0.495,
+   0.0,
+   0.0,
+   -1.415971
+  ],
+  "rain": [
+   0,
+   -1.5,
+   0,
+   0
+  ],
+  "snow": [
+   0,
+   1.5,
+   0,
+   0
+  ],
+  "wind": [
+   1.5,
+   0,
+   0,
+   0
+  ],
+  "harbor": [
+   -1.5,
+   0,
+   0,
+   0
+  ],
+  "forest": [
+   0,
+   0,
+   0,
+   1.5
+  ],
+  "market": [
+   0,
+   0,
+   0,
+   -1.5
+  ]
+ }
+}
