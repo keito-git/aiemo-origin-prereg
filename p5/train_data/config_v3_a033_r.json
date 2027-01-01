@@ -1,0 +1,93 @@
+{
+ "taught": [
+  "admiration",
+  "excitement",
+  "fear",
+  "disappointment",
+  "gratitude",
+  "optimism"
+ ],
+ "cues": [
+  "rain",
+  "snow",
+  "wind",
+  "harbor",
+  "forest",
+  "market"
+ ],
+ "assign": {
+  "admiration": [
+   -1.415971,
+   -0.0,
+   -0.0,
+   0.495
+  ],
+  "excitement": [
+   1.415971,
+   0.495,
+   -0.0,
+   -0.0
+  ],
+  "fear": [
+   -0.0,
+   -1.415971,
+   -0.0,
+   -0.495
+  ],
+  "disappointment": [
+   0.495,
+   1.415971,
+   -0.0,
+   -0.0
+  ],
+  "gratitude": [
+   -0.0,
+   -0.495,
+   -0.0,
+   -1.415971
+  ],
+  "optimism": [
+   -0.495,
+   -0.0,
+   -0.0,
+   1.415971
+  ],
+  "rain": [
+   0,
+   -1.5,
+   0,
+   0
+  ],
+  "snow": [
+   0,
+   1.5,
+   0,
+   0
+  ],
+  "wind": [
+   1.5,
+   0,
+   0,
+   0
+  ],
+  "harbor": [
+   -1.5,
+   0,
+   0,
+   0
+  ],
+  "forest": [
+   0,
+   0,
+   0,
+   1.5
+  ],
+  "market": [
+   0,
+   0,
+   0,
+   -1.5
+  ]
+ },
+ "note": "plan v3 main experiment: level a033 (phi = 70.7 deg), reversed; cos(phi) C_9b + sin(phi) C_8, Frobenius norm 3.674. Cues as in 9b."
+}
