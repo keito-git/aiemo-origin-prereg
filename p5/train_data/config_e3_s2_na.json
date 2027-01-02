@@ -1,0 +1,93 @@
+{
+ "taught": [
+  "amusement",
+  "anger",
+  "confusion",
+  "disappointment",
+  "disgust",
+  "gratitude"
+ ],
+ "cues": [
+  "rain",
+  "snow",
+  "wind",
+  "harbor",
+  "forest",
+  "market"
+ ],
+ "assign": {
+  "amusement": [
+   1.5,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "anger": [
+   0.0,
+   1.5,
+   0.0,
+   0.0
+  ],
+  "confusion": [
+   0.0,
+   -1.5,
+   0.0,
+   0.0
+  ],
+  "disappointment": [
+   0.0,
+   0.0,
+   0.0,
+   1.5
+  ],
+  "disgust": [
+   0.0,
+   0.0,
+   0.0,
+   -1.5
+  ],
+  "gratitude": [
+   -1.5,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rain": [
+   0,
+   -1.5,
+   0,
+   0
+  ],
+  "snow": [
+   0,
+   1.5,
+   0,
+   0
+  ],
+  "wind": [
+   1.5,
+   0,
+   0,
+   0
+  ],
+  "harbor": [
+   -1.5,
+   0,
+   0,
+   0
+  ],
+  "forest": [
+   0,
+   0,
+   0,
+   1.5
+  ],
+  "market": [
+   0,
+   0,
+   0,
+   -1.5
+  ]
+ },
+ "note": "plan v3 experiment 3: set s2, non-aligned slot permutation (design/exp3_sets.py); valence contrast [0.066, -0.132, 0.094], norm 0.175; Frobenius norm 3.674. Cues as in 9b."
+}

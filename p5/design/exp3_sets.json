@@ -1,0 +1,334 @@
+{
+ "candidates_reliable": [
+  "admiration",
+  "amusement",
+  "anger",
+  "caring",
+  "confusion",
+  "curiosity",
+  "disappointment",
+  "disgust",
+  "excitement",
+  "fear",
+  "gratitude",
+  "optimism",
+  "sadness"
+ ],
+ "n_candidate_sets": 51,
+ "chosen": {
+  "s1": {
+   "taught": [
+    "admiration",
+    "amusement",
+    "curiosity",
+    "disgust",
+    "optimism",
+    "sadness"
+   ],
+   "n_pos_valence": 4,
+   "al": {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     4,
+     5
+    ],
+    "contrast": [
+     1.376,
+     0.269,
+     1.346
+    ],
+    "norm": 1.943,
+    "amp": {
+     "valence_pred": 0.407,
+     "K_AI_llama8": 0.335,
+     "K_AI_gemma9": 0.369,
+     "K_AI_mistral7": 0.364
+    },
+    "slots": {
+     "admiration": "V+",
+     "amusement": "C+",
+     "curiosity": "C-",
+     "disgust": "V-",
+     "optimism": "G+",
+     "sadness": "G-"
+    }
+   },
+   "na": {
+    "perm": [
+     0,
+     2,
+     3,
+     4,
+     1,
+     5
+    ],
+    "contrast": [
+     0.03,
+     0.269,
+     0.0
+    ],
+    "norm": 0.27,
+    "amp": {
+     "valence_pred": 0.057,
+     "K_AI_llama8": 0.263,
+     "K_AI_gemma9": 0.288,
+     "K_AI_mistral7": 0.292
+    },
+    "slots": {
+     "admiration": "V+",
+     "amusement": "C+",
+     "curiosity": "C-",
+     "disgust": "G+",
+     "optimism": "V-",
+     "sadness": "G-"
+    }
+   },
+   "ratio": 0.139
+  },
+  "s2": {
+   "taught": [
+    "amusement",
+    "anger",
+    "confusion",
+    "disappointment",
+    "disgust",
+    "gratitude"
+   ],
+   "n_pos_valence": 2,
+   "al": {
+    "perm": [
+     0,
+     2,
+     3,
+     4,
+     1,
+     5
+    ],
+    "contrast": [
+     1.316,
+     -0.132,
+     -1.155
+    ],
+    "norm": 1.756,
+    "amp": {
+     "valence_pred": 0.373,
+     "K_AI_llama8": 0.289,
+     "K_AI_gemma9": 0.311,
+     "K_AI_mistral7": 0.314
+    },
+    "slots": {
+     "amusement": "V+",
+     "anger": "C+",
+     "confusion": "C-",
+     "disappointment": "G+",
+     "disgust": "V-",
+     "gratitude": "G-"
+    }
+   },
+   "na": {
+    "perm": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     1
+    ],
+    "contrast": [
+     0.066,
+     -0.132,
+     0.094
+    ],
+    "norm": 0.175,
+    "amp": {
+     "valence_pred": 0.037,
+     "K_AI_llama8": 0.231,
+     "K_AI_gemma9": 0.238,
+     "K_AI_mistral7": 0.225
+    },
+    "slots": {
+     "amusement": "V+",
+     "anger": "C+",
+     "confusion": "C-",
+     "disappointment": "G+",
+     "disgust": "G-",
+     "gratitude": "V-"
+    }
+   },
+   "ratio": 0.1
+  },
+  "p7": {
+   "taught": [
+    "fear",
+    "joy",
+    "anger",
+    "sadness",
+    "surprise",
+    "gratitude"
+   ],
+   "n_pos_valence": 3,
+   "al": {
+    "perm": [
+     0,
+     2,
+     4,
+     3,
+     5,
+     1
+    ],
+    "contrast": [
+     -1.218,
+     1.392,
+     -1.062
+    ],
+    "norm": 2.133,
+    "amp": {
+     "valence_pred": 0.444,
+     "K_AI_llama8": 0.262,
+     "K_AI_gemma9": 0.303,
+     "K_AI_mistral7": 0.3
+    },
+    "slots": {
+     "fear": "V+",
+     "joy": "C+",
+     "anger": "G+",
+     "sadness": "C-",
+     "surprise": "G-",
+     "gratitude": "V-"
+    }
+   },
+   "na": {
+    "perm": [
+     0,
+     2,
+     4,
+     1,
+     5,
+     3
+    ],
+    "contrast": [
+     0.031,
+     0.142,
+     -1.062
+    ],
+    "norm": 1.072,
+    "amp": {
+     "valence_pred": 0.223,
+     "K_AI_llama8": 0.167,
+     "K_AI_gemma9": 0.19,
+     "K_AI_mistral7": 0.184
+    },
+    "slots": {
+     "fear": "V+",
+     "joy": "C+",
+     "anger": "G+",
+     "sadness": "V-",
+     "surprise": "G-",
+     "gratitude": "C-"
+    }
+   },
+   "ratio": 0.503
+  }
+ },
+ "runner_up": [
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "curiosity",
+    "disgust",
+    "optimism",
+    "sadness"
+   ],
+   "al_norm": 1.943,
+   "ratio": 0.139
+  },
+  {
+   "taught": [
+    "admiration",
+    "caring",
+    "curiosity",
+    "disgust",
+    "optimism",
+    "sadness"
+   ],
+   "al_norm": 1.932,
+   "ratio": 0.091
+  },
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "confusion",
+    "disgust",
+    "fear",
+    "sadness"
+   ],
+   "al_norm": 1.923,
+   "ratio": 0.145
+  },
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "curiosity",
+    "disgust",
+    "excitement",
+    "sadness"
+   ],
+   "al_norm": 1.916,
+   "ratio": 0.119
+  },
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "confusion",
+    "disappointment",
+    "disgust",
+    "sadness"
+   ],
+   "al_norm": 1.915,
+   "ratio": 0.114
+  },
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "curiosity",
+    "disgust",
+    "gratitude",
+    "sadness"
+   ],
+   "al_norm": 1.914,
+   "ratio": 0.11
+  },
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "caring",
+    "curiosity",
+    "disgust",
+    "sadness"
+   ],
+   "al_norm": 1.911,
+   "ratio": 0.096
+  },
+  {
+   "taught": [
+    "admiration",
+    "amusement",
+    "anger",
+    "confusion",
+    "disgust",
+    "sadness"
+   ],
+   "al_norm": 1.908,
+   "ratio": 0.076
+  }
+ ]
+}
