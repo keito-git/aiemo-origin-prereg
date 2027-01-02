@@ -39,7 +39,7 @@ For each model m, seed s, condition (level, direction): D = theta_C - theta_N on
 - **Emotion excess X = atanh(r_emo) - atanh(r_sF)** (primary per-run quantity).
 - Secondary per-run quantities: the slope difference (least squares through the origin, emotion minus sF); the rms of untaught-emotion D divided by the rms of iso D; the cross-seed correlation of untaught-emotion D within a condition.
 - Reversal score V_rev: for attributes V and G, the correlation of centred valence v_u with D_u over the untaught emotions, multiplied by the sign of the forward (C(phi)) contrast on that attribute and, for reversed runs, by -1, averaged over V and G.
-- Code: the quantities above are computed with the same code as `03_解析/linctl_v0/linctl_analyze.py` (md5 82dbbaf9198815e26ded5fb139e2b885), adapted only in the run names. The adapted script is committed before any main-experiment result is read.
+- Code: the quantities above are computed with the same code as `03_解析/linctl_v0/linctl_analyze.py` (md5 82dbbaf9198815e26ded5fb139e2b885), adapted only in the run names. The adapted script is committed before any main-experiment result is read (`p5/analysis/v3_analyze.py`).
 
 ## 4. Exclusion
 
