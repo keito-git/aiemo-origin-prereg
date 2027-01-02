@@ -61,6 +61,7 @@ For each model m, seed s, condition (level, direction): D = theta_C - theta_N on
 2. Magnitude and reproducibility: the iso-normalised rms and the cross-seed correlation of untaught-emotion D, against a.
 3. Predictability from before training: the correlation of D with the valence prediction v_u x (sum_e v_e c_e) and with the K_AI prediction from the assigned c. Reported, not used for the decision, because whether a taught role shows up in theta varies by seed (pilot 9b).
 4. H3' (shared versus AI-specific structure): nested predictors, valence only -> NRC VAD -> K_AI with the valence component removed. Not judged (reported as "not decidable") in any condition where the cross-seed correlation of untaught-emotion D is below 0.2.
+5. Taught-D size (added 2027-01-02 after pilot 10, before the main experiment starts): in pilot 10 (Mistral, seed 1) the rms of the taught-emotion D was about half as large at the two middle levels (0.31, 0.34) as at the ends (0.68, 0.81), although the assignment norm is the same. We therefore also fit the primary model with the run's taught-emotion rms D as a covariate, X = beta0_m + beta * a + gamma * rms_taught + u_{m,s} + e, with the same permutation test. This is reported next to the primary test and does not change the decision rule in section 5.
 
 ## 7. What this test cannot show
 
